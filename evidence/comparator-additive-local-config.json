@@ -1,0 +1,26 @@
+{
+  "challenge_module": "AdditiveChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.bsg_subset_of_pair_concentration",
+    "BinaryAdjacencyRank.small_span_subset_of_pair_concentration",
+    "BinaryAdjacencyRank.sum_binarySign_linear",
+    "BinaryAdjacencyRank.binary_pairing_parseval_collisions",
+    "BinaryAdjacencyRank.small_span_spectral_duality",
+    "BinaryAdjacencyRank.approximate_duality_base_from_pair_concentration"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/con-ron"
+    ]
+  }
+}

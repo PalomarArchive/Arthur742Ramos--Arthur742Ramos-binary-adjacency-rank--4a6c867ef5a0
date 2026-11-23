@@ -1,0 +1,31 @@
+{
+  "challenge_module": "SourceReserveIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_uniform_actual_terminal_packet_replacement",
+    "BinaryAdjacencyRank.finite_fibre_equiv_event_card",
+    "BinaryAdjacencyRank.finite_fibre_equiv_failure_bound",
+    "BinaryAdjacencyRank.exists_uniform_physical_cell_packet_replacement",
+    "BinaryAdjacencyRank.physical_packet_ordinary_degree_formula",
+    "BinaryAdjacencyRank.physical_simultaneous_packet_ordinary_degrees",
+    "BinaryAdjacencyRank.reference_packet_refined_class_failure_bound",
+    "BinaryAdjacencyRank.finite_pushforward_conditioned_law",
+    "BinaryAdjacencyRank.finite_pushforward_covariance_identity",
+    "BinaryAdjacencyRank.exists_source_complete_panel_family",
+    "BinaryAdjacencyRank.eventually_source_completed_reserve_inputs",
+    "BinaryAdjacencyRank.source_physical_role_budget",
+    "BinaryAdjacencyRank.source_common_trace_conditioning_cost",
+    "BinaryAdjacencyRank.translated_cell_common_incidence_constraints",
+    "BinaryAdjacencyRank.translated_physical_row_sum_iff",
+    "BinaryAdjacencyRank.exists_uniform_calibrated_completed_reserve",
+    "BinaryAdjacencyRank.exists_uniform_complete_transfer_directions",
+    "BinaryAdjacencyRank.exists_uniform_source_completed_reserve"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

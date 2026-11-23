@@ -1,0 +1,14 @@
+⚠ [3116/3126] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3119/3126] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3125/3126] Built BinaryAdjacencyRank.FourierHolder (1.6s)
+✔ [3126/3126] Built BinaryAdjacencyRank.CountingFourier (2.3s)
+Build completed successfully (3126 jobs).

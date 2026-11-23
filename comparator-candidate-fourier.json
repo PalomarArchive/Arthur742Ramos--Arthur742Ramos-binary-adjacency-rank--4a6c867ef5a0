@@ -1,0 +1,30 @@
+{
+  "challenge_module": "CandidateFourierChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.affine_row_domain_card",
+    "BinaryAdjacencyRank.coefficient_quotient_dual_coannihilator_equiv",
+    "BinaryAdjacencyRank.physical_affine_incidence_fibre",
+    "BinaryAdjacencyRank.quotient_row_character_equiv",
+    "BinaryAdjacencyRank.exists_exceptional_coefficient_witnesses",
+    "BinaryAdjacencyRank.finite_joint_target_set_bound",
+    "BinaryAdjacencyRank.finite_conditional_exponential_tail",
+    "BinaryAdjacencyRank.exceptional_quotient_span_mass_bound",
+    "BinaryAdjacencyRank.conditional_exceptional_span_tail",
+    "BinaryAdjacencyRank.exceptional_positive_dimension_exponential_bound",
+    "BinaryAdjacencyRank.terminal_candidate_law",
+    "BinaryAdjacencyRank.paired_terminal_linear_atom_bound",
+    "BinaryAdjacencyRank.terminal_exceptional_dimension_moment",
+    "BinaryAdjacencyRank.exists_registered_quotient_forms",
+    "BinaryAdjacencyRank.classified_fourier_magnitude_sum",
+    "BinaryAdjacencyRank.majority_classified_atom_upper",
+    "BinaryAdjacencyRank.majority_classified_zero_dimension_atom"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

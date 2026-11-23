@@ -1,0 +1,66 @@
+BinaryAdjacencyRank/UniformSpectrumErrors.lean:18:4: error: Type mismatch: After simplification, term
+  Tendsto.const_mul B (Tendsto.comp hpow Real.tendsto_log_atTop)
+ has type
+  @Tendsto ℝ ℝ (fun x => B * ((fun x => x ^ k * Real.exp (-x)) ∘ Real.log) x) atTop (𝓝 0)
+but is expected to have type
+  @Tendsto ℝ ℝ (fun z => B * (Real.log z ^ k * Real.exp (-Real.log z))) atTop (𝓝 0)
+BinaryAdjacencyRank/UniformSpectrumErrors.lean:31:4: error: Type mismatch: After simplification, term
+  Tendsto.const_mul (Real.exp (16 * C ^ 3)) (Tendsto.comp hpow Real.tendsto_log_atTop)
+ has type
+  @Tendsto ℝ ℝ (fun x => Real.exp (16 * C ^ 3) * ((fun x => x * Real.exp (-(3 / 4) * x)) ∘ Real.log) x) atTop (𝓝 0)
+but is expected to have type
+  @Tendsto ℝ ℝ (fun z => Real.exp (16 * C ^ 3) * (Real.log z * Real.exp (-(3 / 4) * Real.log z))) atTop (𝓝 0)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+BinaryAdjacencyRank/UniformSpectrumErrors.lean:47:15: error: unsolved goals
+case e_a
+C ε : ℝ
+hC : 0 < C
+hε : 0 < ε
+hpow : Tendsto (fun x => x ^ 1 * Real.exp (-(3 / 4) * x)) atTop (𝓝 0)
+ht : Tendsto (fun z => Real.exp (16 * C ^ 3) * (Real.log z * Real.exp (-(3 / 4) * Real.log z))) atTop (𝓝 0)
+z : ℝ
+hz : Real.exp (16 * C ^ 3) * (Real.log z * Real.exp (-(3 / 4) * Real.log z)) < ε
+hzpos : 0 < z
+F : ℝ
+hF : 1 ≤ F
+hcubic : F ^ 3 ≤ Real.log z
+hFpos : 0 < F
+hFcube : F ≤ F ^ 3
+hFlog : F ≤ Real.log z
+hbound : Real.exp (C * F ^ 2) ≤ Real.exp (16 * C ^ 3) * Real.exp (Real.log z / 4)
+hmul : Real.exp (C * F ^ 2) * F ≤ Real.exp (16 * C ^ 3) * Real.exp (Real.log z / 4) * Real.log z
+hdiv : Real.exp (C * F ^ 2) * F / z ≤ Real.exp (16 * C ^ 3) * Real.exp (Real.log z / 4) * Real.log z / z
+A x : ℝ
+⊢ A * x = A
+
+case e_a
+C ε : ℝ
+hC : 0 < C
+hε : 0 < ε
+hpow : Tendsto (fun x => x ^ 1 * Real.exp (-(3 / 4) * x)) atTop (𝓝 0)
+ht : Tendsto (fun z => Real.exp (16 * C ^ 3) * (Real.log z * Real.exp (-(3 / 4) * Real.log z))) atTop (𝓝 0)
+z : ℝ
+hz : Real.exp (16 * C ^ 3) * (Real.log z * Real.exp (-(3 / 4) * Real.log z)) < ε
+hzpos : 0 < z
+F : ℝ
+hF : 1 ≤ F
+hcubic : F ^ 3 ≤ Real.log z
+hFpos : 0 < F
+hFcube : F ≤ F ^ 3
+hFlog : F ≤ Real.log z
+hbound : Real.exp (C * F ^ 2) ≤ Real.exp (16 * C ^ 3) * Real.exp (Real.log z / 4)
+hmul : Real.exp (C * F ^ 2) * F ≤ Real.exp (16 * C ^ 3) * Real.exp (Real.log z / 4) * Real.log z
+hdiv : Real.exp (C * F ^ 2) * F / z ≤ Real.exp (16 * C ^ 3) * Real.exp (Real.log z / 4) * Real.log z / z
+A x : ℝ
+⊢ Real.exp (x * (-3 / 4)) = x * Real.exp (x * (-3 / 4))

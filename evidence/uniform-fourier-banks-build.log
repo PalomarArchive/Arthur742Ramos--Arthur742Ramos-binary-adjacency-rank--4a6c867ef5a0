@@ -1,0 +1,67 @@
+⚠ [3233/3404] Replayed BinaryAdjacencyRank.RandomBanks
+warning: BinaryAdjacencyRank/RandomBanks.lean:21:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:37:6: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PMF.uniformOfFintype_apply, ENNReal.toReal_inv, ENNReal.toReal_natCast, smul_eq_mul, Finset.sum_ite_eq',
+    div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3792/3799] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3795/3799] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3797/3799] Replayed BinaryAdjacencyRank.FourierBanks
+warning: BinaryAdjacencyRank/FourierBanks.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3798/3799] Replayed BinaryAdjacencyRank.FourierBankBudget
+warning: BinaryAdjacencyRank/FourierBankBudget.lean:35:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3799/3799] Built BinaryAdjacencyRank.UniformFourierBanks (2.2s)
+Build completed successfully (3799 jobs).

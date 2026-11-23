@@ -1,0 +1,169 @@
+name = "binaryAdjacencyRank"
+version = "0.1.0"
+defaultTargets = ["BinaryAdjacencyRank", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "BinaryAdjacencyRank"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "AlgebraChallenge"
+
+[[require]]
+name = "PFR"
+git = "https://github.com/teorth/pfr.git"
+rev = "ddd44f6ce82ef48624e468662e0fbeb5e37e4026"
+
+[[lean_lib]]
+name = "AdditiveChallenge"
+
+[[lean_lib]]
+name = "IterationChallenge"
+
+[[lean_lib]]
+name = "SpectrumChallenge"
+
+[[lean_lib]]
+name = "UniformSpectrumChallenge"
+
+[[lean_lib]]
+name = "CompanionChallenge"
+
+[[lean_lib]]
+name = "TraceBankChallenge"
+
+[[lean_lib]]
+name = "MixingChallenge"
+
+[[lean_lib]]
+name = "FlatteningChallenge"
+
+[[lean_lib]]
+name = "ReserveChallenge"
+
+[[lean_lib]]
+name = "PacketChallenge"
+
+[[lean_lib]]
+name = "UniformReserveChallenge"
+
+[[lean_lib]]
+name = "TransferChallenge"
+
+[[lean_lib]]
+name = "CandidateSlicingChallenge"
+
+[[lean_lib]]
+name = "MatchingChallenge"
+
+[[lean_lib]]
+name = "BalancedFamilyChallenge"
+
+[[lean_lib]]
+name = "TransferFrameChallenge"
+
+[[lean_lib]]
+name = "IntegerReserveChallenge"
+
+[[lean_lib]]
+name = "PanelCalibrationChallenge"
+
+[[lean_lib]]
+name = "CompatibilityPivotChallenge"
+
+[[lean_lib]]
+name = "JointRefinementChallenge"
+
+[[lean_lib]]
+name = "TerminalFamilyChallenge"
+
+[[lean_lib]]
+name = "CandidateFourierChallenge"
+
+[[lean_lib]]
+name = "WeightSphereChallenge"
+
+[[lean_lib]]
+name = "ParitySliceChallenge"
+
+[[lean_lib]]
+name = "SlicedMomentsChallenge"
+
+[[lean_lib]]
+name = "FreeSlicingChallenge"
+
+[[lean_lib]]
+name = "FrozenSlicingChallenge"
+
+[[lean_lib]]
+name = "CandidateIntegrationChallenge"
+
+[[lean_lib]]
+name = "ReplacementIntegrationChallenge"
+
+[[lean_lib]]
+name = "ReserveAssemblyChallenge"
+
+[[lean_lib]]
+name = "ConcentrationChallenge"
+
+[[lean_lib]]
+name = "AssemblyBridgeChallenge"
+
+[[lean_lib]]
+name = "SourceParametersChallenge"
+
+[[lean_lib]]
+name = "ParameterIntegrationChallenge"
+
+[[lean_lib]]
+name = "ReferenceIntegrationChallenge"
+
+[[lean_lib]]
+name = "FullReserveChallenge"
+
+[[lean_lib]]
+name = "ReserveCompletionChallenge"
+
+[[lean_lib]]
+name = "PacketSlicingIntegrationChallenge"
+
+[[lean_lib]]
+name = "PhysicalReplacementIntegrationChallenge"
+
+[[lean_lib]]
+name = "UniformPacketReplacementChallenge"
+
+[[lean_lib]]
+name = "CanonicalReferenceSetupChallenge"
+
+[[lean_lib]]
+name = "ReferenceLawIntegrationChallenge"
+
+[[lean_lib]]
+name = "SourceReserveIntegrationChallenge"
+
+[[lean_lib]]
+name = "PhysicalAssemblyIntegrationChallenge"
+
+[[lean_lib]]
+name = "PhysicalReferenceConstructionChallenge"
+
+[[lean_lib]]
+name = "CanonicalDegreeIntegrationChallenge"
+
+[[lean_lib]]
+name = "CanonicalReferenceStatisticsChallenge"
+
+[[lean_lib]]
+name = "CanonicalPacketCompletionChallenge"

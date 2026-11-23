@@ -1,0 +1,30 @@
+{
+  "recorded_at_utc": "2026-11-21T21:19:09.365236+00:00",
+  "status": "incomplete_not_palomar_ready",
+  "lean": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "foundation_lemmas": 16,
+  "headline_proofs": 0,
+  "headline_challenge_holes": 5,
+  "build": "passed: lake build BinaryAdjacencyRank Challenge Solution",
+  "axiom_audit": "passed: lake env lean Audit.lean; 16 foundational results; standard axioms only",
+  "protected_local_comparator": "failed: first headline declaration missing from Solution during export",
+  "independent_kernels": "not reached",
+  "palomar_canonical_full_verifier": "not run",
+  "metadata_schema": "not validated; required responsible maintainer list unresolved; Ruby validator unavailable",
+  "challenge_rendering": "not run",
+  "independent_mathematical_review": "not performed",
+  "registry_submission": "none",
+  "source_sha256": {
+    "Audit.lean": "c190b3c08c42e379a0d3ee21425b852d248af7efd89eee5884705f11c8a58466",
+    "BinaryAdjacencyRank/Definitions.lean": "23cf16711019ec9ef0bd04a95e2e6406a34154c3e241d14a7e7dc8896ab703e0",
+    "BinaryAdjacencyRank/Foundations.lean": "69eacec7c178c1248bdd640c788ff2bccf3bd9f4b277b1edd09cb2ffbbb6c354",
+    "BinaryAdjacencyRank.lean": "1cb84419f3d899c8390c7cd09c56fc5b8838ad3ef07ae0a74d01491ef1ea10a6",
+    "Challenge.lean": "f84b481adc2494fa6267761108ccf3326575f499cbb2fb3cb4cb645bc525aa56",
+    "Solution.lean": "d450cc51fedb0db0264357240983f45b03d8c782166cdbe95583bffb96e8165c",
+    "comparator.json": "66f704d3574a585e6a5a1435984092ac5a509ae962b0c827365a99476d46eb04",
+    "formalization.yaml": "3740767a1fb2615796622b6b2f2098816340a45f001144d160e46fd1e50718e7",
+    "lake-manifest.json": "33ea1011e0feea840940cd9bfeab604c44ae50fdd6c49a36ada5e203d0797225",
+    "lakefile.toml": "b47da0a7d7d1708efbe0302f72477e60d95113b066b398069845c9b2edbb7c5b"
+  }
+}

@@ -1,0 +1,20 @@
+✔ [3115/3120] Built BinaryAdjacencyRank.Definitions (1.3s)
+✖ [3116/3120] Building BinaryAdjacencyRank.ProtectedSubspaces (1.5s)
+trace: .> LEAN_PATH=/workspace/binary-adjacency-rank/.lake/packages/Cli/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/batteries/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/Qq/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/aesop/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/plausible/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/checkdecls/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/AddCombi/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/PFR/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/build/lib/lean /home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean /workspace/binary-adjacency-rank/BinaryAdjacencyRank/ProtectedSubspaces.lean -o /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/ProtectedSubspaces.olean -i /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/ProtectedSubspaces.ilean -c /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/ProtectedSubspaces.c --setup /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/ProtectedSubspaces.setup.json --json
+error: BinaryAdjacencyRank/ProtectedSubspaces.lean:49:37: Unknown constant `Submodule.mem_bot.mp`
+⚠ [3117/3120] Built BinaryAdjacencyRank.Foundations (1.9s)
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3118/3120] Built BinaryAdjacencyRank.DensityIncrement (2.6s)
+✔ [3119/3120] Built BinaryAdjacencyRank.FourierDefinitions (1.6s)
+⚠ [3120/3120] Built BinaryAdjacencyRank.BinaryCharacters (2.2s)
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Some required targets logged failures:
+- BinaryAdjacencyRank.ProtectedSubspaces
+error: build failed

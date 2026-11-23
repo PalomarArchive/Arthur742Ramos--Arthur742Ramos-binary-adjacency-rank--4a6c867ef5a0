@@ -1,0 +1,27 @@
+{
+  "challenge_module": "PhysicalReplacementIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.finite_terminal_incidence_weight_table_replacement",
+    "BinaryAdjacencyRank.protected_double_sumset_exponential_card_bound",
+    "BinaryAdjacencyRank.exists_reference_generic_terminal_packet_family",
+    "BinaryAdjacencyRank.source_group_concentration_budget",
+    "BinaryAdjacencyRank.source_group_deviation_scale_bound",
+    "BinaryAdjacencyRank.binary_incidence_domain_frequency_card_bound",
+    "BinaryAdjacencyRank.source_actual_incidence_fourier_budget",
+    "BinaryAdjacencyRank.source_terminal_weight_table_replacement",
+    "BinaryAdjacencyRank.exists_terminal_physical_incidence_chart",
+    "BinaryAdjacencyRank.eventually_uniform_source_exceptional_parameters",
+    "BinaryAdjacencyRank.exists_uniform_frozen_affine_events",
+    "BinaryAdjacencyRank.eventually_source_frozen_table_entropy",
+    "BinaryAdjacencyRank.eventually_uniform_trace_cell_atom_budget",
+    "BinaryAdjacencyRank.physical_trace_cell_atom_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

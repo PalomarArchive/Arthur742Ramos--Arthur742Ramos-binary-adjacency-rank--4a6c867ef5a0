@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.uniform_binary_rank_bound",
+    "BinaryAdjacencyRank.fixed_binary_rank_bound",
+    "BinaryAdjacencyRank.critical_binary_rank_bound",
+    "BinaryAdjacencyRank.uniform_minimum_binary_rank_bound",
+    "BinaryAdjacencyRank.sparse_error_reduction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

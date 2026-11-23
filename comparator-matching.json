@@ -1,0 +1,23 @@
+{
+  "challenge_module": "MatchingChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.character_gap_of_sign_reversing_equiv",
+    "BinaryAdjacencyRank.binary_mask_gap_of_swap_invariant",
+    "BinaryAdjacencyRank.rademacher_second_fourth_moments",
+    "BinaryAdjacencyRank.small_ball_mass_of_second_fourth_moments",
+    "BinaryAdjacencyRank.oriented_matching_fourth_moment_le_twelve",
+    "BinaryAdjacencyRank.oriented_matching_second_moment_average",
+    "BinaryAdjacencyRank.oriented_matching_small_ball",
+    "BinaryAdjacencyRank.oriented_matching_abs_tail",
+    "BinaryAdjacencyRank.exists_oriented_matching_balanced_signs",
+    "BinaryAdjacencyRank.rademacher_exponential_sum_le"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

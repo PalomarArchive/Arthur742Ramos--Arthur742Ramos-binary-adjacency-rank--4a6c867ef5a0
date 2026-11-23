@@ -1,0 +1,22 @@
+BinaryAdjacencyRank/FourierBankBudget.lean:29:4: error: No goals to be solved
+BinaryAdjacencyRank/FourierBankBudget.lean:33:58: error: unsolved goals
+N P z : ℝ
+d : ℕ
+hz : 1000 ≤ z
+hN : Real.exp (9 / 10 * z) ≤ N
+hP₀ : 0 < P
+hP : P ≤ Real.exp (z / 20)
+hd : ↑d ≤ Real.exp (z / 20)
+hz₀ : 0 ≤ z
+hN₀ : 0 < N
+B : ℝ := Real.exp (z / 20)
+hB : 0 < B
+hB₁ : 1 ≤ B
+q : ℝ := (Real.exp (-z / 10) / 4 * N / P) ^ 2 / (2 * N)
+hquot : ∀ (e : ℝ), (e * N / P) ^ 2 / (2 * N) = e ^ 2 * N / (2 * P ^ 2)
+heps : (Real.exp (-z / 10) / 4) ^ 2 = Real.exp (-z / 5) / 16
+⊢ 32 = 16 * 2
+BinaryAdjacencyRank/FourierBankBudget.lean:96:2: error: 'change' tactic failed, pattern
+  2 * P * (2 ^ d + 1) * Real.exp (-q) < 1
+is not definitionally equal to target
+  2 * P * (2 ^ d + 1) * Real.exp (-(Real.exp (-z / 10) / 4 * N / P) ^ 2 / (2 * N)) < 1

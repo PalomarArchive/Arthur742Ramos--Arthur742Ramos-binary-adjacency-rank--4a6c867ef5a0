@@ -1,0 +1,19 @@
+{
+  "challenge_module": "CanonicalPacketCompletionChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_uniform_canonical_packet_replacement",
+    "BinaryAdjacencyRank.eventually_canonical_source_regular_extraction",
+    "BinaryAdjacencyRank.uniform_binary_rank_bound",
+    "BinaryAdjacencyRank.fixed_binary_rank_bound",
+    "BinaryAdjacencyRank.critical_binary_rank_bound",
+    "BinaryAdjacencyRank.uniform_minimum_binary_rank_bound",
+    "BinaryAdjacencyRank.minimum_binary_rank_consequences"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

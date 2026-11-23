@@ -1,0 +1,29 @@
+{
+  "challenge_module": "ReserveAssemblyChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_uniform_bounded_balanced_directions",
+    "BinaryAdjacencyRank.exists_uniform_balanced_direction_capacity",
+    "BinaryAdjacencyRank.complete_reserve_selection_degree",
+    "BinaryAdjacencyRank.two_alternative_block_selection_degree",
+    "BinaryAdjacencyRank.independent_reserve_selection_degree",
+    "BinaryAdjacencyRank.reserve_selection_base_degree_sum",
+    "BinaryAdjacencyRank.exists_integer_transfer_graph_assembly",
+    "BinaryAdjacencyRank.exists_paired_panel_graph_assembly",
+    "BinaryAdjacencyRank.panel_controller_incidence_total",
+    "BinaryAdjacencyRank.panel_family_baseline_mean_bound",
+    "BinaryAdjacencyRank.exists_reserve_graph_amalgamation",
+    "BinaryAdjacencyRank.exists_balanced_reserve_ordinary_sets",
+    "BinaryAdjacencyRank.selected_closed_reserve_degree",
+    "BinaryAdjacencyRank.selected_reserve_base_degree",
+    "BinaryAdjacencyRank.uniform_weight_table_replacement_bound",
+    "BinaryAdjacencyRank.exists_zero_sum_transfer_reserve"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,8 @@
+⚠ [2043/2044] Built AdditiveChallenge (1.5s)
+warning: AdditiveChallenge.lean:24:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:34:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:46:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:51:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:59:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:71:8: declaration uses `sorry`
+Build completed successfully (2044 jobs).

@@ -1,0 +1,11 @@
+✔ [1912/1921] Built AddCombi.Mathlib.Algebra.Notation.Indicator (1.3s)
+✔ [1913/1921] Built AddCombi.Mathlib.Algebra.Order.Ring.NNRat (1.4s)
+✔ [1914/1921] Built AddCombi.Mathlib.Algebra.GroupWithZero.Indicator (906ms)
+✔ [1915/1921] Built AddCombi.Mathlib.Algebra.Star.Pi (1.1s)
+✔ [1916/1921] Built AddCombi.Mathlib.Algebra.Order.GroupWithZero.Indicator (1.1s)
+✔ [1917/1921] Built AddCombi.Mathlib.Data.Finset.Density (1.3s)
+✔ [1918/1921] Built AddCombi.Mathlib.Combinatorics.Additive.Energy (3.9s)
+✔ [1919/1921] Built AddCombi.Convolution.Finite.Defs (3.8s)
+✔ [1920/1921] Built AddCombi.Convolution.Finite.Order (1.6s)
+✔ [1921/1921] Built AddCombi.BSG (5.8s)
+Build completed successfully (1921 jobs).

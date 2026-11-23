@@ -1,0 +1,27 @@
+{
+  "challenge_module": "PacketChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.conditional_sum_fourier_quotient",
+    "BinaryAdjacencyRank.row_character_quotient_equiv",
+    "BinaryAdjacencyRank.row_character_quotient_card",
+    "BinaryAdjacencyRank.conditioned_row_character_quotient_abs",
+    "BinaryAdjacencyRank.majority_frequency_product_bound",
+    "BinaryAdjacencyRank.spectral_coset_product_bound",
+    "BinaryAdjacencyRank.no_majority_frequency_product_bound",
+    "BinaryAdjacencyRank.fourier_atom_error_bound",
+    "BinaryAdjacencyRank.physical_shifted_higher_moment",
+    "BinaryAdjacencyRank.traceCell_intrinsic_spectrum_card_le",
+    "BinaryAdjacencyRank.exists_uniform_graph_fourier_banks_large_constant",
+    "BinaryAdjacencyRank.eventually_uniform_theta_bounds",
+    "BinaryAdjacencyRank.refinement_depth_bound",
+    "BinaryAdjacencyRank.trace_conditioning_budget"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

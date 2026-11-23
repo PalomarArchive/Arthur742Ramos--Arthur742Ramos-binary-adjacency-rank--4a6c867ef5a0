@@ -1,0 +1,27 @@
+{
+  "challenge_module": "IntegerReserveChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_two_point_integer_rounding",
+    "BinaryAdjacencyRank.finite_independent_bounded_sum_abs_tail",
+    "BinaryAdjacencyRank.exists_simultaneous_integer_rounding",
+    "BinaryAdjacencyRank.exists_bounded_integer_transfer_residual",
+    "BinaryAdjacencyRank.exists_dense_sparse_integer_transfers",
+    "BinaryAdjacencyRank.exists_uniform_integer_transfer_frame",
+    "BinaryAdjacencyRank.integer_transfer_total_capacity_bound",
+    "BinaryAdjacencyRank.integer_transfer_reserve_size_bound",
+    "BinaryAdjacencyRank.exists_transfer_direction_partition",
+    "BinaryAdjacencyRank.exists_two_pair_transfer_graph",
+    "BinaryAdjacencyRank.exists_signed_binary_panel_total",
+    "BinaryAdjacencyRank.cyclic_prefix_load",
+    "BinaryAdjacencyRank.cyclic_interval_injective",
+    "BinaryAdjacencyRank.cyclic_interval_load_discrepancy"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

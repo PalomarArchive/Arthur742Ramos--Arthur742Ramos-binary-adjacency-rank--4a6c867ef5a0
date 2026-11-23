@@ -1,0 +1,169 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Binary adjacency rank and regular induced subgraphs",
+    "description": "For an N-vertex graph G, let z = log N and F = max(1, rank over F₂ of its zero-diagonal adjacency matrix divided by z). There are absolute positive constants b,c such that F ≤ c(log z)^(1/3) implies reg(G) > z^(1+b/F) for all sufficiently large N, uniformly in G and F. The formalization proves the fixed-rank and critical-rank corollaries, a sparse off-diagonal error reduction with retained order N²/(2N+4e), and the corresponding strict uniform bound and its particular consequences for minimum binary rank over diagonal completions. The proof constructs physical trace cells, proves their mixing and candidate estimates, replaces controller packets with prescribed integer row sums, and constructs and installs a reserve correcting every bounded even-total degree defect.",
+    "authors": [
+      "Arthur Ramos"
+    ],
+    "responsible_maintainers": [
+      "Arthur Ramos"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C50",
+      "05C55"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Binary adjacency rank and regular induced subgraphs",
+      "authors": [
+        "Arthur Freitas Ramos",
+        "David Barros Hulak",
+        "Ruy J. G. B. de Queiroz"
+      ],
+      "type": "unpublished manuscript supplied by user",
+      "relationship": "formalizes",
+      "location": "Supplied 18-page Manuscript.pdf",
+      "note": "Source SHA-256: af1d271b1deed45404e6d70970ac6cfb0ca8cbffd56a17528ba9c46a09113e1f. The PDF is not redistributed. This source attribution does not assign formalization authorship or maintenance to all manuscript authors.",
+      "license": "unknown",
+      "author_endorsement": "not-contacted"
+    },
+    {
+      "title": "PalomarTemplate",
+      "id": "https://github.com/PalomarRegistry/PalomarTemplate/tree/2891de4c48955af824969a263d31b25e7a9a1406",
+      "type": "formalization template",
+      "relationship": "background",
+      "license": "Apache-2.0"
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/teorth/pfr/tree/ddd44f6ce82ef48624e468662e0fbeb5e37e4026",
+      "relationship": "builds-on",
+      "note": "Imported PFR_conjecture; local PFRBridge proves the needed quantitative small-span consequence. Upstream contributors retain their attribution."
+    },
+    {
+      "id": "https://github.com/leanprover-community/add-combi/tree/b57ee30f6461e49a8ef212b463b20edd1f5de31d",
+      "relationship": "builds-on",
+      "note": "Set BSG input. Weighted binary concentration, flattening and their manuscript-specific quantitative integrations are proved locally."
+    }
+  ],
+  "status": {
+    "scope": "All five original headline Challenge declarations are implemented unconditionally: Theorem 1, Corollary 2(i), Corollary 2(ii), Proposition 7, and the uniform Corollary 8. Corollary 8’s fixed-rank and critical-rank consequences are also proved with strict inequalities and common constants. The trace-cell/mixing, candidate moment, balanced family, packet replacement, full reserve and final simultaneous physical correction dependencies are proved and instantiated. There are 1086 local theorem declarations; 638 headline and intermediate declarations are selected for supplementary comparison. Bibliographic discussion and motivating examples are not separate registry claims.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT-6 (Codex)"
+        ],
+        "framework": "OpenAI Codex",
+        "tool_setup": "Lean tactics, pinned Mathlib/PFR/AddCombi, local shell, protected Comparator and bundled independent kernels",
+        "cost": {
+          "wall_time": "not tracked",
+          "spend_usd": "not tracked",
+          "hardware": "managed Linux workspace"
+        },
+        "prompting_notes": "User requested a full Palomar-ready formalization of the supplied manuscript and confirmed Arthur Ramos for the human author and responsible-maintainer fields."
+      }
+    ],
+    "spend_usd": "not tracked",
+    "notes": "The Lean development, integration proofs and preparation were generated with OpenAI Codex. Human responsibility was confirmed by the requesting user. No independent human proof contribution or review is asserted."
+  },
+  "fidelity": {
+    "divergences": "See SOURCE-FIDELITY.md for the statement mapping and material proof variations: endpoint-safe dyadic approximate duality, indexed repeated physical labels, local weighted binary BSG/PFR, independent-assignment Fourier banks, repeated terminal-class extraction, tilted Bernoulli sphere estimates, explicit two-vertex transfer capacities, and Mathlib Turán for Proposition 7. All required final parameter and graph hypotheses are proved. Graphs are represented on Fin N; asymptotic estimates are formalized by uniform eventual thresholds."
+  },
+  "review": {
+    "status": "self-assessed",
+    "reviewers": [],
+    "notes": "The implementing agent compared the named results and graph invariants with the supplied manuscript and documented variations in SOURCE-FIDELITY.md. No independent mathematical or source-fidelity review, manuscript-author endorsement, or Palomar editorial verdict is claimed. Mechanical verification, independent kernel checks, source checks and rendering evidence are recorded separately in evidence/."
+  },
+  "alignment": {
+    "namespace": "BinaryAdjacencyRank",
+    "statements": [
+      {
+        "source": "Theorem 1",
+        "lean": "BinaryAdjacencyRank.uniform_binary_rank_bound",
+        "module": "BinaryAdjacencyRank.MainTheorems",
+        "status": "proved"
+      },
+      {
+        "source": "Corollary 2(i)",
+        "lean": "BinaryAdjacencyRank.fixed_binary_rank_bound",
+        "module": "BinaryAdjacencyRank.MainTheorems",
+        "status": "proved"
+      },
+      {
+        "source": "Corollary 2(ii)",
+        "lean": "BinaryAdjacencyRank.critical_binary_rank_bound",
+        "module": "BinaryAdjacencyRank.MainTheorems",
+        "status": "proved"
+      },
+      {
+        "source": "Lemma 3, canonical uniform integration",
+        "lean": "BinaryAdjacencyRank.eventually_uniform_canonical_trace_moments",
+        "module": "BinaryAdjacencyRank.UniformCanonicalTraceMoments",
+        "status": "proved"
+      },
+      {
+        "source": "Proposition 4",
+        "lean": "BinaryAdjacencyRank.exists_uniform_canonical_packet_replacement",
+        "module": "BinaryAdjacencyRank.CanonicalPacketReplacement",
+        "status": "proved"
+      },
+      {
+        "source": "Lemma 5, terminal replacement integration",
+        "lean": "BinaryAdjacencyRank.exists_uniform_canonical_terminal_packet_replacement",
+        "module": "BinaryAdjacencyRank.CanonicalTerminalPacketReplacement",
+        "status": "proved"
+      },
+      {
+        "source": "Lemma 6",
+        "lean": "BinaryAdjacencyRank.exists_linear_size_balanced_sign_family",
+        "module": "BinaryAdjacencyRank.BalancedSignFamily",
+        "status": "proved"
+      },
+      {
+        "source": "Sections 5–6, physical assembly",
+        "lean": "BinaryAdjacencyRank.eventually_canonical_source_regular_extraction",
+        "module": "BinaryAdjacencyRank.CanonicalSourceAssembly",
+        "status": "proved"
+      },
+      {
+        "source": "Proposition 7",
+        "lean": "BinaryAdjacencyRank.sparse_error_reduction",
+        "module": "BinaryAdjacencyRank.SparseErrors",
+        "status": "proved"
+      },
+      {
+        "source": "Corollary 8, uniform assertion",
+        "lean": "BinaryAdjacencyRank.uniform_minimum_binary_rank_bound",
+        "module": "BinaryAdjacencyRank.MainTheorems",
+        "status": "proved"
+      },
+      {
+        "source": "Corollary 8, both particular consequences",
+        "lean": "BinaryAdjacencyRank.minimum_binary_rank_consequences",
+        "module": "BinaryAdjacencyRank.MinimumRankConsequences",
+        "status": "proved"
+      }
+    ]
+  },
+  "acknowledgements": "Lean, Mathlib, PFR, AddCombi and PalomarTemplate contributors; OpenAI Codex contributions are disclosed under automation."
+}

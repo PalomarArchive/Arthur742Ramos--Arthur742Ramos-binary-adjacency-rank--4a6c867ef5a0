@@ -1,0 +1,33 @@
+{
+  "challenge_module": "CandidateIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_row_majority_character_classification",
+    "BinaryAdjacencyRank.row_majority_atom_comparison",
+    "BinaryAdjacencyRank.uniform_spectral_majority_product_bound",
+    "BinaryAdjacencyRank.conditional_row_fourier_atom_comparison",
+    "BinaryAdjacencyRank.physical_conditional_row_atom_comparison",
+    "BinaryAdjacencyRank.physical_candidate_zero_event_bound",
+    "BinaryAdjacencyRank.exists_sum_zero_row_product_equiv",
+    "BinaryAdjacencyRank.physical_pair_chart_atom_bound",
+    "BinaryAdjacencyRank.binary_inflation_moment_from_exceptional",
+    "BinaryAdjacencyRank.physical_candidate_zero_event_of_dimension_tails",
+    "BinaryAdjacencyRank.normalized_class_pair_law",
+    "BinaryAdjacencyRank.exists_paired_coefficient_equiv",
+    "BinaryAdjacencyRank.protected_restriction_kernel",
+    "BinaryAdjacencyRank.reindexed_pair_class_law",
+    "BinaryAdjacencyRank.doubled_packet_coordinate_laws",
+    "BinaryAdjacencyRank.exists_doubled_packet_maps",
+    "BinaryAdjacencyRank.paired_exceptional_span_reindex",
+    "BinaryAdjacencyRank.paired_terminal_exceptional_dimension_tails",
+    "BinaryAdjacencyRank.terminal_physical_candidate_zero_event",
+    "BinaryAdjacencyRank.finite_registered_exceptional_dimension_identity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

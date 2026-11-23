@@ -1,0 +1,18 @@
+{
+  "challenge_module": "TransferChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.degreeOn_eq_comap_degree",
+    "BinaryAdjacencyRank.reg_comap_le",
+    "BinaryAdjacencyRank.binaryRank_comap_eq_rankOn",
+    "BinaryAdjacencyRank.minimum_rank_transfer_parameters",
+    "BinaryAdjacencyRank.minimum_rank_bound_of_uniform"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

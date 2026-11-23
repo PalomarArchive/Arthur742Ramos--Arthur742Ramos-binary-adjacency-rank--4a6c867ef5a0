@@ -1,0 +1,9 @@
+⚠ [3112/3118] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3118/3118] Built BinaryAdjacencyRank.UniformSpectrumDimension (2.6s)
+Build completed successfully (3118 jobs).

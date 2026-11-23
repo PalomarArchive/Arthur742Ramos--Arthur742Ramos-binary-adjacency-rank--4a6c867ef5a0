@@ -1,0 +1,614 @@
+⚠ [3120/3137] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3129/3137] Built BinaryAdjacencyRank.RepresentationDefinitions (2.0s)
+⚠ [3130/3137] Built BinaryAdjacencyRank.MatrixLemmas (2.0s)
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:23:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:50:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:65:26: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:65:26: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:57:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:62:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3131/3146] Built BinaryAdjacencyRank.Corollaries (3.4s)
+⚠ [3137/3215] Built BinaryAdjacencyRank.FiniteCover (3.4s)
+warning: BinaryAdjacencyRank/FiniteCover.lean:52:35: This simp argument is unused:
+  Nat.card_prod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3697/3825] Built BinaryAdjacencyRank.FourierGap (3.8s)
+⚠ [3777/3825] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3778/3825] Built BinaryAdjacencyRank.BinaryRepresentation (3.6s)
+warning: BinaryAdjacencyRank/BinaryRepresentation.lean:152:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [SimpleGraph.adjMatrix, hadj] at heq
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3779/3825] Built BinaryAdjacencyRank.DualityGrowth (2.9s)
+✔ [3780/3825] Built BinaryAdjacencyRank.DyadicBins (3.1s)
+⚠ [3781/3826] Built BinaryAdjacencyRank.SparseErrors (4.0s)
+warning: BinaryAdjacencyRank/SparseErrors.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:58:15: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:58:17: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:59:19: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:164:10: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [A, hD]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:161:31: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, Matrix.add_apply, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3783/3826] Built BinaryAdjacencyRank.RectangleAnnihilator (3.4s)
+✔ [3784/3826] Built BinaryAdjacencyRank.PFRBridge (5.6s)
+✔ [3785/3826] Built BinaryAdjacencyRank.ProtectedSubspaces (2.5s)
+✔ [3786/3826] Built BinaryAdjacencyRank.RecenteredMass (3.0s)
+✔ [3787/3826] Built BinaryAdjacencyRank.BankFourierTransfer (3.9s)
+✔ [3788/3826] Built BinaryAdjacencyRank.BiasSelection (3.9s)
+✔ [3789/3826] Built BinaryAdjacencyRank.DualityStage (3.3s)
+✔ [3790/3827] Built BinaryAdjacencyRank.TraceMultiplicity (3.8s)
+⚠ [3792/3827] Built BinaryAdjacencyRank.SpectralDuality (4.0s)
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3793/3827] Built BinaryAdjacencyRank.DualityLosses (3.1s)
+✔ [3794/3827] Built BinaryAdjacencyRank.DualityLogBounds (5.2s)
+✔ [3796/3827] Built BinaryAdjacencyRank.TraceCells (3.5s)
+✔ [3797/3828] Built BinaryAdjacencyRank.ProtectedExtension (2.8s)
+✔ [3798/3830] Built BinaryAdjacencyRank.SpectralStep (4.6s)
+✔ [3800/3845] Built BinaryAdjacencyRank.DualityPullback (4.6s)
+✔ [3898/4011] Built BinaryAdjacencyRank.DualityChain (3.3s)
+✔ [3899/4011] Built BinaryAdjacencyRank.SpectrumParameters (4.3s)
+✔ [3919/4011] Built BinaryAdjacencyRank.TraceCellBounds (4.2s)
+✔ [3920/4013] Built BinaryAdjacencyRank.BSGBridge (5.0s)
+✔ [3921/4015] Built BinaryAdjacencyRank.PrescribedTrace (2.1s)
+✔ [3922/4015] Built BinaryAdjacencyRank.FiniteRamsey (2.6s)
+⚠ [3924/4015] Replayed BinaryAdjacencyRank.ConditionalFourier
+warning: BinaryAdjacencyRank/ConditionalFourier.lean:25:22: This simp argument is unused:
+  LinearMap.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ZModModule.sub_eq_add, map_add, binarySign_add, map_sum, binarySign_sum, Finset.prod_mul_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/ConditionalFourier.lean:33:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3925/4015] Built BinaryAdjacencyRank.SpectralCosets (2.6s)
+⚠ [3927/4015] Built BinaryAdjacencyRank.FourierBankBudget (3.6s)
+warning: BinaryAdjacencyRank/FourierBankBudget.lean:35:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3929/4015] Built BinaryAdjacencyRank.UniformSpectrumErrors (2.7s)
+✔ [3930/4015] Built BinaryAdjacencyRank.FourierAtomBounds (2.7s)
+✔ [3931/4015] Built BinaryAdjacencyRank.CountingConvolution (2.5s)
+✔ [3932/4015] Built BinaryAdjacencyRank.FiniteSumMixing (2.4s)
+✔ [3933/4015] Built BinaryAdjacencyRank.SpectralSignSelection (2.6s)
+✔ [3934/4015] Built BinaryAdjacencyRank.DualityRollback (2.9s)
+✔ [3935/4017] Built BinaryAdjacencyRank.TraceCellGap (2.9s)
+✔ [3936/4017] Built BinaryAdjacencyRank.TraceCellCounting (2.8s)
+⚠ [3938/4019] Replayed BinaryAdjacencyRank.RowCharacterQuotient
+warning: BinaryAdjacencyRank/RowCharacterQuotient.lean:42:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3939/4019] Built Challenge (2.0s)
+warning: Challenge.lean:258:8: declaration uses `sorry`
+warning: Challenge.lean:262:8: declaration uses `sorry`
+warning: Challenge.lean:269:8: declaration uses `sorry`
+warning: Challenge.lean:278:8: declaration uses `sorry`
+warning: Challenge.lean:282:8: declaration uses `sorry`
+✔ [3941/4019] Built BinaryAdjacencyRank.CountingEnergyBSG (4.0s)
+✔ [3942/4019] Built BinaryAdjacencyRank.ProtectedInstallation (2.0s)
+✔ [3943/4019] Built BinaryAdjacencyRank.ApproximateDualityBase (4.4s)
+⚠ [3944/4019] Built AlgebraChallenge (3.1s)
+warning: AlgebraChallenge.lean:258:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:262:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:266:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:270:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:274:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:278:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:282:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:286:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:290:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:295:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:300:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:308:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:315:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:328:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:340:8: declaration uses `sorry`
+✔ [3946/4019] Built BinaryAdjacencyRank.ConvolutionSetEnergy (2.4s)
+✔ [3947/4019] Built BinaryAdjacencyRank.UniformSpectrumDimension (3.0s)
+✔ [3948/4021] Built BinaryAdjacencyRank.ConvolutionPowers (2.5s)
+⚠ [3949/4021] Built BinaryAdjacencyRank.PhysicalSumMixing (2.5s)
+warning: BinaryAdjacencyRank/PhysicalSumMixing.lean:27:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3950/4021] Replayed BinaryAdjacencyRank.ConditionedRowCharacters
+warning: BinaryAdjacencyRank/ConditionedRowCharacters.lean:28:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3951/4023] Built BinaryAdjacencyRank.TraceCellTranslation (2.6s)
+✔ [3954/4023] Built BinaryAdjacencyRank.TraceCellHull (2.9s)
+⚠ [3955/4023] Built AdditiveChallenge (3.2s)
+warning: AdditiveChallenge.lean:258:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:268:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:280:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:285:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:293:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:305:8: declaration uses `sorry`
+✔ [3957/4023] Built BinaryAdjacencyRank.ProtectedTraceChoice (2.6s)
+⚠ [3958/4023] Built IterationChallenge (3.9s)
+warning: IterationChallenge.lean:258:8: declaration uses `sorry`
+warning: IterationChallenge.lean:269:8: declaration uses `sorry`
+warning: IterationChallenge.lean:279:8: declaration uses `sorry`
+warning: IterationChallenge.lean:300:8: declaration uses `sorry`
+warning: IterationChallenge.lean:317:8: declaration uses `sorry`
+warning: IterationChallenge.lean:336:8: declaration uses `sorry`
+warning: IterationChallenge.lean:341:8: declaration uses `sorry`
+warning: IterationChallenge.lean:350:8: declaration uses `sorry`
+✔ [3960/4025] Built BinaryAdjacencyRank.ApproximateDualityIteration (3.7s)
+⚠ [3961/4025] Built BinaryAdjacencyRank.UniformSpectrumBudget (3.3s)
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:75:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:75:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:87:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:87:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:106:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3962/4027] Built BinaryAdjacencyRank.ConvolutionMass (2.6s)
+✔ [3963/4027] Built BinaryAdjacencyRank.PhysicalBinaryLaw (2.0s)
+✔ [3964/4027] Built BinaryAdjacencyRank.BankConcentration (2.5s)
+⚠ [3965/4027] Built SpectrumChallenge (3.5s)
+warning: SpectrumChallenge.lean:258:8: declaration uses `sorry`
+warning: SpectrumChallenge.lean:278:8: declaration uses `sorry`
+warning: SpectrumChallenge.lean:298:8: declaration uses `sorry`
+warning: SpectrumChallenge.lean:308:8: declaration uses `sorry`
+⚠ [3967/4029] Built UniformSpectrumChallenge (3.0s)
+warning: UniformSpectrumChallenge.lean:258:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:272:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:278:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:282:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:287:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:299:8: declaration uses `sorry`
+✔ [3969/4029] Built BinaryAdjacencyRank.TraceCellStructure (3.1s)
+⚠ [3970/4029] Built BinaryAdjacencyRank.ProtectedInstallationBudget (2.9s)
+warning: BinaryAdjacencyRank/ProtectedInstallationBudget.lean:31:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/ProtectedInstallationBudget.lean:32:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3971/4031] Built BinaryAdjacencyRank.ConvolutionEnergy (2.6s)
+✔ [3972/4031] Built BinaryAdjacencyRank.PhysicalMass (2.4s)
+✔ [3973/4033] Built BinaryAdjacencyRank.ApproximateDuality (4.8s)
+⚠ [3974/4033] Built TraceBankChallenge (4.5s)
+warning: TraceBankChallenge.lean:258:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:265:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:273:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:284:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:298:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:307:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:323:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:345:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:352:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:363:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:375:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:384:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:407:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:422:8: declaration uses `sorry`
+warning: TraceBankChallenge.lean:431:8: declaration uses `sorry`
+⚠ [3976/4033] Built BinaryAdjacencyRank.RandomBanks (3.2s)
+warning: BinaryAdjacencyRank/RandomBanks.lean:21:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:37:6: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PMF.uniformOfFintype_apply, ENNReal.toReal_inv, ENNReal.toReal_natCast, smul_eq_mul, Finset.sum_ite_eq',
+    div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3977/4033] Built MixingChallenge (3.6s)
+warning: MixingChallenge.lean:258:8: declaration uses `sorry`
+warning: MixingChallenge.lean:296:8: declaration uses `sorry`
+warning: MixingChallenge.lean:303:8: declaration uses `sorry`
+warning: MixingChallenge.lean:310:8: declaration uses `sorry`
+warning: MixingChallenge.lean:322:8: declaration uses `sorry`
+warning: MixingChallenge.lean:338:8: declaration uses `sorry`
+warning: MixingChallenge.lean:345:8: declaration uses `sorry`
+warning: MixingChallenge.lean:354:8: declaration uses `sorry`
+warning: MixingChallenge.lean:362:8: declaration uses `sorry`
+warning: MixingChallenge.lean:370:8: declaration uses `sorry`
+warning: MixingChallenge.lean:377:8: declaration uses `sorry`
+warning: MixingChallenge.lean:387:8: declaration uses `sorry`
+✔ [3979/4033] Built BinaryAdjacencyRank.BankTraceCells (2.6s)
+⚠ [3981/4035] Built BinaryAdjacencyRank.ProtectedGraphEmbedding (2.7s)
+warning: BinaryAdjacencyRank/ProtectedGraphEmbedding.lean:36:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BinaryAdjacencyRank/ProtectedGraphEmbedding.lean:36:37: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BinaryAdjacencyRank/ProtectedGraphEmbedding.lean:42:16: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [SimpleGraph.adjMatrix_apply, hG, hH] at heq
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: BinaryAdjacencyRank/ProtectedGraphEmbedding.lean:42:16: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [SimpleGraph.adjMatrix_apply, hG, hH] at heq
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3982/4035] Built BinaryAdjacencyRank.EnergyRecurrence (2.7s)
+✔ [3983/4035] Built BinaryAdjacencyRank.WeightedTruncation (4.7s)
+✔ [3984/4035] Built BinaryAdjacencyRank.TraceCellMassTransfer (3.3s)
+⚠ [3985/4035] Built CompanionChallenge (11s)
+warning: CompanionChallenge.lean:258:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:266:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:270:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:274:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:278:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:282:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:286:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:290:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:294:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:298:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:303:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:308:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:316:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:323:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:336:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:348:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:357:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:367:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:379:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:384:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:392:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:404:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:422:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:433:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:443:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:464:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:481:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:500:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:505:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:514:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:534:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:554:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:574:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:584:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:604:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:618:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:624:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:628:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:633:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:645:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:672:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:679:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:687:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:698:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:712:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:721:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:737:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:759:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:766:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:777:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:789:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:798:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:821:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:836:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:845:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:864:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:902:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:909:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:916:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:928:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:944:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:951:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:960:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:968:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:976:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:983:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:993:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1006:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1017:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1033:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1043:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1057:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1076:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1090:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1105:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1118:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1136:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1149:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1169:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1190:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1221:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1235:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1241:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1248:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1268:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1291:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1300:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1307:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1314:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1319:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1336:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1343:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1350:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1368:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1380:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1394:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1407:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1416:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1429:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1444:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1482:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1490:8: declaration uses `sorry`
+warning: CompanionChallenge.lean:1498:8: declaration uses `sorry`
+⚠ [3987/4035] Built FlatteningChallenge (4.6s)
+warning: FlatteningChallenge.lean:258:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:269:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:285:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:295:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:309:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:328:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:342:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:357:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:370:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:388:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:401:8: declaration uses `sorry`
+warning: FlatteningChallenge.lean:421:8: declaration uses `sorry`
+✔ [3989/4035] Built BinaryAdjacencyRank.RareEventMoments (3.3s)
+✔ [3990/4035] Built BinaryAdjacencyRank.ApproximateDualityGlobal (3.5s)
+✔ [3991/4035] Built BinaryAdjacencyRank.TraceParameterBudget (3.2s)
+⚠ [3992/4035] Built ReserveChallenge (3.0s)
+warning: ReserveChallenge.lean:258:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:289:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:303:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:309:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:316:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:336:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:359:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:368:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:375:8: declaration uses `sorry`
+warning: ReserveChallenge.lean:382:8: declaration uses `sorry`
+⚠ [3994/4035] Built BinaryAdjacencyRank.FourierBanks (3.0s)
+warning: BinaryAdjacencyRank/FourierBanks.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3995/4035] Built BinaryAdjacencyRank.CanonicalReserveEmbedding (3.1s)
+⚠ [3996/4035] Built BinaryAdjacencyRank.DyadicEnergy (2.5s)
+warning: BinaryAdjacencyRank/DyadicEnergy.lean:40:4: Unused tactic linter: `change
+  Real.log ((Fintype.card E : ℝ) * ∑ x : E, countingConvolutionPower μ m x ^ 2) - _ ≤ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3997/4035] Built BinaryAdjacencyRank.WeightBandEnergy (2.6s)
+warning: BinaryAdjacencyRank/WeightBandEnergy.lean:57:70: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BinaryAdjacencyRank/WeightBandEnergy.lean:58:67: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3998/4035] Built BinaryAdjacencyRank.RareClasses (2.5s)
+warning: BinaryAdjacencyRank/RareClasses.lean:27:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BinaryAdjacencyRank/RareClasses.lean:32:43: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_false, Finset.sum_const_zero, mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/RareClasses.lean:32:53: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true, Finset.sum_const_zero, mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3999/4035] Built PacketChallenge (3.8s)
+warning: PacketChallenge.lean:258:8: declaration uses `sorry`
+warning: PacketChallenge.lean:275:8: declaration uses `sorry`
+warning: PacketChallenge.lean:282:8: declaration uses `sorry`
+warning: PacketChallenge.lean:289:8: declaration uses `sorry`
+warning: PacketChallenge.lean:307:8: declaration uses `sorry`
+warning: PacketChallenge.lean:319:8: declaration uses `sorry`
+warning: PacketChallenge.lean:333:8: declaration uses `sorry`
+warning: PacketChallenge.lean:346:8: declaration uses `sorry`
+warning: PacketChallenge.lean:355:8: declaration uses `sorry`
+warning: PacketChallenge.lean:368:8: declaration uses `sorry`
+warning: PacketChallenge.lean:383:8: declaration uses `sorry`
+warning: PacketChallenge.lean:421:8: declaration uses `sorry`
+warning: PacketChallenge.lean:429:8: declaration uses `sorry`
+warning: PacketChallenge.lean:437:8: declaration uses `sorry`
+⚠ [4001/4035] Built BinaryAdjacencyRank.IndexedApproximateDuality (3.1s)
+warning: BinaryAdjacencyRank/IndexedApproximateDuality.lean:39:16: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, hne, Ne.symm hne] at hcoord
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/IndexedApproximateDuality.lean:39:38: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, Pi.single_apply, hne] at hcoord
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4002/4035] Built BinaryAdjacencyRank.WeightBandSize (1.9s)
+warning: BinaryAdjacencyRank/WeightBandSize.lean:12:60: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/WeightBandSize.lean:16:46: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ite_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [4003/4035] Built BinaryAdjacencyRank.RefinementDepth (1.0s)
+✔ [4004/4035] Built BinaryAdjacencyRank.UniformFourierBanks (2.5s)
+✔ [4005/4035] Built BinaryAdjacencyRank.AffineDualityObstruction (2.6s)
+✔ [4006/4035] Built BinaryAdjacencyRank.WeightedSubspaceConcentration (2.8s)
+✔ [4007/4035] Built BinaryAdjacencyRank.UniformCubicSquare (2.7s)
+✔ [4008/4035] Built BinaryAdjacencyRank.SpectrumBound (2.4s)
+✔ [4009/4035] Built BinaryAdjacencyRank.WeightedFlattening (2.3s)
+✔ [4010/4035] Built BinaryAdjacencyRank.RecenteredSpectrum (1.0s)
+✔ [4011/4035] Built BinaryAdjacencyRank.WeightedLossLogs (2.2s)
+✔ [4012/4035] Built BinaryAdjacencyRank.BinarySpectrum (2.0s)
+✔ [4013/4035] Built BinaryAdjacencyRank.ConvolutionFlattening (2.2s)
+✔ [4014/4035] Built BinaryAdjacencyRank.SpectrumMonotonicity (2.2s)
+✔ [4015/4035] Built BinaryAdjacencyRank.SpectrumLogBound (2.3s)
+✔ [4016/4035] Built BinaryAdjacencyRank.TraceCellIntrinsicSpectrum (2.5s)
+✔ [4017/4035] Built BinaryAdjacencyRank.PhysicalConvolutionMoments (2.6s)
+✔ [4018/4035] Built BinaryAdjacencyRank.DyadicScale (2.9s)
+✔ [4019/4035] Built BinaryAdjacencyRank.CosetMassMixing (2.4s)
+✔ [4020/4035] Built BinaryAdjacencyRank.FourierMomentMonotonicity (2.5s)
+✔ [4021/4035] Built BinaryAdjacencyRank.TraceCellMoments (2.8s)
+✔ [4022/4035] Built BinaryAdjacencyRank.GraphSpectrumSetup (4.3s)
+✔ [4023/4035] Built BinaryAdjacencyRank.DyadicScaleEnergy (2.9s)
+✔ [4024/4035] Built BinaryAdjacencyRank.SpectralCosetProduct (2.0s)
+✔ [4025/4035] Built BinaryAdjacencyRank.ManySmallFactors (2.2s)
+✔ [4026/4035] Built BinaryAdjacencyRank.FiniteTraceCellLemma (2.4s)
+✔ [4027/4035] Built BinaryAdjacencyRank.UniformGraphSpectrum (3.2s)
+✔ [4028/4035] Built BinaryAdjacencyRank.NoMajorityFourierBound (2.1s)
+✔ [4029/4035] Built BinaryAdjacencyRank.TraceConditioningBudget (2.2s)
+✔ [4030/4035] Built BinaryAdjacencyRank.UniformGraphBanks (3.4s)
+✔ [4031/4035] Built BinaryAdjacencyRank.UniformGraphBanksLargeConstant (3.2s)
+✔ [4032/4035] Built BinaryAdjacencyRank (1.8s)
+✔ [4034/4035] Built Solution (1.7s)
+Build completed successfully (4035 jobs).

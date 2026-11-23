@@ -1,0 +1,21 @@
+{
+  "challenge_module": "IterationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_sum_representation_bin",
+    "BinaryAdjacencyRank.many_positive_bias_pairs",
+    "BinaryAdjacencyRank.exists_biased_dyadic_chain",
+    "BinaryAdjacencyRank.duality_pullback_from_dyadic_bin",
+    "BinaryAdjacencyRank.duality_rollback",
+    "BinaryAdjacencyRank.duality_loss_product",
+    "BinaryAdjacencyRank.exists_large_same_sign_bias",
+    "BinaryAdjacencyRank.approximate_duality_absolute_spectrum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

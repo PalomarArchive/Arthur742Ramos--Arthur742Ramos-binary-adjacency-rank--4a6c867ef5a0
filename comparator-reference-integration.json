@@ -1,0 +1,33 @@
+{
+  "challenge_module": "ReferenceIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.binary_even_affine_sum_mem",
+    "BinaryAdjacencyRank.binary_even_main_reserve_sum_mem",
+    "BinaryAdjacencyRank.constant_completion_class_law",
+    "BinaryAdjacencyRank.normalized_constant_class_law",
+    "BinaryAdjacencyRank.exists_main_role_trace_prescription",
+    "BinaryAdjacencyRank.uniform_moment_completion_probability_bounds",
+    "BinaryAdjacencyRank.uniform_moment_sum_fibre_nonempty",
+    "BinaryAdjacencyRank.moment_completion_conditioned_marginal",
+    "BinaryAdjacencyRank.disjoint_banks_filling_injective",
+    "BinaryAdjacencyRank.physical_main_reserve_filling_injective",
+    "BinaryAdjacencyRank.physical_reference_sum_target_mem",
+    "BinaryAdjacencyRank.reserve_baseline_adjacency_sum",
+    "BinaryAdjacencyRank.physical_reserve_sum_compatibility",
+    "BinaryAdjacencyRank.exists_reserve_rows_compatible_completion",
+    "BinaryAdjacencyRank.selected_adjacency_row_sum",
+    "BinaryAdjacencyRank.even_selected_degree_adjacency_row_zero",
+    "BinaryAdjacencyRank.source_moment_completion_exponent",
+    "BinaryAdjacencyRank.eventually_source_dyadic_moment_block_length",
+    "BinaryAdjacencyRank.source_slicing_distance_rounding",
+    "BinaryAdjacencyRank.eventually_source_controller_error_budget"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

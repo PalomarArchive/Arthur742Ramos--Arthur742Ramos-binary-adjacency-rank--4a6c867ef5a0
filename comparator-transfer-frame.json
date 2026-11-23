@@ -1,0 +1,17 @@
+{
+  "challenge_module": "TransferFrameChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_balanced_sign_family_with_size_bounds",
+    "BinaryAdjacencyRank.exists_real_balanced_transfer_coefficients",
+    "BinaryAdjacencyRank.balanced_transfer_total_capacity",
+    "BinaryAdjacencyRank.exists_uniform_real_transfer_frame"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,36 @@
+Resolving dependencies
+Building Challenge
+⚠ [2237/2238] Replayed Challenge
+warning: Challenge.lean:16:8: declaration uses `sorry`
+warning: Challenge.lean:21:8: declaration uses `sorry`
+warning: Challenge.lean:29:8: declaration uses `sorry`
+warning: Challenge.lean:40:8: declaration uses `sorry`
+warning: Challenge.lean:49:8: declaration uses `sorry`
+Build completed successfully (2238 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BinaryAdjacencyRank.uniform_binary_rank_bound, BinaryAdjacencyRank.fixed_binary_rank_bound, BinaryAdjacencyRank.critical_binary_rank_bound, BinaryAdjacencyRank.uniform_minimum_binary_rank_bound, BinaryAdjacencyRank.sparse_error_reduction, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [3112/3115] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (3115 jobs).
+PANIC at LeanExport.dumpConstant LeanExport.Basic:254:48: Constant BinaryAdjacencyRank.uniform_binary_rank_bound not found in environment.
+backtrace:
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/../lib/lean/libleanshared.so(+0x962cb85) [0x7f1cd9547b85]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/../lib/lean/libleanshared.so(+0x9623727) [0x7f1cd953e727]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/../lib/lean/libleanshared.so(lean_panic_fn_borrowed+0x2b) [0x7f1cd953e80b]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/leanexport(panic spec at LeanExport.dumpConstant+0x279) [0x55dd08622d59]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/leanexport(List.forIn'.loop [arity↓] spec at LeanExport.dumpEnv+0x262) [0x55dd0863bd22]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/leanexport(LeanExport.dumpEnv [λ]+0x167) [0x55dd0863c197]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/leanexport(LeanExport.dumpEnv [boxed, λ]+0x13) [0x55dd0863c3f3]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/../lib/lean/libleanshared.so(<apply/3>+0x970) [0x7f1cd954f220]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/leanexport(LeanExport.M.run [arity↓]+0x33) [0x55dd08614863]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/../lib/lean/libleanshared.so(+0x9621107) [0x7f1cd953c107]
+/home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/../lib/lean/libleanshared.so(+0x962177a) [0x7f1cd953c77a]
+/lib/x86_64-linux-gnu/libc.so.6(+0x928bb) [0x7f1ccfd968bb]
+/lib/x86_64-linux-gnu/libc.so.6(+0x110538) [0x7f1ccfe14538]
+error: Child exited with 134
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BinaryAdjacencyRank.uniform_binary_rank_bound, BinaryAdjacencyRank.fixed_binary_rank_bound, BinaryAdjacencyRank.critical_binary_rank_bound, BinaryAdjacencyRank.uniform_minimum_binary_rank_bound, BinaryAdjacencyRank.sparse_error_reduction, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution

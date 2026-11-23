@@ -1,0 +1,32 @@
+⚠ [3112/3125] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3117/3125] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:18:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3118/3125] Replayed BinaryAdjacencyRank.FiniteCover
+warning: BinaryAdjacencyRank/FiniteCover.lean:52:35: This simp argument is unused:
+  Nat.card_prod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3119/3125] Replayed BinaryAdjacencyRank.SpectralDuality
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3123/3125] Replayed BinaryAdjacencyRank.DualityGrowth
+warning: BinaryAdjacencyRank/DualityGrowth.lean:40:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3125/3125] Built BinaryAdjacencyRank.DualityRollback (2.1s)
+Build completed successfully (3125 jobs).

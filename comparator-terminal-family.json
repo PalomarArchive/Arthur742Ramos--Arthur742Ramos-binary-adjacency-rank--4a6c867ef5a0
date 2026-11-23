@@ -1,0 +1,23 @@
+{
+  "challenge_module": "TerminalFamilyChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_terminal_registered_subclass",
+    "BinaryAdjacencyRank.finite_terminal_class_peeling",
+    "BinaryAdjacencyRank.exists_terminal_registered_cover",
+    "BinaryAdjacencyRank.exists_physical_terminal_packet_family",
+    "BinaryAdjacencyRank.packet_record_type_card",
+    "BinaryAdjacencyRank.exists_packet_record_map",
+    "BinaryAdjacencyRank.packet_record_exponential_bound",
+    "BinaryAdjacencyRank.record_fibre_discard_mass_bound",
+    "BinaryAdjacencyRank.uniform_bank_atom_bound",
+    "BinaryAdjacencyRank.finite_joint_atom_bound_of_component"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

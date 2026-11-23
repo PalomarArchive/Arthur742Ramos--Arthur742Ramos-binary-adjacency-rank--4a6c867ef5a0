@@ -1,0 +1,201 @@
+⚠ [3120/3247] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3123/3247] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3130/3247] Replayed BinaryAdjacencyRank.RareClasses
+warning: BinaryAdjacencyRank/RareClasses.lean:27:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BinaryAdjacencyRank/RareClasses.lean:32:43: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_false, Finset.sum_const_zero, mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/RareClasses.lean:32:53: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true, Finset.sum_const_zero, mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3148/3247] Replayed BinaryAdjacencyRank.WeightBandEnergy
+warning: BinaryAdjacencyRank/WeightBandEnergy.lean:57:70: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BinaryAdjacencyRank/WeightBandEnergy.lean:58:67: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3149/3247] Replayed BinaryAdjacencyRank.WeightBandSize
+warning: BinaryAdjacencyRank/WeightBandSize.lean:12:60: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/WeightBandSize.lean:16:46: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ite_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3150/3247] Replayed BinaryAdjacencyRank.FiniteCover
+warning: BinaryAdjacencyRank/FiniteCover.lean:52:35: This simp argument is unused:
+  Nat.card_prod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3803/3860] Replayed BinaryAdjacencyRank.DyadicEnergy
+warning: BinaryAdjacencyRank/DyadicEnergy.lean:40:4: Unused tactic linter: `change
+  Real.log ((Fintype.card E : ℝ) * ∑ x : E, countingConvolutionPower μ m x ^ 2) - _ ≤ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3814/3860] Replayed BinaryAdjacencyRank.UniformSpectrumBudget
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:75:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:75:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:87:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:87:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:106:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3938/3946] Replayed BinaryAdjacencyRank.RandomBanks
+warning: BinaryAdjacencyRank/RandomBanks.lean:21:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:37:6: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PMF.uniformOfFintype_apply, ENNReal.toReal_inv, ENNReal.toReal_natCast, smul_eq_mul, Finset.sum_ite_eq',
+    div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3939/3946] Replayed BinaryAdjacencyRank.FourierBanks
+warning: BinaryAdjacencyRank/FourierBanks.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3940/3946] Replayed BinaryAdjacencyRank.FourierBankBudget
+warning: BinaryAdjacencyRank/FourierBankBudget.lean:35:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3942/3946] Built BinaryAdjacencyRank.RefinementDepth (2.8s)
+✖ [3943/3946] Building BinaryAdjacencyRank.ConditionalFourier (2.9s)
+trace: .> LEAN_PATH=/workspace/binary-adjacency-rank/.lake/packages/Cli/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/batteries/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/Qq/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/aesop/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/plausible/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/checkdecls/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/AddCombi/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/PFR/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/build/lib/lean /home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean /workspace/binary-adjacency-rank/BinaryAdjacencyRank/ConditionalFourier.lean -o /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/ConditionalFourier.olean -i /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/ConditionalFourier.ilean -c /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/ConditionalFourier.c --setup /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/ConditionalFourier.setup.json --json
+warning: BinaryAdjacencyRank/ConditionalFourier.lean:25:22: This simp argument is unused:
+  LinearMap.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ZModModule.sub_eq_add, map_add, binarySign_add, map_sum, binarySign_sum, Finset.prod_mul_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/ConditionalFourier.lean:33:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+error: BinaryAdjacencyRank/ConditionalFourier.lean:75:64: unsolved goals
+I : Type u_1
+E : Type u_2
+inst✝⁸ : Fintype I
+inst✝⁷ : DecidableEq I
+inst✝⁶ : AddCommGroup E
+inst✝⁵ : Module (ZMod 2) E
+inst✝⁴ : Fintype E
+inst✝³ : FiniteDimensional (ZMod 2) E
+inst✝² : Fintype (Module.Dual (ZMod 2) E)
+A : I → Type u_3
+inst✝¹ : (i : I) → Fintype (A i)
+inst✝ : ∀ (i : I), Nonempty (A i)
+f : (i : I) → A i → E
+T : I → Module.Dual (ZMod 2) E
+v : E
+hfeasible : {x | ∑ i, f i (x i) = v}.Nonempty
+F : Finset ((i : I) → A i) := {x | ∑ i, f i (x i) = v}
+q : ℝ := ↑(Fintype.card E)
+n : ℝ := ↑(Fintype.card ((i : I) → A i))
+c : ℝ := ↑F.card
+w : ((i : I) → A i) → ℝ := fun x => ∏ i, binarySign ((T i) (f i (x i)))
+hq : q ≠ 0
+hn : n ≠ 0
+hc : c ≠ 0
+hraw :
+  ↑(Fintype.card E) * ∑ a with ∑ i, f i (a i) = v, ∏ i, binarySign ((T i) (f i (a i))) =
+    ∑ L, binarySign (L v) * ∏ i, ∑ x, binarySign ((L + T i) (f i x))
+⊢ ∑ x, binarySign (x v) * ∏ x_1, ∑ i, binarySign ((x + T x_1) (f x_1 i)) / ↑(Fintype.card (A x_1)) =
+    ∑ i, (binarySign (i v) * ∏ i_1, ∑ x, binarySign ((i + T i_1) (f i_1 x))) / ∏ i, ↑(Fintype.card (A i))
+warning: BinaryAdjacencyRank/ConditionalFourier.lean:76:15: This simp argument is unused:
+  Finset.prod_div_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [n, Fintype.card_pi, Nat.cast_prod, ← mul_div_assoc, Finset.sum_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/ConditionalFourier.lean:77:6: This simp argument is unused:
+  ← mul_div_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.prod_div_distrib, n, Fintype.card_pi, Nat.cast_prod, Finset.sum_div]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3944/3946] Built BinaryAdjacencyRank.RowTestKernel (2.9s)
+✔ [3945/3946] Built BinaryAdjacencyRank.TraceConditioningBudget (2.9s)
+✔ [3946/3946] Built BinaryAdjacencyRank.UniformCubicSquare (3.1s)
+Some required targets logged failures:
+- BinaryAdjacencyRank.ConditionalFourier
+error: build failed

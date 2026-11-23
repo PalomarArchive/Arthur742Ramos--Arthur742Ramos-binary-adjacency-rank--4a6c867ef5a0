@@ -1,0 +1,22 @@
+{
+  "challenge_module": "CanonicalReferenceSetupChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_calibrated_completed_full_reserve",
+    "BinaryAdjacencyRank.completed_reserve_reference_configuration",
+    "BinaryAdjacencyRank.physical_reference_completion_of_moments",
+    "BinaryAdjacencyRank.physical_reference_conditioned_marginal",
+    "BinaryAdjacencyRank.uniform_cell_subtype_character_average",
+    "BinaryAdjacencyRank.translated_trace_cell_physical_difference",
+    "BinaryAdjacencyRank.exists_protected_physical_reserve_setup",
+    "BinaryAdjacencyRank.eventually_source_common_trace_moment_budget",
+    "BinaryAdjacencyRank.exists_uniform_physical_graph_setup"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

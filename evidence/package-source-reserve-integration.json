@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-source-reserve-integration.json",
+  "local_theorems": 1000,
+  "audited_declarations": 1002,
+  "compared_statements": 570,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 2093,
+  "archive_sha256": "29806bb506b005ec5515881c2d965544bb74549fe515f0cb20acdba353c14748"
+}

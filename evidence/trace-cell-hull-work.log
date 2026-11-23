@@ -1,0 +1,6 @@
+BinaryAdjacencyRank/TraceCellHull.lean:84:2: error: Type mismatch: After simplification, term
+  hmem
+ has type
+  Iff (u ∈ P) (u - f v₀ ∈ W)
+but is expected to have type
+  Iff (u ∈ P) (u -ᵥ f v₀ ∈ W)

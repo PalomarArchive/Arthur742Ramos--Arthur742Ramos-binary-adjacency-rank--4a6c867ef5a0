@@ -1,0 +1,209 @@
+✖ [2312/2455] Running Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap
+error: no such file or directory (error code: 2)
+  file: /workspace/binary-adjacency-rank/.lake/packages/mathlib/Mathlib/LinearAlgebra/FreeModule/Finite/LinearMap.lean
+✖ [2317/2455] Running BinaryAdjacencyRank.StatementDefinitions
+error: BinaryAdjacencyRank/StatementDefinitions.lean: bad import 'Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap'
+✖ [2318/2455] Running BinaryAdjacencyRank.Definitions
+error: BinaryAdjacencyRank/Definitions.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+✖ [3116/3204] Running BinaryAdjacencyRank.Foundations
+error: BinaryAdjacencyRank/Foundations.lean: bad import 'BinaryAdjacencyRank.Definitions'
+✖ [3117/3204] Running BinaryAdjacencyRank.MatrixLemmas
+error: BinaryAdjacencyRank/MatrixLemmas.lean: bad import 'BinaryAdjacencyRank.Foundations'
+✖ [3128/3204] Running BinaryAdjacencyRank.SparseErrors
+error: BinaryAdjacencyRank/SparseErrors.lean: bad import 'BinaryAdjacencyRank.MatrixLemmas'
+✖ [3129/3204] Running BinaryAdjacencyRank.Corollaries
+error: BinaryAdjacencyRank/Corollaries.lean: bad import 'BinaryAdjacencyRank.Foundations'
+✖ [3130/3204] Running BinaryAdjacencyRank.DensityIncrement
+error: BinaryAdjacencyRank/DensityIncrement.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/DensityIncrement.lean: bad import 'BinaryAdjacencyRank.Foundations'
+✖ [3131/3204] Running BinaryAdjacencyRank.RepresentationDefinitions
+error: BinaryAdjacencyRank/RepresentationDefinitions.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/RepresentationDefinitions.lean: bad import 'BinaryAdjacencyRank.Definitions'
+✖ [3132/3204] Running BinaryAdjacencyRank.BinaryRepresentation
+error: BinaryAdjacencyRank/BinaryRepresentation.lean: bad import 'BinaryAdjacencyRank.DensityIncrement'
+error: BinaryAdjacencyRank/BinaryRepresentation.lean: bad import 'BinaryAdjacencyRank.RepresentationDefinitions'
+✖ [3133/3204] Running BinaryAdjacencyRank.FourierDefinitions
+error: BinaryAdjacencyRank/FourierDefinitions.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/FourierDefinitions.lean: bad import 'BinaryAdjacencyRank.DensityIncrement'
+✖ [3134/3204] Running BinaryAdjacencyRank.FourierGap
+error: BinaryAdjacencyRank/FourierGap.lean: bad import 'BinaryAdjacencyRank.FourierDefinitions'
+✖ [3135/3204] Running BinaryAdjacencyRank.TraceMultiplicity
+error: BinaryAdjacencyRank/TraceMultiplicity.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/TraceMultiplicity.lean: bad import 'BinaryAdjacencyRank.BinaryRepresentation'
+error: BinaryAdjacencyRank/TraceMultiplicity.lean: bad import 'BinaryAdjacencyRank.FourierGap'
+✖ [3136/3204] Running BinaryAdjacencyRank.FiniteCover
+error: BinaryAdjacencyRank/FiniteCover.lean: bad import 'BinaryAdjacencyRank.Foundations'
+✖ [3763/3801] Running BinaryAdjacencyRank.PFRBridge
+error: BinaryAdjacencyRank/PFRBridge.lean: bad import 'BinaryAdjacencyRank.FiniteCover'
+✖ [3783/3801] Running BinaryAdjacencyRank.BSGBridge
+error: BinaryAdjacencyRank/BSGBridge.lean: bad import 'BinaryAdjacencyRank.PFRBridge'
+✖ [3784/3801] Running BinaryAdjacencyRank.BinaryCharacters
+error: BinaryAdjacencyRank/BinaryCharacters.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/BinaryCharacters.lean: bad import 'BinaryAdjacencyRank.FourierDefinitions'
+✖ [3785/3801] Running BinaryAdjacencyRank.SpectralDuality
+error: BinaryAdjacencyRank/SpectralDuality.lean: bad import 'BinaryAdjacencyRank.BinaryCharacters'
+error: BinaryAdjacencyRank/SpectralDuality.lean: bad import 'BinaryAdjacencyRank.FiniteCover'
+✖ [3786/3801] Running BinaryAdjacencyRank.ApproximateDualityBase
+error: BinaryAdjacencyRank/ApproximateDualityBase.lean: bad import 'BinaryAdjacencyRank.BSGBridge'
+error: BinaryAdjacencyRank/ApproximateDualityBase.lean: bad import 'BinaryAdjacencyRank.SpectralDuality'
+✖ [3787/3801] Running BinaryAdjacencyRank.DyadicBins
+error: BinaryAdjacencyRank/DyadicBins.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/DyadicBins.lean: bad import 'BinaryAdjacencyRank.FiniteCover'
+✖ [3788/3801] Running BinaryAdjacencyRank.DualityPullback
+error: BinaryAdjacencyRank/DualityPullback.lean: bad import 'BinaryAdjacencyRank.SpectralDuality'
+error: BinaryAdjacencyRank/DualityPullback.lean: bad import 'BinaryAdjacencyRank.DyadicBins'
+✖ [3789/3801] Running BinaryAdjacencyRank.SpectralStep
+error: BinaryAdjacencyRank/SpectralStep.lean: bad import 'BinaryAdjacencyRank.BinaryCharacters'
+error: BinaryAdjacencyRank/SpectralStep.lean: bad import 'BinaryAdjacencyRank.DyadicBins'
+✖ [3790/3801] Running BinaryAdjacencyRank.DualityGrowth
+error: BinaryAdjacencyRank/DualityGrowth.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/DualityGrowth.lean: bad import 'BinaryAdjacencyRank.Foundations'
+✖ [3791/3801] Running BinaryAdjacencyRank.DualityChain
+error: BinaryAdjacencyRank/DualityChain.lean: bad import 'BinaryAdjacencyRank.SpectralStep'
+error: BinaryAdjacencyRank/DualityChain.lean: bad import 'BinaryAdjacencyRank.DualityGrowth'
+✖ [3792/3801] Running BinaryAdjacencyRank.DualityRollback
+error: BinaryAdjacencyRank/DualityRollback.lean: bad import 'BinaryAdjacencyRank.DualityPullback'
+error: BinaryAdjacencyRank/DualityRollback.lean: bad import 'BinaryAdjacencyRank.DualityChain'
+✖ [3793/3801] Running BinaryAdjacencyRank.SpectralSignSelection
+error: BinaryAdjacencyRank/SpectralSignSelection.lean: bad import 'BinaryAdjacencyRank.DualityChain'
+✖ [3794/3801] Running BinaryAdjacencyRank.ApproximateDualityIteration
+error: BinaryAdjacencyRank/ApproximateDualityIteration.lean: bad import 'BinaryAdjacencyRank.ApproximateDualityBase'
+error: BinaryAdjacencyRank/ApproximateDualityIteration.lean: bad import 'BinaryAdjacencyRank.DualityRollback'
+error: BinaryAdjacencyRank/ApproximateDualityIteration.lean: bad import 'BinaryAdjacencyRank.SpectralSignSelection'
+✖ [3795/3801] Running BinaryAdjacencyRank.DualityLosses
+error: BinaryAdjacencyRank/DualityLosses.lean: bad import 'BinaryAdjacencyRank.DualityGrowth'
+✖ [3796/3801] Running BinaryAdjacencyRank.ApproximateDuality
+error: BinaryAdjacencyRank/ApproximateDuality.lean: bad import 'BinaryAdjacencyRank.ApproximateDualityIteration'
+error: BinaryAdjacencyRank/ApproximateDuality.lean: bad import 'BinaryAdjacencyRank.DualityLosses'
+✖ [3797/3801] Running BinaryAdjacencyRank.BiasSelection
+error: BinaryAdjacencyRank/BiasSelection.lean: bad import 'BinaryAdjacencyRank.BinaryCharacters'
+✖ [3798/3801] Running BinaryAdjacencyRank.ApproximateDualityGlobal
+error: BinaryAdjacencyRank/ApproximateDualityGlobal.lean: bad import 'BinaryAdjacencyRank.ApproximateDuality'
+error: BinaryAdjacencyRank/ApproximateDualityGlobal.lean: bad import 'BinaryAdjacencyRank.BiasSelection'
+✖ [3799/3801] Running BinaryAdjacencyRank.IndexedApproximateDuality
+error: BinaryAdjacencyRank/IndexedApproximateDuality.lean: bad import 'BinaryAdjacencyRank.ApproximateDualityGlobal'
+✖ [3800/3801] Running BinaryAdjacencyRank.RectangleAnnihilator
+error: BinaryAdjacencyRank/RectangleAnnihilator.lean: bad import 'BinaryAdjacencyRank.DensityIncrement'
+✖ [3802/3831] Running BinaryAdjacencyRank.AffineDualityObstruction
+error: BinaryAdjacencyRank/AffineDualityObstruction.lean: bad import 'BinaryAdjacencyRank.IndexedApproximateDuality'
+error: BinaryAdjacencyRank/AffineDualityObstruction.lean: bad import 'BinaryAdjacencyRank.RectangleAnnihilator'
+✖ [3803/3831] Running BinaryAdjacencyRank.SpectrumBound
+error: BinaryAdjacencyRank/SpectrumBound.lean: bad import 'BinaryAdjacencyRank.AffineDualityObstruction'
+✖ [3804/3831] Running BinaryAdjacencyRank.RecenteredMass
+error: BinaryAdjacencyRank/RecenteredMass.lean: bad import 'BinaryAdjacencyRank.FourierDefinitions'
+✖ [3805/3831] Running BinaryAdjacencyRank.RecenteredSpectrum
+error: BinaryAdjacencyRank/RecenteredSpectrum.lean: bad import 'BinaryAdjacencyRank.RecenteredMass'
+error: BinaryAdjacencyRank/RecenteredSpectrum.lean: bad import 'BinaryAdjacencyRank.SpectrumBound'
+✖ [3806/3831] Running BinaryAdjacencyRank.DualityLogBounds
+error: BinaryAdjacencyRank/DualityLogBounds.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/DualityLogBounds.lean: bad import 'BinaryAdjacencyRank.DualityGrowth'
+✖ [3807/3831] Running BinaryAdjacencyRank.BinarySpectrum
+error: BinaryAdjacencyRank/BinarySpectrum.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/BinarySpectrum.lean: bad import 'BinaryAdjacencyRank.RecenteredSpectrum'
+error: BinaryAdjacencyRank/BinarySpectrum.lean: bad import 'BinaryAdjacencyRank.DualityLogBounds'
+✖ [3808/3831] Running BinaryAdjacencyRank.DualityStage
+error: BinaryAdjacencyRank/DualityStage.lean: bad import 'BinaryAdjacencyRank.StatementDefinitions'
+error: BinaryAdjacencyRank/DualityStage.lean: bad import 'BinaryAdjacencyRank.DualityGrowth'
+✖ [3809/3831] Running BinaryAdjacencyRank.SpectrumLogBound
+error: BinaryAdjacencyRank/SpectrumLogBound.lean: bad import 'BinaryAdjacencyRank.BinarySpectrum'
+error: BinaryAdjacencyRank/SpectrumLogBound.lean: bad import 'BinaryAdjacencyRank.DualityStage'
+✖ [3810/3831] Running BinaryAdjacencyRank.GraphSpectrumSetup
+error: BinaryAdjacencyRank/GraphSpectrumSetup.lean: bad import 'BinaryAdjacencyRank.TraceMultiplicity'
+error: BinaryAdjacencyRank/GraphSpectrumSetup.lean: bad import 'BinaryAdjacencyRank.SpectrumLogBound'
+✖ [3811/3831] Running BinaryAdjacencyRank.SpectrumParameters
+error: BinaryAdjacencyRank/SpectrumParameters.lean: bad import 'BinaryAdjacencyRank.DualityLogBounds'
+error: BinaryAdjacencyRank/SpectrumParameters.lean: bad import 'BinaryAdjacencyRank.DualityStage'
+✖ [3812/3831] Running BinaryAdjacencyRank.UniformSpectrumErrors
+error: BinaryAdjacencyRank/UniformSpectrumErrors.lean: bad import 'BinaryAdjacencyRank.SpectrumParameters'
+✖ [3813/3831] Running BinaryAdjacencyRank.UniformSpectrumDimension
+error: BinaryAdjacencyRank/UniformSpectrumDimension.lean: bad import 'BinaryAdjacencyRank.UniformSpectrumErrors'
+✖ [3814/3831] Running BinaryAdjacencyRank.UniformSpectrumBudget
+error: BinaryAdjacencyRank/UniformSpectrumBudget.lean: bad import 'BinaryAdjacencyRank.UniformSpectrumDimension'
+✖ [3815/3831] Running BinaryAdjacencyRank.UniformGraphSpectrum
+error: BinaryAdjacencyRank/UniformGraphSpectrum.lean: bad import 'BinaryAdjacencyRank.GraphSpectrumSetup'
+error: BinaryAdjacencyRank/UniformGraphSpectrum.lean: bad import 'BinaryAdjacencyRank.UniformSpectrumBudget'
+✖ [3816/3831] Running BinaryAdjacencyRank
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.Definitions'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.Foundations'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.SparseErrors'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.Corollaries'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.DensityIncrement'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.BinaryRepresentation'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.FourierGap'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.TraceMultiplicity'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.PFRBridge'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.ApproximateDualityBase'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.ApproximateDuality'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.SpectrumBound'
+error: BinaryAdjacencyRank.lean: bad import 'BinaryAdjacencyRank.UniformGraphSpectrum'
+✖ [3818/3831] Running Challenge
+error: Challenge.lean: bad import 'Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap'
+✖ [3820/3831] Running AlgebraChallenge
+error: AlgebraChallenge.lean: bad import 'Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap'
+✖ [3822/3831] Running AdditiveChallenge
+error: AdditiveChallenge.lean: bad import 'Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap'
+✖ [3824/3831] Running IterationChallenge
+error: IterationChallenge.lean: bad import 'Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap'
+✖ [3826/3831] Running SpectrumChallenge
+error: SpectrumChallenge.lean: bad import 'Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap'
+✖ [3828/3831] Running UniformSpectrumChallenge
+error: UniformSpectrumChallenge.lean: bad import 'Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap'
+✖ [3830/3831] Running Solution
+error: Solution.lean: bad import 'BinaryAdjacencyRank'
+Some required targets logged failures:
+- Mathlib.LinearAlgebra.FreeModule.Finite.LinearMap
+- BinaryAdjacencyRank.StatementDefinitions
+- BinaryAdjacencyRank.Definitions
+- BinaryAdjacencyRank.Foundations
+- BinaryAdjacencyRank.MatrixLemmas
+- BinaryAdjacencyRank.SparseErrors
+- BinaryAdjacencyRank.Corollaries
+- BinaryAdjacencyRank.DensityIncrement
+- BinaryAdjacencyRank.RepresentationDefinitions
+- BinaryAdjacencyRank.BinaryRepresentation
+- BinaryAdjacencyRank.FourierDefinitions
+- BinaryAdjacencyRank.FourierGap
+- BinaryAdjacencyRank.TraceMultiplicity
+- BinaryAdjacencyRank.FiniteCover
+- BinaryAdjacencyRank.PFRBridge
+- BinaryAdjacencyRank.BSGBridge
+- BinaryAdjacencyRank.BinaryCharacters
+- BinaryAdjacencyRank.SpectralDuality
+- BinaryAdjacencyRank.ApproximateDualityBase
+- BinaryAdjacencyRank.DyadicBins
+- BinaryAdjacencyRank.DualityPullback
+- BinaryAdjacencyRank.SpectralStep
+- BinaryAdjacencyRank.DualityGrowth
+- BinaryAdjacencyRank.DualityChain
+- BinaryAdjacencyRank.DualityRollback
+- BinaryAdjacencyRank.SpectralSignSelection
+- BinaryAdjacencyRank.ApproximateDualityIteration
+- BinaryAdjacencyRank.DualityLosses
+- BinaryAdjacencyRank.ApproximateDuality
+- BinaryAdjacencyRank.BiasSelection
+- BinaryAdjacencyRank.ApproximateDualityGlobal
+- BinaryAdjacencyRank.IndexedApproximateDuality
+- BinaryAdjacencyRank.RectangleAnnihilator
+- BinaryAdjacencyRank.AffineDualityObstruction
+- BinaryAdjacencyRank.SpectrumBound
+- BinaryAdjacencyRank.RecenteredMass
+- BinaryAdjacencyRank.RecenteredSpectrum
+- BinaryAdjacencyRank.DualityLogBounds
+- BinaryAdjacencyRank.BinarySpectrum
+- BinaryAdjacencyRank.DualityStage
+- BinaryAdjacencyRank.SpectrumLogBound
+- BinaryAdjacencyRank.GraphSpectrumSetup
+- BinaryAdjacencyRank.SpectrumParameters
+- BinaryAdjacencyRank.UniformSpectrumErrors
+- BinaryAdjacencyRank.UniformSpectrumDimension
+- BinaryAdjacencyRank.UniformSpectrumBudget
+- BinaryAdjacencyRank.UniformGraphSpectrum
+- BinaryAdjacencyRank
+- Challenge
+- AlgebraChallenge
+- AdditiveChallenge
+- IterationChallenge
+- SpectrumChallenge
+- UniformSpectrumChallenge
+- Solution
+error: build failed

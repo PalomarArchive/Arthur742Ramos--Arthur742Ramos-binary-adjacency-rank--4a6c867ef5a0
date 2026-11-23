@@ -1,0 +1,218 @@
+✔ [3768/3828] Built BinaryAdjacencyRank.StatementDefinitions (3.4s)
+⚠ [3770/3830] Built Challenge (3.6s)
+warning: Challenge.lean:200:8: declaration uses `sorry`
+warning: Challenge.lean:204:8: declaration uses `sorry`
+warning: Challenge.lean:211:8: declaration uses `sorry`
+warning: Challenge.lean:220:8: declaration uses `sorry`
+warning: Challenge.lean:224:8: declaration uses `sorry`
+⚠ [3772/3830] Built AlgebraChallenge (3.9s)
+warning: AlgebraChallenge.lean:200:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:204:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:208:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:212:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:216:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:220:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:224:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:228:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:232:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:237:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:242:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:250:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:257:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:270:8: declaration uses `sorry`
+warning: AlgebraChallenge.lean:282:8: declaration uses `sorry`
+⚠ [3774/3830] Built AdditiveChallenge (3.8s)
+warning: AdditiveChallenge.lean:200:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:210:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:222:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:227:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:235:8: declaration uses `sorry`
+warning: AdditiveChallenge.lean:247:8: declaration uses `sorry`
+⚠ [3776/3830] Built IterationChallenge (4.3s)
+warning: IterationChallenge.lean:200:8: declaration uses `sorry`
+warning: IterationChallenge.lean:211:8: declaration uses `sorry`
+warning: IterationChallenge.lean:221:8: declaration uses `sorry`
+warning: IterationChallenge.lean:242:8: declaration uses `sorry`
+warning: IterationChallenge.lean:259:8: declaration uses `sorry`
+warning: IterationChallenge.lean:278:8: declaration uses `sorry`
+warning: IterationChallenge.lean:283:8: declaration uses `sorry`
+warning: IterationChallenge.lean:292:8: declaration uses `sorry`
+✔ [3778/3830] Built BinaryAdjacencyRank.Definitions (1.6s)
+⚠ [3779/3830] Built SpectrumChallenge (2.8s)
+warning: SpectrumChallenge.lean:200:8: declaration uses `sorry`
+warning: SpectrumChallenge.lean:220:8: declaration uses `sorry`
+warning: SpectrumChallenge.lean:240:8: declaration uses `sorry`
+warning: SpectrumChallenge.lean:250:8: declaration uses `sorry`
+⚠ [3781/3830] Built UniformSpectrumChallenge (2.4s)
+warning: UniformSpectrumChallenge.lean:200:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:214:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:220:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:224:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:229:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:241:8: declaration uses `sorry`
+✔ [3783/3830] Built BinaryAdjacencyRank.RepresentationDefinitions (1.4s)
+⚠ [3784/3830] Built BinaryAdjacencyRank.Foundations (2.3s)
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3785/3830] Built BinaryAdjacencyRank.MatrixLemmas (3.0s)
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:23:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:50:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:65:26: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:65:26: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:57:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/MatrixLemmas.lean:62:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3786/3830] Built BinaryAdjacencyRank.FiniteCover (3.1s)
+warning: BinaryAdjacencyRank/FiniteCover.lean:52:35: This simp argument is unused:
+  Nat.card_prod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3787/3830] Built BinaryAdjacencyRank.DualityGrowth (3.1s)
+✔ [3788/3830] Built BinaryAdjacencyRank.Corollaries (3.3s)
+✔ [3789/3830] Built BinaryAdjacencyRank.DensityIncrement (3.5s)
+✔ [3790/3830] Built BinaryAdjacencyRank.DyadicBins (2.9s)
+⚠ [3791/3830] Built BinaryAdjacencyRank.SparseErrors (3.5s)
+warning: BinaryAdjacencyRank/SparseErrors.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:58:15: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:58:17: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:59:19: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:164:10: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [A, hD]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: BinaryAdjacencyRank/SparseErrors.lean:161:31: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, Matrix.add_apply, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3792/3830] Built BinaryAdjacencyRank.DualityStage (3.2s)
+✔ [3793/3830] Built BinaryAdjacencyRank.DualityLogBounds (4.1s)
+✔ [3794/3830] Built BinaryAdjacencyRank.PFRBridge (4.6s)
+✔ [3795/3830] Built BinaryAdjacencyRank.FourierDefinitions (2.2s)
+✔ [3796/3830] Built BinaryAdjacencyRank.DualityLosses (2.9s)
+⚠ [3797/3830] Built BinaryAdjacencyRank.BinaryRepresentation (3.2s)
+warning: BinaryAdjacencyRank/BinaryRepresentation.lean:152:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [SimpleGraph.adjMatrix, hadj] at heq
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3798/3830] Built BinaryAdjacencyRank.RectangleAnnihilator (3.9s)
+✔ [3799/3830] Built BinaryAdjacencyRank.SpectrumParameters (3.2s)
+⚠ [3800/3830] Built BinaryAdjacencyRank.BinaryCharacters (3.9s)
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3801/3830] Built BinaryAdjacencyRank.RecenteredMass (3.2s)
+✔ [3802/3830] Built BinaryAdjacencyRank.FourierGap (4.0s)
+✔ [3803/3830] Built BinaryAdjacencyRank.UniformSpectrumErrors (3.9s)
+✔ [3804/3830] Built BinaryAdjacencyRank.BSGBridge (6.3s)
+✔ [3805/3830] Built BinaryAdjacencyRank.BiasSelection (3.0s)
+✔ [3806/3830] Built BinaryAdjacencyRank.SpectralStep (3.9s)
+✔ [3807/3830] Built BinaryAdjacencyRank.TraceMultiplicity (3.2s)
+✔ [3808/3830] Built BinaryAdjacencyRank.UniformSpectrumDimension (2.9s)
+⚠ [3809/3830] Built BinaryAdjacencyRank.SpectralDuality (3.6s)
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3810/3830] Built BinaryAdjacencyRank.DualityChain (2.2s)
+⚠ [3811/3830] Built BinaryAdjacencyRank.UniformSpectrumBudget (2.8s)
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:75:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:75:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:87:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:87:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/UniformSpectrumBudget.lean:106:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3812/3830] Built BinaryAdjacencyRank.DualityPullback (2.8s)
+✔ [3813/3830] Built BinaryAdjacencyRank.ApproximateDualityBase (3.3s)
+✔ [3814/3830] Built BinaryAdjacencyRank.SpectralSignSelection (2.2s)
+✔ [3815/3830] Built BinaryAdjacencyRank.DualityRollback (2.2s)
+✔ [3816/3830] Built BinaryAdjacencyRank.ApproximateDualityIteration (2.5s)
+✔ [3817/3830] Built BinaryAdjacencyRank.ApproximateDuality (3.5s)
+✔ [3818/3830] Built BinaryAdjacencyRank.ApproximateDualityGlobal (2.5s)
+⚠ [3819/3830] Built BinaryAdjacencyRank.IndexedApproximateDuality (2.3s)
+warning: BinaryAdjacencyRank/IndexedApproximateDuality.lean:39:16: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, hne, Ne.symm hne] at hcoord
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/IndexedApproximateDuality.lean:39:38: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, Pi.single_apply, hne] at hcoord
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3820/3830] Built BinaryAdjacencyRank.AffineDualityObstruction (2.2s)
+✔ [3821/3830] Built BinaryAdjacencyRank.SpectrumBound (2.5s)
+✔ [3822/3830] Built BinaryAdjacencyRank.RecenteredSpectrum (2.2s)
+✔ [3823/3830] Built BinaryAdjacencyRank.BinarySpectrum (2.2s)
+✔ [3824/3830] Built BinaryAdjacencyRank.SpectrumLogBound (1.0s)
+✔ [3825/3830] Built BinaryAdjacencyRank.GraphSpectrumSetup (3.3s)
+✔ [3826/3830] Built BinaryAdjacencyRank.UniformGraphSpectrum (3.2s)
+✔ [3827/3830] Built BinaryAdjacencyRank (1.7s)
+✔ [3829/3830] Built Solution (1.0s)
+Build completed successfully (3830 jobs).

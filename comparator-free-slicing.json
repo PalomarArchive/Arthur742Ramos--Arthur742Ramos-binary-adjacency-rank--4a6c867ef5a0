@@ -1,0 +1,23 @@
+{
+  "challenge_module": "FreeSlicingChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.independent_sum_tail_of_approximate_means",
+    "BinaryAdjacencyRank.conditioned_product_marginal_density",
+    "BinaryAdjacencyRank.simultaneous_column_tail_of_density",
+    "BinaryAdjacencyRank.uniform_completion_conditioned_marginal",
+    "BinaryAdjacencyRank.weighted_sum_mixing_of_gap",
+    "BinaryAdjacencyRank.weighted_completion_conditioned_marginal",
+    "BinaryAdjacencyRank.exists_conditioned_joint_good_pair",
+    "BinaryAdjacencyRank.exists_sum_constrained_good_columns",
+    "BinaryAdjacencyRank.exists_uniform_bank_label_extension",
+    "BinaryAdjacencyRank.exists_free_coordinate_weight_slicing"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

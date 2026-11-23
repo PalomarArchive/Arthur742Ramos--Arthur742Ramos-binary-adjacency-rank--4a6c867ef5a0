@@ -1,0 +1,27 @@
+{
+  "challenge_module": "FullReserveChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_balanced_binary_panel_family",
+    "BinaryAdjacencyRank.exists_balanced_panel_controller_sets",
+    "BinaryAdjacencyRank.exists_source_panel_top_scale",
+    "BinaryAdjacencyRank.source_top_panel_capacity",
+    "BinaryAdjacencyRank.source_panel_pair_budget",
+    "BinaryAdjacencyRank.exists_binary_reserve_selection_amalgamation",
+    "BinaryAdjacencyRank.exists_block_choice_anchors",
+    "BinaryAdjacencyRank.exists_even_defect_full_reserve",
+    "BinaryAdjacencyRank.exists_fixed_reserve_graph_with_loads",
+    "BinaryAdjacencyRank.exists_full_reserve_graph",
+    "BinaryAdjacencyRank.exists_full_reserve_ordinary_allocation",
+    "BinaryAdjacencyRank.moment_uniform_conditioned_block_marginal",
+    "BinaryAdjacencyRank.exists_three_reserve_selection_amalgamation",
+    "BinaryAdjacencyRank.exists_uniform_graph_construction_setup"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,66 @@
+BinaryAdjacencyRank/UniformSpectrumBudget.lean:23:4: error: No goals to be solved
+BinaryAdjacencyRank/UniformSpectrumBudget.lean:26:63: error: unsolved goals
+H lam κ z : ℝ
+hlam₀ : 0 < lam
+hlam₁ : lam ≤ 1
+hκ : 0 ≤ κ
+hz : 0 ≤ z
+hH : H ≤ κ * lam * z / 2
+hlog₀ : 0 ≤ Real.log 2
+hlog₁ : Real.log 2 ≤ 1
+hm : H * (1 + Real.log 2 / lam) ≤ κ * z / 2 * (lam + Real.log 2)
+hform : κ * lam * z / 2 * (1 + Real.log 2 / lam) = κ * z / 2 * (lam + Real.log 2)
+⊢ 0 ≤ ?m.228
+BinaryAdjacencyRank/UniformSpectrumBudget.lean:106:53: error: unsolved goals
+c₀ κ : ℝ
+hc₀ : 0 < c₀
+hc₀₁ : c₀ ≤ 1
+hκ : 0 < κ
+hκ₁ : κ ≤ 1
+c₁ : ℝ := κ / 6400
+A : ℝ := Real.log 2 / (c₁ * c₀)
+C : ℝ := 3 * Real.log 2 + Real.log 2 ^ 2 / (c₁ * c₀)
+s : ℝ := Real.log (6400 / κ)
+C₁ : ℝ := C + s
+hc₁ : 0 < c₁
+hlog2 : 0 < Real.log 2
+hlog4 : 0 < Real.log 4
+hA : 0 ≤ A
+hC : 0 < C
+hs : 0 ≤ s
+hC₁ : 0 < C₁
+hexps : Real.exp (-s) = κ / 6400
+hdimerror :
+  ∀ᶠ (z : ℝ) in atTop,
+    ∀ (F : ℝ) (n t : ℕ),
+      1 ≤ F →
+        F ^ 3 ≤ Real.log z → ↑n ≤ z * F → ↑t < 3 + A * F ^ 2 → (↑t + 1) * Real.log (↑n + 2) * F / z < κ * c₀ / 6400
+hgeoerror :
+  ∀ᶠ (z : ℝ) in atTop,
+    ∀ (F : ℝ), 1 ≤ F → F ^ 3 ≤ Real.log z → Real.exp (C * F ^ 2) * F / z < κ * c₀ / (6400 * Real.log 4)
+z : ℝ
+hde :
+  ∀ (F : ℝ) (n t : ℕ),
+    1 ≤ F → F ^ 3 ≤ Real.log z → ↑n ≤ z * F → ↑t < 3 + A * F ^ 2 → (↑t + 1) * Real.log (↑n + 2) * F / z < κ * c₀ / 6400
+hge : ∀ (F : ℝ), 1 ≤ F → F ^ 3 ≤ Real.log z → Real.exp (C * F ^ 2) * F / z < κ * c₀ / (6400 * Real.log 4)
+hz : 0 < z
+F : ℝ
+n : ℕ
+hF : 1 ≤ F
+hcubic : F ^ 3 ≤ Real.log z
+hdim : ↑n ≤ z * F
+lam : ℝ := c₀ / F
+θ : ℝ := lam * z * Real.exp (-C₁ * F ^ 2)
+K : ℝ := Real.exp (c₁ * lam * z)
+t : ℕ := dualityStage n K
+hFpos : 0 < F
+hlam : 0 < lam
+hlam₁ : lam ≤ 1
+ht : ↑t < 3 + A * F ^ 2
+hstage : ↑t * Real.log 2 ≤ C * F ^ 2
+hT : 2 ^ t ≤ Real.exp (C * F ^ 2)
+hconvert : ∀ (D : ℝ), D * F / z < κ * c₀ / 6400 → D ≤ κ * lam * z / 6400
+hD : (↑t + 1) * Real.log (↑n + 2) ≤ κ * lam * z / 6400
+hG : 2 ^ t * Real.log 4 ≤ κ * lam * z / 6400
+hθ : 2 ^ t * θ ≤ κ * lam * z / 6400
+⊢ κ * lam * z * (1 / 6400) ≤ κ * lam * z * (1 / 6400)

@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-packet-slicing-integration.json",
+  "local_theorems": 917,
+  "audited_declarations": 919,
+  "compared_statements": 487,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1770,
+  "archive_sha256": "7e41abe307fe3258bd2c3f9b68a42e5721d64399ec5dc5ee883fb6910851880f"
+}

@@ -1,0 +1,55 @@
+⚠ [3116/3131] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3119/3131] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✖ [3129/3131] Building BinaryAdjacencyRank.PhysicalSumMixing (2.0s)
+trace: .> LEAN_PATH=/workspace/binary-adjacency-rank/.lake/packages/Cli/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/batteries/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/Qq/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/aesop/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/plausible/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/checkdecls/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/AddCombi/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/PFR/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/build/lib/lean /home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean /workspace/binary-adjacency-rank/BinaryAdjacencyRank/PhysicalSumMixing.lean -o /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/PhysicalSumMixing.olean -i /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/PhysicalSumMixing.ilean -c /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/PhysicalSumMixing.c --setup /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/PhysicalSumMixing.setup.json --json
+warning: BinaryAdjacencyRank/PhysicalSumMixing.lean:27:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: BinaryAdjacencyRank/PhysicalSumMixing.lean:32:26: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ i, ?f ↑i
+in the target expression
+  (∑ x, binarySign (L (f i ↑x))) / ↑(X i).card = binaryFourier (f i) (X i) L
+
+I : Type u_1
+J : Type u_2
+V : Type u_3
+E : Type u_4
+inst✝⁷ : Fintype I
+inst✝⁶ : Nonempty I
+inst✝⁵ : Fintype J
+inst✝⁴ : AddCommGroup E
+inst✝³ : Module (ZMod 2) E
+inst✝² : Fintype E
+inst✝¹ : FiniteDimensional (ZMod 2) E
+inst✝ : Fintype (Module.Dual (ZMod 2) E)
+X : I ⊕ J → Finset V
+hX : ∀ (i : I ⊕ J), (X i).Nonempty
+f : I ⊕ J → V → E
+E₀ g : ℝ
+hmoment : ∀ (i : I), ∑ L, |binaryFourier (f (Sum.inl i)) (X (Sum.inl i)) L| ^ Fintype.card I ≤ Real.exp E₀
+hgap : ∀ (j : J) (L : Module.Dual (ZMod 2) E), L ≠ 0 → |binaryFourier (f (Sum.inr j)) (X (Sum.inr j)) L| ≤ 1 - g
+v : E
+A : I ⊕ J → Type (max 0 u_3) := fun i => ↥(X i)
+this : ∀ (i : I ⊕ J), Nonempty (A i) := fun i => Finset.Nonempty.to_subtype (hX i)
+i : I ⊕ J
+L : Module.Dual (ZMod 2) E
+⊢ (∑ x, binarySign (L (f i ↑x))) / ↑(X i).card = binaryFourier (f i) (X i) L
+✔ [3130/3131] Built BinaryAdjacencyRank.ConvolutionPowers (2.1s)
+✔ [3131/3131] Built BinaryAdjacencyRank.PhysicalBinaryLaw (1.7s)
+Some required targets logged failures:
+- BinaryAdjacencyRank.PhysicalSumMixing
+error: build failed

@@ -1,0 +1,39 @@
+BinaryAdjacencyRank/MatrixLemmas.lean:23:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+BinaryAdjacencyRank/MatrixLemmas.lean:50:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BinaryAdjacencyRank/MatrixLemmas.lean:57:4: error: unsolved goals
+case pos
+N : ℕ
+G : SimpleGraph (Fin N)
+A : Matrix (Fin N) (Fin N) (ZMod 2)
+s : Finset (Fin N)
+hoff : ∀ x ∈ s, ∀ y ∈ s, x ≠ y → A x y = SimpleGraph.adjMatrix (ZMod 2) G x y
+hdiag : ∀ x ∈ s, A x x = 1
+this : DecidableRel Gᶜ.Adj := fun x x_1 => Classical.propDecidable (Gᶜ.Adj x x_1)
+A' : Matrix (↥s) (↥s) (ZMod 2) := A.submatrix (fun x => ↑x) fun x => ↑x
+x y : ↥s
+h : ↑x = ↑y
+⊢ 0 = 2
+BinaryAdjacencyRank/MatrixLemmas.lean:60:6: error: unsolved goals
+case pos
+N : ℕ
+G : SimpleGraph (Fin N)
+A : Matrix (Fin N) (Fin N) (ZMod 2)
+s : Finset (Fin N)
+hoff : ∀ x ∈ s, ∀ y ∈ s, x ≠ y → A x y = SimpleGraph.adjMatrix (ZMod 2) G x y
+hdiag : ∀ x ∈ s, A x x = 1
+this : DecidableRel Gᶜ.Adj := fun x x_1 => Classical.propDecidable (Gᶜ.Adj x x_1)
+A' : Matrix (↥s) (↥s) (ZMod 2) := A.submatrix (fun x => ↑x) fun x => ↑x
+x y : ↥s
+h : ¬↑x = ↑y
+hadj : G.Adj ↑x ↑y
+hA : A ↑x ↑y = 1
+⊢ 0 = 2

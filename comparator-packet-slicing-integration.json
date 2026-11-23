@@ -1,0 +1,30 @@
+{
+  "challenge_module": "PacketSlicingIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.sum_affine_adjacency_records",
+    "BinaryAdjacencyRank.affine_packet_sum_record_registered",
+    "BinaryAdjacencyRank.conditioned_product_rectangle_factorization",
+    "BinaryAdjacencyRank.constant_class_event_product_factorization",
+    "BinaryAdjacencyRank.exists_four_record_terminal_packet_family",
+    "BinaryAdjacencyRank.packet_record_regular_scale_bound",
+    "BinaryAdjacencyRank.exists_recorded_terminal_packet_family",
+    "BinaryAdjacencyRank.exists_reference_four_record_terminal_family",
+    "BinaryAdjacencyRank.reference_packet_discard_bound",
+    "BinaryAdjacencyRank.protected_sup_generic_registered_image",
+    "BinaryAdjacencyRank.generic_registered_protected_structure",
+    "BinaryAdjacencyRank.source_slicing_column_error_bound",
+    "BinaryAdjacencyRank.terminal_registered_protected_trace_space",
+    "BinaryAdjacencyRank.terminal_sum_record_protected_structure",
+    "BinaryAdjacencyRank.exists_uniform_frozen_weight_slicing",
+    "BinaryAdjacencyRank.eventually_uniform_registered_dimension",
+    "BinaryAdjacencyRank.exists_uniform_source_slicing_parameters"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

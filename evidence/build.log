@@ -1,0 +1,16 @@
+⚠ [3112/3118] Replayed Challenge
+warning: Challenge.lean:16:8: declaration uses `sorry`
+warning: Challenge.lean:21:8: declaration uses `sorry`
+warning: Challenge.lean:29:8: declaration uses `sorry`
+warning: Challenge.lean:40:8: declaration uses `sorry`
+warning: Challenge.lean:49:8: declaration uses `sorry`
+⚠ [3114/3118] Built BinaryAdjacencyRank.Foundations (2.0s)
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3115/3118] Built BinaryAdjacencyRank (1.6s)
+✔ [3117/3118] Built Solution (1.6s)
+Build completed successfully (3118 jobs).

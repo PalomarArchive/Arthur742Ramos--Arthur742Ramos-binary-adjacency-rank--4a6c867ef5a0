@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-candidate-integration.json",
+  "local_theorems": 700,
+  "audited_declarations": 702,
+  "compared_statements": 286,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1186,
+  "archive_sha256": "937ca6cfbaaff25cf43b195a7f4d0929421078d2a7bbf0b7d614a350d4e79429"
+}

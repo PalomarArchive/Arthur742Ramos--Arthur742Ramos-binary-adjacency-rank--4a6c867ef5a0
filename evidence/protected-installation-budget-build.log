@@ -1,0 +1,28 @@
+⚠ [3119/3129] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3122/3129] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✖ [3129/3129] Building BinaryAdjacencyRank.ProtectedInstallationBudget (2.0s)
+trace: .> LEAN_PATH=/workspace/binary-adjacency-rank/.lake/packages/Cli/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/batteries/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/Qq/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/aesop/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/plausible/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/checkdecls/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/AddCombi/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/PFR/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/build/lib/lean /home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean /workspace/binary-adjacency-rank/BinaryAdjacencyRank/ProtectedInstallationBudget.lean -o /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/ProtectedInstallationBudget.olean -i /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/ProtectedInstallationBudget.ilean -c /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/ProtectedInstallationBudget.c --setup /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/ProtectedInstallationBudget.setup.json --json
+error: BinaryAdjacencyRank/ProtectedInstallationBudget.lean:31:22: failed to synthesize instance of type class
+  Finite ↥D
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+warning: BinaryAdjacencyRank/ProtectedInstallationBudget.lean:31:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Some required targets logged failures:
+- BinaryAdjacencyRank.ProtectedInstallationBudget
+error: build failed

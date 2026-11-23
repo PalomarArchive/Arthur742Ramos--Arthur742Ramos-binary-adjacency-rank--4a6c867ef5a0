@@ -1,0 +1,4 @@
+BinaryAdjacencyRank/TraceCellBounds.lean:60:38: error: synthesized type class instance is not definitionally equal to expression inferred by typing rules, synthesized
+  fun a => FunLike.toDecidableEq (restrictedEvaluation D (f a)) α
+inferred
+  fun a => Classical.propDecidable (restrictedEvaluation D (f a) = α)

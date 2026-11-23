@@ -1,0 +1,19 @@
+{
+  "challenge_module": "UniformSpectrumChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.affine_mass_recentered",
+    "BinaryAdjacencyRank.duality_neg_logs_le",
+    "BinaryAdjacencyRank.dualityStage_power",
+    "BinaryAdjacencyRank.eventually_uniform_geometric_error_lt",
+    "BinaryAdjacencyRank.exists_uniform_spectrum_budget",
+    "BinaryAdjacencyRank.exists_uniform_graph_small_spectrum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

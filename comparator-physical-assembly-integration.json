@@ -1,0 +1,24 @@
+{
+  "challenge_module": "PhysicalAssemblyIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.global_covariance_bound_of_exposed_marginal",
+    "BinaryAdjacencyRank.edge_covariance_bound_of_distinct_blocks",
+    "BinaryAdjacencyRank.finite_random_group_degree_variance_of_distinct_blocks",
+    "BinaryAdjacencyRank.panel_family_controller_mean_error",
+    "BinaryAdjacencyRank.physical_controller_degree_formula",
+    "BinaryAdjacencyRank.physical_controller_degree_error_bound",
+    "BinaryAdjacencyRank.recorded_terminal_lists_finite_partition",
+    "BinaryAdjacencyRank.recorded_terminal_finite_partition_discard",
+    "BinaryAdjacencyRank.uniform_sum_reference_star_marginal",
+    "BinaryAdjacencyRank.eventually_source_actual_controller_error",
+    "BinaryAdjacencyRank.source_reference_covariance_budget"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

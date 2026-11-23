@@ -1,0 +1,28 @@
+{
+  "challenge_module": "TraceBankChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.protected_coset_unique",
+    "BinaryAdjacencyRank.traceCell_character_expansion",
+    "BinaryAdjacencyRank.traceCell_mass_error",
+    "BinaryAdjacencyRank.traceCell_fourier_gap",
+    "BinaryAdjacencyRank.traceCell_affineSpan_eq",
+    "BinaryAdjacencyRank.traceCell_translated_fourier_gap",
+    "BinaryAdjacencyRank.protected_traceCell_structure",
+    "BinaryAdjacencyRank.protected_sup_span_singleton",
+    "BinaryAdjacencyRank.exists_protected_row_extension",
+    "BinaryAdjacencyRank.traceCell_restriction_fraction_le",
+    "BinaryAdjacencyRank.traceCell_exception_count",
+    "BinaryAdjacencyRank.protected_bank_traceCell_structure",
+    "BinaryAdjacencyRank.exists_fourier_banks",
+    "BinaryAdjacencyRank.fourier_bank_budget_of_exponential_bounds",
+    "BinaryAdjacencyRank.exists_uniform_fourier_banks"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

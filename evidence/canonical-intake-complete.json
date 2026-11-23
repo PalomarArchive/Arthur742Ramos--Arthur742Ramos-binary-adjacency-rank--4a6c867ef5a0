@@ -1,0 +1,13 @@
+{
+  "palomar_submission_commit": "14aa8d6b3c2f14a8540605e37144560b9a00e7e7",
+  "metadata": "passed",
+  "metadata_sha256": "071e1fd8dbce01a92e11a10fdf5e1ea6ad325e5f5e4746f9a31992fe67fba5b1",
+  "source_requirements": {
+    "schema_version": 1,
+    "module_required": true,
+    "maximum_lines": 10000,
+    "files_checked": 608
+  },
+  "source_issues": [],
+  "scope": "Local canonical intake functions. No remote submission, editorial review or registration performed."
+}

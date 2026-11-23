@@ -1,0 +1,22 @@
+{
+  "challenge_module": "UniformPacketReplacementChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.constant_class_counting_row_failure_bound",
+    "BinaryAdjacencyRank.sum_record_trace_row_failure_bound",
+    "BinaryAdjacencyRank.physical_terminal_weight_table_replacement",
+    "BinaryAdjacencyRank.source_degree_tail_budget",
+    "BinaryAdjacencyRank.source_full_group_concentration_budget",
+    "BinaryAdjacencyRank.eventually_source_exponential_error_bound",
+    "BinaryAdjacencyRank.eventually_source_reference_failure_budget",
+    "BinaryAdjacencyRank.exists_uniform_frozen_matrix_event_family",
+    "BinaryAdjacencyRank.exists_uniform_physical_packet_replacement"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

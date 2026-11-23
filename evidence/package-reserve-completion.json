@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-reserve-completion.json",
+  "local_theorems": 900,
+  "audited_declarations": 902,
+  "compared_statements": 470,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1706,
+  "archive_sha256": "97178ef50ae8bbb823b9f24c3259dc7748e1f298afff975f9c9cd6e8095435da"
+}

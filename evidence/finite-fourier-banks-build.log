@@ -1,0 +1,67 @@
+⚠ [3233/3532] Replayed BinaryAdjacencyRank.RandomBanks
+warning: BinaryAdjacencyRank/RandomBanks.lean:21:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BinaryAdjacencyRank/RandomBanks.lean:37:6: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PMF.uniformOfFintype_apply, ENNReal.toReal_inv, ENNReal.toReal_natCast, smul_eq_mul, Finset.sum_ite_eq',
+    div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3792/3798] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3795/3798] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✖ [3797/3798] Building BinaryAdjacencyRank.FourierBankBudget (2.4s)
+trace: .> LEAN_PATH=/workspace/binary-adjacency-rank/.lake/packages/Cli/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/batteries/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/Qq/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/aesop/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/plausible/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/checkdecls/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/AddCombi/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/PFR/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/build/lib/lean /home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean /workspace/binary-adjacency-rank/BinaryAdjacencyRank/FourierBankBudget.lean -o /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/FourierBankBudget.olean -i /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/FourierBankBudget.ilean -c /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/FourierBankBudget.c --setup /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/FourierBankBudget.setup.json --json
+error: BinaryAdjacencyRank/FourierBankBudget.lean:101:65: No goals to be solved
+⚠ [3798/3798] Built BinaryAdjacencyRank.FourierBanks (2.8s)
+warning: BinaryAdjacencyRank/FourierBanks.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Some required targets logged failures:
+- BinaryAdjacencyRank.FourierBankBudget
+error: build failed

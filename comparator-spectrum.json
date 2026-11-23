@@ -1,0 +1,17 @@
+{
+  "challenge_module": "SpectrumChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.approximate_duality_global_bias",
+    "BinaryAdjacencyRank.approximate_duality_indexed",
+    "BinaryAdjacencyRank.rectangle_annihilator",
+    "BinaryAdjacencyRank.small_spectrum_finite_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

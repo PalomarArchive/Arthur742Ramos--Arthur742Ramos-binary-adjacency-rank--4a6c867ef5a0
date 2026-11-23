@@ -1,0 +1,57 @@
+BinaryAdjacencyRank/FourierBanks.lean:28:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BinaryAdjacencyRank/FourierBanks.lean:71:8: error: linarith failed to find a contradiction
+V : Type u_1
+E : Type u_2
+C : Type u_3
+inst✝⁵ : Fintype V
+inst✝⁴ : Fintype C
+inst✝³ : Nonempty C
+inst✝² : AddCommGroup E
+inst✝¹ : Module (ZMod 2) E
+inst✝ : FiniteDimensional (ZMod 2) E
+f : V → E
+X : Finset V
+hX : X.Nonempty
+ε : ℝ
+hε₀ : 0 ≤ ε
+hε₁ : ε ≤ 1 / 2
+hbudget :
+  2 * ↑(Fintype.card C) * (2 ^ Module.finrank (ZMod 2) E + 1) *
+      Real.exp (-(ε * ↑X.card / ↑(Fintype.card C)) ^ 2 / (2 * ↑X.card)) <
+    1
+this✝ : Finite (Module.Dual (ZMod 2) E) := Module.finite_of_finite (ZMod 2)
+this : Fintype (Module.Dual (ZMod 2) E) := Fintype.ofFinite (Module.Dual (ZMod 2) E)
+F : Option (Module.Dual (ZMod 2) E) → V → ℝ :=
+  fun k v =>
+    match k with
+    | none => 1
+    | some L => binarySign (L (f v))
+hF : ∀ (k : Option (Module.Dual (ZMod 2) E)), ∀ v ∈ X, |F k v| ≤ 1
+hcard : Fintype.card (Module.Dual (ZMod 2) E) = 2 ^ Module.finrank (ZMod 2) E
+hτ : 0 ≤ ε * ↑X.card / ↑(Fintype.card C)
+a : V → C
+ha :
+  ∀ (i : C) (k : Option (Module.Dual (ZMod 2) E)),
+    |(∑ v ∈ X, if a v = i then F k v else 0) - (∑ v ∈ X, F k v) / ↑(Fintype.card C)| < ε * ↑X.card / ↑(Fintype.card C)
+B : C → Finset V := fun i => {v ∈ X | a v = i}
+hP : 0 < ↑(Fintype.card C)
+hsize : ∀ (i : C), |↑(B i).card - ↑X.card / ↑(Fintype.card C)| ≤ ε * ↑X.card / ↑(Fintype.card C)
+hsum :
+  ∀ (i : C) (L : Module.Dual (ZMod 2) E),
+    |∑ v ∈ B i, binarySign (L (f v)) - (∑ v ∈ X, binarySign (L (f v))) / ↑(Fintype.card C)| ≤
+      ε * ↑X.card / ↑(Fintype.card C)
+i : C
+hB : (B i).Nonempty
+hFourier : ∀ (L : Module.Dual (ZMod 2) E), |binaryFourier f (B i) L - binaryFourier f X L| ≤ 2 * ε / (1 - ε)
+hlow : -(ε * ↑X.card / ↑(Fintype.card C)) ≤ ↑(B i).card - ↑X.card / ↑(Fintype.card C)
+hn : 0 ≤ ↑X.card / ↑(Fintype.card C)
+a✝ : 2 * ↑(B i).card < ↑X.card / ↑(Fintype.card C)
+⊢ False
+failed

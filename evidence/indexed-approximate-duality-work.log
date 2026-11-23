@@ -1,0 +1,6 @@
+BinaryAdjacencyRank/IndexedApproximateDuality.lean:39:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [unit, Pi.single_apply, hne, Ne.symm hne] at hcoord
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

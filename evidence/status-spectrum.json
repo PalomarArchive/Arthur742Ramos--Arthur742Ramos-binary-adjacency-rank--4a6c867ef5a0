@@ -1,0 +1,181 @@
+{
+  "recorded_at_utc": "2026-11-21T23:01:26.652334+00:00",
+  "status": "active_incomplete_not_palomar_ready",
+  "goal": "active",
+  "source_manuscript_sha256": "af1d271b1deed45404e6d70970ac6cfb0ca8cbffd56a17528ba9c46a09113e1f",
+  "lean": "leanprover/lean4:v4.35.0-rc2",
+  "dependency_revisions": {
+    "PFR": "ddd44f6ce82ef48624e468662e0fbeb5e37e4026",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "AddCombi": "b57ee30f6461e49a8ef212b463b20edd1f5de31d",
+    "checkdecls": "3d425859e73fcfbef85b9638c2a91708ef4a22d4",
+    "plausible": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+    "LeanSearchClient": "95e037bfdc31d3916ac615446847fb01960e2719",
+    "importGraph": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+    "proofwidgets": "4c70ac059693669e5756e32a7a94b57ee1e99dc5",
+    "aesop": "75d936c7af167cc93fac0d31237682fc2204591d",
+    "Qq": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+    "batteries": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+    "Cli": "2842b9871b04862f944c032e34052cb9448ccb71"
+  },
+  "proved_local_theorem_declarations": 117,
+  "axiom_audit": {
+    "result": "passed; 117 local theorems plus PFR_conjecture and BSG_self prime; standard three axioms only",
+    "log": "evidence/axioms-spectrum.log",
+    "log_sha256": "accd389d27495d8f9c547bce4c5e20de5d3bd4ed67ab6cc60b2725c0e2d05c22"
+  },
+  "build": {
+    "result": "passed; all five Challenge modules and Solution; 3815 jobs",
+    "log": "evidence/build-spectrum.log",
+    "log_sha256": "cb58e1bdbcb8b5b395c6e1f70e14b35f85406d3ac277ad2293e0bbde03ce54c6"
+  },
+  "selected_verifications": {
+    "iteration": {
+      "result": "passed; protected statement/value comparison, con-ron, NanoDa and Lean default accepted",
+      "selected": [
+        "BinaryAdjacencyRank.exists_sum_representation_bin",
+        "BinaryAdjacencyRank.many_positive_bias_pairs",
+        "BinaryAdjacencyRank.exists_biased_dyadic_chain",
+        "BinaryAdjacencyRank.duality_pullback_from_dyadic_bin",
+        "BinaryAdjacencyRank.duality_rollback",
+        "BinaryAdjacencyRank.duality_loss_product",
+        "BinaryAdjacencyRank.exists_large_same_sign_bias",
+        "BinaryAdjacencyRank.approximate_duality_absolute_spectrum"
+      ],
+      "log": "evidence/comparator-iteration.log",
+      "log_sha256": "8a42dbfdbc165d76694b6e277593fa2617f159463a19642b49d00528357d258e",
+      "kernels": [
+        "con-ron",
+        "nanoda",
+        "Lean default"
+      ]
+    },
+    "spectrum": {
+      "result": "passed; protected statement/value comparison, con-ron, NanoDa and Lean default accepted",
+      "selected": [
+        "BinaryAdjacencyRank.approximate_duality_global_bias",
+        "BinaryAdjacencyRank.approximate_duality_indexed",
+        "BinaryAdjacencyRank.rectangle_annihilator",
+        "BinaryAdjacencyRank.small_spectrum_finite_bound"
+      ],
+      "log": "evidence/comparator-spectrum.log",
+      "log_sha256": "a4f7c558dfdd60400f286446c0caa77a3743b0e0dcca788759020653e09323b6",
+      "kernels": [
+        "con-ron",
+        "nanoda",
+        "Lean default"
+      ]
+    }
+  },
+  "earlier_checks": {
+    "proposition7": "protected comparison and three kernels passed on earlier recorded snapshot; see status-pfr-integration.json",
+    "algebra_fourier_pfr": "fifteen companions passed on earlier recorded snapshot; see status-pfr-integration.json",
+    "additive_base": "six companions passed on earlier recorded snapshot; see status-additive-base.json"
+  },
+  "proved_headline_declarations": [
+    "BinaryAdjacencyRank.sparse_error_reduction"
+  ],
+  "missing_unconditional_headline_declarations": [
+    "BinaryAdjacencyRank.uniform_binary_rank_bound",
+    "BinaryAdjacencyRank.fixed_binary_rank_bound",
+    "BinaryAdjacencyRank.critical_binary_rank_bound",
+    "BinaryAdjacencyRank.uniform_minimum_binary_rank_bound"
+  ],
+  "challenge_statement_holes": {
+    "Challenge.lean": 5,
+    "AlgebraChallenge.lean": 15,
+    "AdditiveChallenge.lean": 6,
+    "IterationChallenge.lean": 8,
+    "SpectrumChallenge.lean": 4
+  },
+  "proof_code_holes": 0,
+  "current_math_boundary": [
+    "signed spectral forward step, endpoint-safe dyadic bins and actual finite-set chain",
+    "growth stopping, dense dyadic pullback and full rollback with exact geometric product",
+    "explicit terminal-stage approximate duality from absolute spectrum and global bias",
+    "indexed physical-column approximate duality retaining repeated labels with unchanged losses",
+    "constant-rectangle annihilator, affine mass obstruction and explicit finite small-spectrum bound"
+  ],
+  "next_mathematical_work": [
+    "transfer full affine mass to the actual recentered direction space",
+    "prove uniform parameter comparisons for equations (2.3)-(2.4)",
+    "equitable Fourier banks, protected trace cells and weighted flattening",
+    "packet replacement, rare-event moments, weight slicing and random matching estimates",
+    "reserve construction, calibration, conditional concentration, assembly and uniform asymptotics"
+  ],
+  "recorded_source_fidelity_variations": [
+    "n+1 dyadic bins include the endpoint and zero-dimensional case",
+    "maximum-degree vertex pullback replaces connected-component argument",
+    "physical positions embedded as distinct unit vectors in a free column module; only row ambient size enters the iteration, giving unchanged losses for repeated labels"
+  ],
+  "full_manuscript_comparator": "blocked by four missing unconditional declarations",
+  "canonical_palomar_intake": "not run",
+  "independent_mathematical_review": "not performed",
+  "registry_submission": "none",
+  "proof_source_sha256": {
+    "Challenge.lean": "16c544afe5d5bc2ea9eb04990c6ff327753b0f174d5fc1d50e01b3a307224e12",
+    "AlgebraChallenge.lean": "8cd2d7600a8cc2b4abf7c0885c5a7d4c88e4731ac7484ca5e55eb70024e07f8d",
+    "AdditiveChallenge.lean": "eb0359ff83c307d381e96d3bed010e29975a33e33aa7241cdfdce44d01962641",
+    "IterationChallenge.lean": "1ca83b50b9a877c0e98e2248aec088a1e102b0a8aa9445d9b4f12335f2322b89",
+    "SpectrumChallenge.lean": "0578d4089c52695bbab61d743bfe05b15880f2ab8fea5d2b2f178c6c0a6534f5",
+    "Solution.lean": "c098b1c64e95ea4bd2836c9bff26758e02ed68e59dedbc6fd8b0044bd327b99e",
+    "BinaryAdjacencyRank.lean": "e534bf95b304fd45be44de1f56d11d5bedfb3fdb0fdcd7e100dea15048c51981",
+    "Audit.lean": "6cbebb2418cb4933472bd89c1edf2b00a47ef77fa67de7b1b99d7fd7b2e2b8e3",
+    "BinaryAdjacencyRank/AffineDualityObstruction.lean": "aa49cd35d7dab15a0648a9063cc34ff65b1022361dadc6f4863efb278f487072",
+    "BinaryAdjacencyRank/ApproximateDuality.lean": "612455c2994ed4d5459255299f00f63cd98bdb4fc77c9508e4b80231dff7dfaa",
+    "BinaryAdjacencyRank/ApproximateDualityBase.lean": "6a77c41742e8528f02a5465962748986218038d848dc994cca12014d7e9ca43e",
+    "BinaryAdjacencyRank/ApproximateDualityGlobal.lean": "e4d3ea37409d882e230bf2374d75ad09e914b2afddbbd964a8ec8fccef3c4520",
+    "BinaryAdjacencyRank/ApproximateDualityIteration.lean": "ce3e9d609206e773378f07a11a0f1ebbb1251347488b33e8b38d7e169f947220",
+    "BinaryAdjacencyRank/BSGBridge.lean": "427c02b752d0b1637f1bf1e7ded09c41e4b5c5b7bcce213f722365cae0f5e664",
+    "BinaryAdjacencyRank/BiasSelection.lean": "a3a0ec28030f94f0b1a55f4eab3947b93514ff2eb206c0dd13040e441b9fbfd0",
+    "BinaryAdjacencyRank/BinaryCharacters.lean": "708d60ce1a788042713e7e237a73dadced6667059a27823c1eca09034f5e89a4",
+    "BinaryAdjacencyRank/BinaryRepresentation.lean": "351778c310c541294ab31729026de17666c16d04adcf21d6c2c928a34424668a",
+    "BinaryAdjacencyRank/Corollaries.lean": "66030e5cf3c6a95885e5c7ce83d83228a574537e63d6cee4eaf43cc6610578b4",
+    "BinaryAdjacencyRank/Definitions.lean": "b9682b739b54d0bf353a55bb053dc89a26809cb0a491cc5ec2c0f5352d41bdde",
+    "BinaryAdjacencyRank/DensityIncrement.lean": "7dac289c6297b180fa028bf4b0fb241d44d40ebbff9bcf7389e233597a7a707d",
+    "BinaryAdjacencyRank/DualityChain.lean": "b2bd6a569b0897d129d0535f3868aa13fe521ca0d34f1e454570d4713150099a",
+    "BinaryAdjacencyRank/DualityGrowth.lean": "dfe6d939726e97aa92e522e821311326372fe7c2cc56d5bd9c90b51fa04224c6",
+    "BinaryAdjacencyRank/DualityLosses.lean": "027288c36b2bf9d77d7cf5bd2de6eb2dc9b446860e014ae46079767e61b9e817",
+    "BinaryAdjacencyRank/DualityPullback.lean": "72eba9d058a3dab13e35a6e89dd5f645410f8ba141e98facb5228983df1d92be",
+    "BinaryAdjacencyRank/DualityRollback.lean": "c2e112dad8d9f9f3f7123736d74573563c84d8492d21a242f7ee7a32618f49a0",
+    "BinaryAdjacencyRank/DyadicBins.lean": "a089a40447b06cd048b91f7d6fac6349ff52c5cbb4fbd214f09442ada3fc5b14",
+    "BinaryAdjacencyRank/FiniteCover.lean": "a158531ba5ca89fddc724fb7740cb4530d6c1e29f56937323fbcff0995e4fd1e",
+    "BinaryAdjacencyRank/Foundations.lean": "69eacec7c178c1248bdd640c788ff2bccf3bd9f4b277b1edd09cb2ffbbb6c354",
+    "BinaryAdjacencyRank/FourierDefinitions.lean": "8be0428c42f36c984bde283d16d66a78117d5200c12439b9a2e72d9206158007",
+    "BinaryAdjacencyRank/FourierGap.lean": "cb83eb0573d6d8a0262ce081c5e8e8f0f00f9c02047f94d2d5dd052a6e520b20",
+    "BinaryAdjacencyRank/IndexedApproximateDuality.lean": "9f55a6b689880cb1bbd15de865d70d8904e3767e0a32d045a0ec0eaa4be43dad",
+    "BinaryAdjacencyRank/MatrixLemmas.lean": "b4f5fa56537d1d4f53e18aaf3f5ad341a6b1858e98d635862742cf5ed5c731d7",
+    "BinaryAdjacencyRank/PFRBridge.lean": "a34f677e3b08441cb0dc55a4d82f4ab1a40cfa287d4d49c786b9465f39c4faa7",
+    "BinaryAdjacencyRank/RectangleAnnihilator.lean": "db6f179b4c4fca2a749fa8405de6c52403bfbdd7f74cad8b79d97221384a5e44",
+    "BinaryAdjacencyRank/RepresentationDefinitions.lean": "903cadd50c63c83e1fa854052470551ab281b27abd00642d24d93e2725dbf0b2",
+    "BinaryAdjacencyRank/SparseErrors.lean": "fa0ac6826bb2a27baa186197c0727e9adaea1631a92cd9a38ab159f3acfdb9d8",
+    "BinaryAdjacencyRank/SpectralDuality.lean": "bea5a81a086f3ee3f14249c29e3527a07aa7763754a873bc8518db38debe46de",
+    "BinaryAdjacencyRank/SpectralSignSelection.lean": "8978877ee798345fb714ffb5e193d90b48daee9c0c74de68ac185851dcb2adf1",
+    "BinaryAdjacencyRank/SpectralStep.lean": "07d5f36e3a3223dc3d6d9663b3a0717ca24d555304082537cc59778516f979ca",
+    "BinaryAdjacencyRank/SpectrumBound.lean": "57abf0bc0d97c9b76f3e3fba4eff13ac38167c8f93b7587340720cae22b83deb",
+    "BinaryAdjacencyRank/TraceMultiplicity.lean": "1c61d29871a066ca669e0eab467908ea6d8128bc4fe544bcb1fbabf105bbeabe"
+  },
+  "configuration_sha256": {
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "lakefile.toml": "429b6ad543e5224dfc21fb0909a3c5c40de7907c040079e07536cec485201cd3",
+    "lake-manifest.json": "9a694ede21cf23a0f0a9cf4669c5c39ff542274058dcf79bccd59f1ed84cf88a",
+    "comparator.json": "66f704d3574a585e6a5a1435984092ac5a509ae962b0c827365a99476d46eb04",
+    "comparator-algebra.json": "afa32ec46b0cf8b3d268a80a1f67416cb2306dc2d5b67e4b0c2c9d48c771f17c",
+    "comparator-additive.json": "552d30b09d2f4437bd7810089348e887498cef7b1c0bcedec25fdd34e14325b1",
+    "comparator-iteration.json": "b64e9c1f8afc4fa67ce7357926d26435db2bab2d675ec2417710533550c1d484",
+    "comparator-spectrum.json": "2ce9053bf959a5f8b6b675fa0222a5feab28a81495867fbff26f520f77310d8c",
+    "formalization.yaml": "ebc02190b63782396afc5f7a4b8857f0d9a6494608540baaccd5b06c66da6b82"
+  },
+  "challenge_imports": {
+    "IterationChallenge": "compiler header confirms Init/Mathlib only; 141 lines; eight statement-only holes",
+    "SpectrumChallenge": "compiler header confirms Init/Mathlib only; 98 lines; four statement-only holes",
+    "all_challenge_files": "five files, concrete definitions inlined; no local implementation imports",
+    "canonical_transitive_policy_check": "not yet run"
+  },
+  "readiness": {
+    "ready": false,
+    "log": "evidence/readiness-spectrum.json",
+    "source_check": "passed; evidence/source-check-spectrum.log"
+  },
+  "note": "Only the selected statements and their proof dependencies were independently replayed. The audit covers all 117 local theorems. Earlier verification reports remain historical evidence for their recorded snapshots, not fresh full-manuscript verification."
+}

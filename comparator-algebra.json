@@ -1,0 +1,28 @@
+{
+  "challenge_module": "AlgebraChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.adjacencyForm_isAlt",
+    "BinaryAdjacencyRank.adjacencyForm_ker_eq",
+    "BinaryAdjacencyRank.labelSpace_finrank",
+    "BinaryAdjacencyRank.labelForm_mk",
+    "BinaryAdjacencyRank.labelForm_isAlt",
+    "BinaryAdjacencyRank.labelForm_isSymm",
+    "BinaryAdjacencyRank.labelForm_nondegenerate",
+    "BinaryAdjacencyRank.adjacency_eq_labelForm",
+    "BinaryAdjacencyRank.zero_sum_labels_even_degrees",
+    "BinaryAdjacencyRank.equal_labels_card_le_reg",
+    "BinaryAdjacencyRank.binaryFourier_gap_of_cell_bounds",
+    "BinaryAdjacencyRank.affine_fiber_direction_finrank",
+    "BinaryAdjacencyRank.binaryFourier_gap_on_recentered_subspace",
+    "BinaryAdjacencyRank.binaryFourier_gap_recentered",
+    "BinaryAdjacencyRank.pfr_small_span_subset"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

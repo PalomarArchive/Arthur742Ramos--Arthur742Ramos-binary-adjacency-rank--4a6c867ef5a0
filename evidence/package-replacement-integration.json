@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-replacement-integration.json",
+  "local_theorems": 735,
+  "audited_declarations": 737,
+  "compared_statements": 305,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1250,
+  "archive_sha256": "d7f18068794417c47c2ddd28fe00fec5e2e4c5b86c0c3fb561f4c5cc5cceb370"
+}

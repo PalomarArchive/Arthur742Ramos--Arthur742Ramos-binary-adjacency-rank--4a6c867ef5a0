@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-physical-reference-construction.json",
+  "local_theorems": 1027,
+  "audited_declarations": 1029,
+  "compared_statements": 597,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 2231,
+  "archive_sha256": "3d6941d6cb316439015e5045ef16fc59478f4ea6d6659709ab6a6d0975107f56"
+}

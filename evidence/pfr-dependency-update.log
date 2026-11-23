@@ -1,0 +1,15 @@
+info: PFR: materializing new dependency
+info: PFR: fetching revision 'ddd44f6ce82ef48624e468662e0fbeb5e37e4026' from https://github.com/teorth/pfr.git
+info: PFR: checking out revision 'ddd44f6ce82ef48624e468662e0fbeb5e37e4026'
+info: toolchain not updated; already up-to-date
+info: AddCombi: materializing new dependency
+info: AddCombi: fetching revision 'b57ee30f6461e49a8ef212b463b20edd1f5de31d' from https://github.com/leanprover-community/add-combi.git
+info: AddCombi: checking out revision 'b57ee30f6461e49a8ef212b463b20edd1f5de31d'
+info: checkdecls: materializing new dependency
+info: checkdecls: fetching revision '3d425859e73fcfbef85b9638c2a91708ef4a22d4' from https://github.com/PatrickMassot/checkdecls.git
+info: checkdecls: checking out revision '3d425859e73fcfbef85b9638c2a91708ef4a22d4'
+info: mathlib: running post-update hooks
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8915 file(s)

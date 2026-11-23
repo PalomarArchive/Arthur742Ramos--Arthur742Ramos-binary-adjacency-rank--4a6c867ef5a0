@@ -1,0 +1,19 @@
+{
+  "challenge_module": "FrozenSlicingChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.finite_coordinate_partition_sum",
+    "BinaryAdjacencyRank.exists_frozen_word_extension",
+    "BinaryAdjacencyRank.frozen_adjusted_weight_central",
+    "BinaryAdjacencyRank.frozen_adjusted_reference_parity",
+    "BinaryAdjacencyRank.exists_deleted_projected_code",
+    "BinaryAdjacencyRank.exists_frozen_coordinate_weight_slicing"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

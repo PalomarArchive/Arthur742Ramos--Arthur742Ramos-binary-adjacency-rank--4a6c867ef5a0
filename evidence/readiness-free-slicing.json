@@ -1,0 +1,13 @@
+{
+  "ready": false,
+  "blockers": [
+    "Forbidden proof-code token: admit",
+    "Missing Solution proof: BinaryAdjacencyRank.uniform_binary_rank_bound",
+    "Missing Solution proof: BinaryAdjacencyRank.fixed_binary_rank_bound",
+    "Missing Solution proof: BinaryAdjacencyRank.critical_binary_rank_bound",
+    "Missing Solution proof: BinaryAdjacencyRank.uniform_minimum_binary_rank_bound",
+    "Responsible human maintainer and submission authorization are unresolved.",
+    "Canonical protected Comparator and independent kernel checks have not completed.",
+    "Independent mathematical/source-fidelity review and Challenge rendering are pending."
+  ]
+}

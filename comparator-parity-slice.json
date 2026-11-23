@@ -1,0 +1,22 @@
+{
+  "challenge_module": "ParitySliceChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.binary_dual_subspace_orthogonality",
+    "BinaryAdjacencyRank.affine_coset_mass_two_character_error",
+    "BinaryAdjacencyRank.sphere_parity_character_main_term",
+    "BinaryAdjacencyRank.central_weight_affine_code_coset_nonempty",
+    "BinaryAdjacencyRank.close_binary_coset_masks_are_complementary",
+    "BinaryAdjacencyRank.exists_close_code_coset_pair",
+    "BinaryAdjacencyRank.affine_coset_two_character_spectral_gap",
+    "BinaryAdjacencyRank.central_sliced_sphere_spectral_gap",
+    "BinaryAdjacencyRank.central_uniform_sliced_sphere_gap"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

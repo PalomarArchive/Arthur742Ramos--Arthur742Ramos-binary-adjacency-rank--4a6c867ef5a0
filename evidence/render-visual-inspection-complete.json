@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "renderer": "Verso v4.35.0-rc2",
+  "verso_commit": "9f8096e40b31715b1d8d5997f15a0bd832f7e37d",
+  "palomar_sanitizer_commit": "14aa8d6b3c2f14a8540605e37144560b9a00e7e7",
+  "challenge_sha256": "edc0859b2f76a19a0062a443c49ed25fa9d9affd6b14943ff0e14c891e8e32ed",
+  "checks": [
+    {
+      "name": "BinaryAdjacencyRank.uniform_binary_rank_bound",
+      "rendered": true,
+      "visible": true,
+      "ancestors": [
+        {
+          "tag": "SPAN",
+          "cls": "const token"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "has-info warning"
+        },
+        {
+          "tag": "CODE",
+          "cls": "hl lean block"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "code-content"
+        },
+        {
+          "tag": "MAIN",
+          "cls": "palomar-declaration-surface"
+        },
+        {
+          "tag": "BODY",
+          "cls": ""
+        }
+      ]
+    },
+    {
+      "name": "BinaryAdjacencyRank.fixed_binary_rank_bound",
+      "rendered": true,
+      "visible": true,
+      "ancestors": [
+        {
+          "tag": "SPAN",
+          "cls": "const token"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "has-info warning"
+        },
+        {
+          "tag": "CODE",
+          "cls": "hl lean block"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "code-content"
+        },
+        {
+          "tag": "MAIN",
+          "cls": "palomar-declaration-surface"
+        },
+        {
+          "tag": "BODY",
+          "cls": ""
+        }
+      ]
+    },
+    {
+      "name": "BinaryAdjacencyRank.critical_binary_rank_bound",
+      "rendered": true,
+      "visible": true,
+      "ancestors": [
+        {
+          "tag": "SPAN",
+          "cls": "const token"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "has-info warning"
+        },
+        {
+          "tag": "CODE",
+          "cls": "hl lean block"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "code-content"
+        },
+        {
+          "tag": "MAIN",
+          "cls": "palomar-declaration-surface"
+        },
+        {
+          "tag": "BODY",
+          "cls": ""
+        }
+      ]
+    },
+    {
+      "name": "BinaryAdjacencyRank.uniform_minimum_binary_rank_bound",
+      "rendered": true,
+      "visible": true,
+      "ancestors": [
+        {
+          "tag": "SPAN",
+          "cls": "const token"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "has-info warning"
+        },
+        {
+          "tag": "CODE",
+          "cls": "hl lean block"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "code-content"
+        },
+        {
+          "tag": "MAIN",
+          "cls": "palomar-declaration-surface"
+        },
+        {
+          "tag": "BODY",
+          "cls": ""
+        }
+      ]
+    },
+    {
+      "name": "BinaryAdjacencyRank.sparse_error_reduction",
+      "rendered": true,
+      "visible": true,
+      "ancestors": [
+        {
+          "tag": "SPAN",
+          "cls": "const token"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "has-info warning"
+        },
+        {
+          "tag": "CODE",
+          "cls": "hl lean block"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "code-content"
+        },
+        {
+          "tag": "MAIN",
+          "cls": "palomar-declaration-surface"
+        },
+        {
+          "tag": "BODY",
+          "cls": ""
+        }
+      ]
+    }
+  ],
+  "browser_errors": [],
+  "mobile_dimensions": {
+    "viewport": 390,
+    "document": 390
+  },
+  "scope": "Local rendering with the pinned Verso release and canonical Palomar sanitizer, inspected in Chromium. This is not a registry-issued rendering report."
+}

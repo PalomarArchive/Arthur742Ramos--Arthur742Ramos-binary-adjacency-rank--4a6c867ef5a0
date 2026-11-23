@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ReserveCompletionChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_calibrated_full_reserve_allocation",
+    "BinaryAdjacencyRank.exists_even_defect_full_reserve_with_baseline_loads",
+    "BinaryAdjacencyRank.exists_full_reserve_choice_blocks",
+    "BinaryAdjacencyRank.full_reserve_selection_parity_completion",
+    "BinaryAdjacencyRank.exists_selection_family_reserve_completion"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

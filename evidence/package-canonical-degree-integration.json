@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-canonical-degree-integration.json",
+  "local_theorems": 1046,
+  "audited_declarations": 1048,
+  "compared_statements": 616,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 2305,
+  "archive_sha256": "6bbb771b250fe541a5c3811e1562edd9881f7badda47a79ed6336dc8bcd837cd"
+}

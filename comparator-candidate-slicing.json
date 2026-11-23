@@ -1,0 +1,22 @@
+{
+  "challenge_module": "CandidateSlicingChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exponential_moment_of_two_tail_bounds",
+    "BinaryAdjacencyRank.exceptional_exponential_moment_bound",
+    "BinaryAdjacencyRank.candidate_zero_event_bound",
+    "BinaryAdjacencyRank.candidate_zero_event_of_atom_comparisons",
+    "BinaryAdjacencyRank.exists_dual_word_deletion",
+    "BinaryAdjacencyRank.exists_dual_word_deletion_with_complements",
+    "BinaryAdjacencyRank.row_test_majority_binary_count",
+    "BinaryAdjacencyRank.majority_error_sum_bound",
+    "BinaryAdjacencyRank.conditioned_incidence_character_quotient_abs"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

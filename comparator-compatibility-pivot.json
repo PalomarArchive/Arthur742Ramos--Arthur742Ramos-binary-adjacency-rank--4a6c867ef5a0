@@ -1,0 +1,21 @@
+{
+  "challenge_module": "CompatibilityPivotChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_all_rows_compatible_completion",
+    "BinaryAdjacencyRank.protected_trace_sum_mem_coannihilator",
+    "BinaryAdjacencyRank.finite_conditional_density_comparison",
+    "BinaryAdjacencyRank.finite_event_mass_of_density_bound",
+    "BinaryAdjacencyRank.finite_product_coordinate_atom_bound",
+    "BinaryAdjacencyRank.independent_pivot_constraint_bound",
+    "BinaryAdjacencyRank.finite_product_split_event",
+    "BinaryAdjacencyRank.independent_linear_pivot_equations_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

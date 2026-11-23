@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-canonical-reference-statistics.json",
+  "local_theorems": 1061,
+  "audited_declarations": 1063,
+  "compared_statements": 631,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 2377,
+  "archive_sha256": "60389e34a26ef714ea72037a1a7b1f0ee265a5d278c9fb1ca59a4a9f779ea6b7"
+}

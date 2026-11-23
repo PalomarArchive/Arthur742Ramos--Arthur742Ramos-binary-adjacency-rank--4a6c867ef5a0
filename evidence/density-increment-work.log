@@ -1,0 +1,4 @@
+BinaryAdjacencyRank/DensityIncrement.lean:146:30: error(lean.invalidField): Invalid field `direction_le`: The environment does not contain `Function.direction_le`, so it is not possible to project the field `direction_le` from an expression
+  hs
+of type
+  ∀ ⦃x : E⦄, x ∈ affineSpan (ZMod 2) (f '' ↑Y) → x ∈ Q

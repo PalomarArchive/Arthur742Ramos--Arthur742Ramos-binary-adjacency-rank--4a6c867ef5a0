@@ -1,0 +1,32 @@
+{
+  "challenge_module": "CanonicalDegreeIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.eventually_uniform_canonical_ambient_marginals",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_ambient_star_marginals",
+    "BinaryAdjacencyRank.canonical_trace_cell_neighbor_fraction",
+    "BinaryAdjacencyRank.canonical_physical_reserve_degree_decomposition",
+    "BinaryAdjacencyRank.uniform_star_density_of_coordinate_marginal",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_star_marginals",
+    "BinaryAdjacencyRank.dependent_star_density_of_coordinate_marginal",
+    "BinaryAdjacencyRank.finite_graph_degree_two_star_blocks",
+    "BinaryAdjacencyRank.eventually_protected_spectrum_exception_budget",
+    "BinaryAdjacencyRank.eventually_source_reference_error_scales",
+    "BinaryAdjacencyRank.source_degree_mean_error_le_one",
+    "BinaryAdjacencyRank.source_small_block_degree_tail_budget",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_concrete_degree_tails",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_degree_tails",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_main_degree_tails",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_neighbor_means",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_ordinary_degree_tails",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_spectral_exceptions",
+    "BinaryAdjacencyRank.uniform_subtype_exposure_density"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

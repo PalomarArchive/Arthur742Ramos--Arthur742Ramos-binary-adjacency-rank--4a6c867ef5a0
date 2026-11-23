@@ -1,0 +1,35 @@
+{
+  "challenge_module": "ConcentrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.conditional_center_degree_tail",
+    "BinaryAdjacencyRank.directed_group_edge_duplicate_count",
+    "BinaryAdjacencyRank.exists_even_defect_reserve_correction",
+    "BinaryAdjacencyRank.finite_mean_error_off_exception",
+    "BinaryAdjacencyRank.unit_interval_product_deviation",
+    "BinaryAdjacencyRank.finite_centered_cross_moment",
+    "BinaryAdjacencyRank.finite_centered_unit_cross_bound",
+    "BinaryAdjacencyRank.finite_unit_sum_variance_sparse_bound",
+    "BinaryAdjacencyRank.finite_expectation_difference_of_density",
+    "BinaryAdjacencyRank.finite_covariance_bound_of_density",
+    "BinaryAdjacencyRank.finite_unit_interval_mean_bounds",
+    "BinaryAdjacencyRank.finite_product_observation_factorization",
+    "BinaryAdjacencyRank.independent_shared_edge_covariance_bound",
+    "BinaryAdjacencyRank.independent_disjoint_block_covariance_zero",
+    "BinaryAdjacencyRank.finite_deviation_tail_of_second_moment",
+    "BinaryAdjacencyRank.finite_group_error_union_bound",
+    "BinaryAdjacencyRank.finite_linear_second_moment_identity",
+    "BinaryAdjacencyRank.finite_linear_second_moment_sparse_bound",
+    "BinaryAdjacencyRank.finite_product_split_observable",
+    "BinaryAdjacencyRank.finite_product_injective_observable",
+    "BinaryAdjacencyRank.finite_random_group_degree_variance",
+    "BinaryAdjacencyRank.shared_center_covariance_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "BalancedFamilyChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.finite_subgaussian_exponential_square",
+    "BinaryAdjacencyRank.finite_iid_exponential_tail",
+    "BinaryAdjacencyRank.finite_iid_absolute_mean_lower_tail",
+    "BinaryAdjacencyRank.finite_iid_square_mean_upper_tail",
+    "BinaryAdjacencyRank.exists_empirical_sample_on_finite_family",
+    "BinaryAdjacencyRank.finite_net_exponential_union_budget",
+    "BinaryAdjacencyRank.exists_matching_sign_law",
+    "BinaryAdjacencyRank.exists_linear_size_balanced_sign_family",
+    "BinaryAdjacencyRank.exists_balanced_sign_family"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,25 @@
+{
+  "challenge_module": "WeightSphereChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.weight_sphere_disagreement_count",
+    "BinaryAdjacencyRank.central_weight_disagreement_lower",
+    "BinaryAdjacencyRank.character_bound_of_multiple_swaps",
+    "BinaryAdjacencyRank.tilted_binomial_sphere_mass_lower",
+    "BinaryAdjacencyRank.paired_weight_sphere_numerator_bound",
+    "BinaryAdjacencyRank.finite_iid_injective_marginal",
+    "BinaryAdjacencyRank.finite_iid_disjoint_pair_agreement",
+    "BinaryAdjacencyRank.binary_word_sphere_bernoulli_mass",
+    "BinaryAdjacencyRank.exists_disjoint_cross_mask_pairs",
+    "BinaryAdjacencyRank.central_weight_sphere_fourier_decay",
+    "BinaryAdjacencyRank.word_sphere_character_eq_subset_sphere",
+    "BinaryAdjacencyRank.central_word_sphere_mask_gap"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

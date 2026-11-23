@@ -1,0 +1,27 @@
+✔ [3119/3127] Built BinaryAdjacencyRank.StatementDefinitions (2.4s)
+✔ [3120/3127] Built BinaryAdjacencyRank.Definitions (1.2s)
+⚠ [3121/3127] Built BinaryAdjacencyRank.Foundations (1.0s)
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3122/3127] Built BinaryAdjacencyRank.DensityIncrement (1.9s)
+✔ [3123/3127] Built BinaryAdjacencyRank.FourierDefinitions (1.5s)
+⚠ [3124/3127] Built BinaryAdjacencyRank.BinaryCharacters (2.1s)
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:17:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3125/3127] Built BinaryAdjacencyRank.CountingFourier (1.9s)
+✔ [3126/3127] Built BinaryAdjacencyRank.RowTestKernel (1.7s)
+⚠ [3127/3127] Built BinaryAdjacencyRank.RowCharacterQuotient (1.9s)
+warning: BinaryAdjacencyRank/RowCharacterQuotient.lean:42:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Build completed successfully (3127 jobs).

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "SlicedMomentsChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.affine_bank_intrinsic_character_gap",
+    "BinaryAdjacencyRank.two_main_term_ratio_error",
+    "BinaryAdjacencyRank.affine_coset_character_mean_error",
+    "BinaryAdjacencyRank.uniform_sum_mixing_of_gap",
+    "BinaryAdjacencyRank.uniform_sum_fibre_nonempty_of_gap",
+    "BinaryAdjacencyRank.central_uniform_sliced_sphere_intrinsic_gap",
+    "BinaryAdjacencyRank.uniform_word_sphere_coordinate_character",
+    "BinaryAdjacencyRank.coordinate_shift_min_weight",
+    "BinaryAdjacencyRank.central_sliced_sphere_coordinate_mean"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

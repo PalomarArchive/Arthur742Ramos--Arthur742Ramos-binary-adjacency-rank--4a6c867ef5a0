@@ -1,0 +1,86 @@
+⚠ [3111/3296] Replayed BinaryAdjacencyRank.Foundations
+warning: BinaryAdjacencyRank/Foundations.lean:72:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/Foundations.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3117/3296] Replayed BinaryAdjacencyRank.FiniteCover
+warning: BinaryAdjacencyRank/FiniteCover.lean:52:35: This simp argument is unused:
+  Nat.card_prod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3767/3790] Replayed BinaryAdjacencyRank.BinaryCharacters
+warning: BinaryAdjacencyRank/BinaryCharacters.lean:18:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3768/3790] Replayed BinaryAdjacencyRank.SpectralDuality
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BinaryAdjacencyRank/SpectralDuality.lean:59:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3782/3790] Replayed BinaryAdjacencyRank.IndexedApproximateDuality
+warning: BinaryAdjacencyRank/IndexedApproximateDuality.lean:39:16: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, hne, Ne.symm hne] at hcoord
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BinaryAdjacencyRank/IndexedApproximateDuality.lean:39:38: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, Pi.single_apply, hne] at hcoord
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✖ [3790/3790] Building BinaryAdjacencyRank.SpectrumLogBound (2.2s)
+trace: .> LEAN_PATH=/workspace/binary-adjacency-rank/.lake/packages/Cli/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/batteries/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/Qq/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/aesop/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/plausible/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/checkdecls/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/AddCombi/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/packages/PFR/.lake/build/lib/lean:/workspace/binary-adjacency-rank/.lake/build/lib/lean /home/agent/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/lean /workspace/binary-adjacency-rank/BinaryAdjacencyRank/SpectrumLogBound.lean -o /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/SpectrumLogBound.olean -i /workspace/binary-adjacency-rank/.lake/build/lib/lean/BinaryAdjacencyRank/SpectrumLogBound.ilean -c /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/SpectrumLogBound.c --setup /workspace/binary-adjacency-rank/.lake/build/ir/BinaryAdjacencyRank/SpectrumLogBound.setup.json --json
+error: BinaryAdjacencyRank/SpectrumLogBound.lean:38:4: linarith failed to find a contradiction
+E : Type u_1
+V : Type u_2
+inst✝³ : Fintype V
+inst✝² : AddCommGroup E
+inst✝¹ : Module (ZMod 2) E
+inst✝ : FiniteDimensional (ZMod 2) E
+f : V → E
+X : Finset V
+hX : X.Nonempty
+lam : ℝ
+hlam : 0 < lam
+hmass :
+  ∀ (Q : AffineSubspace (ZMod 2) E) (j : ℕ),
+    j + Module.finrank (ZMod 2) ↥Q.direction ≤ Module.finrank (ZMod 2) E →
+      ↑{v ∈ X | f v ∈ Q}.card / ↑X.card ≤ Real.exp (-lam * ↑j)
+n : ℕ
+hdim : Module.finrank (ZMod 2) E ≤ n
+η : ℝ
+hη₀ : 0 < η
+hη₁ : η ≤ 1
+K : ℝ
+hK : 1 < K
+t : ℕ := dualityStage n K
+hKpos : 0 < K
+hcard :
+  ↑(binarySpectrum f X η).card ≤
+    Real.exp (-Real.log (dualityColumnFraction η n K t) / lam * Real.log 2 - Real.log (dualityRowFraction η n K t))
+hp : 0 < dualityRowFraction η n K t
+hrow : -Real.log (dualityRowFraction η n K t) ≤ dualityLogLoss η n K t
+hcol : -Real.log (dualityColumnFraction η n K t) ≤ dualityLogLoss η n K t
+hform : ∀ (x p : ℝ), 0 < p → Real.exp x / p = Real.exp (x - Real.log p)
+l p q H : ℝ
+hl : 0 < l
+hr : -Real.log p ≤ H
+hc : -Real.log q ≤ H
+hm : -Real.log q * (Real.log 2 / l) ≤ H * (Real.log 2 / l)
+a✝ : H * (1 + Real.log 2 / l) < -Real.log q / l * Real.log 2 - Real.log p
+⊢ False
+failed
+Some required targets logged failures:
+- BinaryAdjacencyRank.SpectrumLogBound
+error: build failed

@@ -1,0 +1,25 @@
+{
+  "challenge_module": "JointRefinementChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_binary_pivot_columns",
+    "BinaryAdjacencyRank.joint_binary_linear_equations_exp_probability",
+    "BinaryAdjacencyRank.generic_packet_exception_exp_probability",
+    "BinaryAdjacencyRank.protected_double_sumset_card_bound",
+    "BinaryAdjacencyRank.registered_linear_class_mass_bound",
+    "BinaryAdjacencyRank.registered_class_refinement_depth_bound",
+    "BinaryAdjacencyRank.terminal_class_mass_lower_bound",
+    "BinaryAdjacencyRank.exists_finite_atom_peeling",
+    "BinaryAdjacencyRank.registered_atom_child_extension",
+    "BinaryAdjacencyRank.terminal_constant_combination_registered",
+    "BinaryAdjacencyRank.generic_combination_protected_image",
+    "BinaryAdjacencyRank.generic_registered_protected_isomorphism"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

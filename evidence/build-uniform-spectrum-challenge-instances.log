@@ -1,0 +1,8 @@
+⚠ [2317/2318] Built UniformSpectrumChallenge (2.2s)
+warning: UniformSpectrumChallenge.lean:179:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:193:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:199:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:203:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:208:8: declaration uses `sorry`
+warning: UniformSpectrumChallenge.lean:220:8: declaration uses `sorry`
+Build completed successfully (2318 jobs).

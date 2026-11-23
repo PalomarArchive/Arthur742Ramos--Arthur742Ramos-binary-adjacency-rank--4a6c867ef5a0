@@ -1,0 +1,25 @@
+{
+  "challenge_module": "MixingChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_uniform_graph_fourier_banks",
+    "BinaryAdjacencyRank.counting_fourier_inversion",
+    "BinaryAdjacencyRank.counting_fourier_parseval",
+    "BinaryAdjacencyRank.uniform_sum_fourier_inversion",
+    "BinaryAdjacencyRank.physical_sum_mixing_of_moments",
+    "BinaryAdjacencyRank.countingConvolution_fourier",
+    "BinaryAdjacencyRank.countingConvolutionPower_parseval",
+    "BinaryAdjacencyRank.physicalBinaryLaw_even_moment",
+    "BinaryAdjacencyRank.countingConvolutionPower_translate_mass_le",
+    "BinaryAdjacencyRank.countingConvolution_squared_norm_le_mass",
+    "BinaryAdjacencyRank.counting_doubling_energy_drop",
+    "BinaryAdjacencyRank.dyadic_convolution_energy_of_flattening"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

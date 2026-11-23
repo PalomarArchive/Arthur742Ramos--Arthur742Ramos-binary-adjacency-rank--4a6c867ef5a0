@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-parameter-integration.json",
+  "local_theorems": 861,
+  "audited_declarations": 863,
+  "compared_statements": 431,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1535,
+  "archive_sha256": "633f892d0ecf7e44319e1578a34905914967ddff1d32aa07fa96d5bfd50716a6"
+}

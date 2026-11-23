@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-physical-replacement-integration.json",
+  "local_theorems": 931,
+  "audited_declarations": 933,
+  "compared_statements": 501,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1832,
+  "archive_sha256": "33dad08fc2ce5a124b72d433a4d59dc1541a3a3cf78dcb4e712bee111e86abe9"
+}

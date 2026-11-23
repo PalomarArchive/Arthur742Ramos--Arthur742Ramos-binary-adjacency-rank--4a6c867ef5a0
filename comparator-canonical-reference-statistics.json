@@ -1,0 +1,28 @@
+{
+  "challenge_module": "CanonicalReferenceStatisticsChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.eventually_canonical_disjoint_edge_covariance",
+    "BinaryAdjacencyRank.eventually_canonical_edge_mean",
+    "BinaryAdjacencyRank.eventually_canonical_exterior_packet_discard",
+    "BinaryAdjacencyRank.eventually_canonical_group_defect_concentration",
+    "BinaryAdjacencyRank.eventually_canonical_group_degree_variance",
+    "BinaryAdjacencyRank.eventually_canonical_ordinary_degree_mean",
+    "BinaryAdjacencyRank.canonical_reference_role_split",
+    "BinaryAdjacencyRank.eventually_canonical_shared_edge_covariance",
+    "BinaryAdjacencyRank.eventually_canonical_supported_terminal_family",
+    "BinaryAdjacencyRank.finite_coordinate_density_equiv",
+    "BinaryAdjacencyRank.finite_expectation_const_sub",
+    "BinaryAdjacencyRank.finite_sum_defect_mean_bound",
+    "BinaryAdjacencyRank.finite_variance_const_sub",
+    "BinaryAdjacencyRank.finite_graph_degree_mean_error",
+    "BinaryAdjacencyRank.eventually_source_packet_generic_budgets"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

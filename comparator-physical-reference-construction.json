@@ -1,0 +1,29 @@
+{
+  "challenge_module": "PhysicalReferenceConstructionChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.canonical_physical_reference_target",
+    "BinaryAdjacencyRank.eventually_exists_source_reserve_pattern",
+    "BinaryAdjacencyRank.exists_reference_supported_generic_terminal_packet_family",
+    "BinaryAdjacencyRank.eventually_source_conditioning_dimension",
+    "BinaryAdjacencyRank.eventually_source_uniform_conditioning_cost",
+    "BinaryAdjacencyRank.source_uniform_reference_marginals",
+    "BinaryAdjacencyRank.terminal_positive_restriction_sum",
+    "BinaryAdjacencyRank.terminal_positive_restriction_law",
+    "BinaryAdjacencyRank.terminal_positive_restriction_atom",
+    "BinaryAdjacencyRank.terminal_positive_restriction_coordinates",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_cell_atoms",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_reference_law",
+    "BinaryAdjacencyRank.exists_uniform_canonical_reserve_data",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_trace_moments",
+    "BinaryAdjacencyRank.exists_uniform_source_construction",
+    "BinaryAdjacencyRank.exists_uniform_source_scales"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

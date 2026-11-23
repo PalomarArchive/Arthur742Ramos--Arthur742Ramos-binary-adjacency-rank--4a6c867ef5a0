@@ -1,0 +1,19 @@
+{
+  "PFR.Main": {
+    "sha256": "56e05b991eca40bc8e5e968d5d194fb2f77a6d9a114e0270fde1a51dea07c5de",
+    "bytes": 18422
+  },
+  "AddCombi.BSG": {
+    "sha256": "546425753ea1ab4f927d75b2322288147eef86bc45c02c5db076a6743a54f02e",
+    "bytes": 20712
+  },
+  "approximate_duality_preprint_pdf": {
+    "sha256": "e14c917a2c4a9828573c17b69fed4bc7aeafff71778b0de19381d514e9524fbe",
+    "bytes": 214951
+  },
+  "sources": {
+    "PFR.Main": "https://github.com/teorth/pfr/blob/ddd44f6ce82ef48624e468662e0fbeb5e37e4026/PFR/Main.lean",
+    "AddCombi.BSG": "https://github.com/leanprover-community/add-combi/blob/b57ee30f6461e49a8ef212b463b20edd1f5de31d/AddCombi/BSG.lean",
+    "approximate_duality_preprint": "https://arxiv.org/abs/1111.5884"
+  }
+}

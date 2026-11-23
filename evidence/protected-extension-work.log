@@ -1,0 +1,8 @@
+BinaryAdjacencyRank/ProtectedExtension.lean:33:69: error: Application type mismatch: The argument
+  hyS
+has type
+  d + z ∈ ↑(S + S)
+but is expected to have type
+  d ∈ S + S
+in the application
+  protected_eq_zero D S hD d hd hyS

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "ReserveChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.finite_traceCell_lemma",
+    "BinaryAdjacencyRank.exists_sqrt_dyadic_energy_bound",
+    "BinaryAdjacencyRank.exists_dyadic_square_scale",
+    "BinaryAdjacencyRank.trace_small_error_absorption",
+    "BinaryAdjacencyRank.exists_protected_installation_of_mass_budget",
+    "BinaryAdjacencyRank.exists_canonical_reserve_embedding",
+    "BinaryAdjacencyRank.zero_event_mass_le_of_relative_moments",
+    "BinaryAdjacencyRank.rare_class_mass_le",
+    "BinaryAdjacencyRank.finite_ramsey_power_bound",
+    "BinaryAdjacencyRank.log_order_le_log_four_mul_reg"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,25 @@
+{
+  "challenge_module": "FlatteningChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.middle_band_convolution_energy",
+    "BinaryAdjacencyRank.exists_weight_band_with_counting_energy",
+    "BinaryAdjacencyRank.bsg_subset_of_counting_energy",
+    "BinaryAdjacencyRank.weighted_subspace_concentration",
+    "BinaryAdjacencyRank.weighted_flattening_log_bound",
+    "BinaryAdjacencyRank.weighted_flattening_absolute_bound",
+    "BinaryAdjacencyRank.convolutionPower_log_flattening",
+    "BinaryAdjacencyRank.dyadic_convolution_energy_bound",
+    "BinaryAdjacencyRank.traceCell_translated_law_coset_mass",
+    "BinaryAdjacencyRank.physical_even_moment_of_coset_mass",
+    "BinaryAdjacencyRank.physical_sum_mixing_of_coset_mass",
+    "BinaryAdjacencyRank.traceCell_translated_even_moment"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

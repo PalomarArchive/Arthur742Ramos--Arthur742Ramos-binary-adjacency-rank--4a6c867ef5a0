@@ -1,0 +1,6 @@
+BinaryAdjacencyRank/ApproximateDualityIteration.lean:78:54: error: unexpected token 'set_option'; expected 'lemma'
+BinaryAdjacencyRank/ApproximateDualityIteration.lean:80:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (20000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.

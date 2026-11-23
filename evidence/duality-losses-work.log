@@ -1,0 +1,13 @@
+BinaryAdjacencyRank/DualityLosses.lean:56:52: error: Application type mismatch: The argument
+  hnum
+has type
+  (ε / 2) ^ 2 ^ (t + 1) ≤ (ε / 2) ^ (2 ^ (i + 1) - 2)
+but is expected to have type
+  0 < (↑n + 1) ^ i
+in the application
+  div_le_div₀ ?m.275 ?m.276 hnum
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  Real.instLT ↦ 2
+  Real.instLE ↦ 2
+BinaryAdjacencyRank/DualityLosses.lean:56:40: error: not a positivity goal

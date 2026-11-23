@@ -1,0 +1,34 @@
+{
+  "challenge_module": "ParameterIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_amalgamated_reserve_correction",
+    "BinaryAdjacencyRank.source_two_block_column_tail_budget",
+    "BinaryAdjacencyRank.source_dyadic_energy_scaling",
+    "BinaryAdjacencyRank.source_energy_prefactor_bounds",
+    "BinaryAdjacencyRank.exists_source_dyadic_energy",
+    "BinaryAdjacencyRank.source_exceptional_cutoff_bounds",
+    "BinaryAdjacencyRank.source_exceptional_cutoff_decay",
+    "BinaryAdjacencyRank.source_exceptional_cutoff_cost",
+    "BinaryAdjacencyRank.source_incidence_character_entropy_budget",
+    "BinaryAdjacencyRank.source_incidence_row_entropy_budget",
+    "BinaryAdjacencyRank.exists_source_sphere_distance_budget",
+    "BinaryAdjacencyRank.source_weight_table_entropy_square_bound",
+    "BinaryAdjacencyRank.source_weight_table_entropy_budget",
+    "BinaryAdjacencyRank.eventually_source_dyadic_row_mixing",
+    "BinaryAdjacencyRank.eventually_source_half_group_mixing",
+    "BinaryAdjacencyRank.eventually_source_half_group_lengths",
+    "BinaryAdjacencyRank.exists_uniform_source_parameter_choice",
+    "BinaryAdjacencyRank.eventually_uniform_source_row_sum_budget",
+    "BinaryAdjacencyRank.eventually_source_record_square_budget",
+    "BinaryAdjacencyRank.eventually_source_packet_degree_error_budget",
+    "BinaryAdjacencyRank.eventually_source_weight_table_entropy"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,110 @@
+BinaryAdjacencyRank/TraceCells.lean:26:66: error: unsolved goals
+E : Type u_1
+inst✝² : AddCommGroup E
+inst✝¹ : Module (ZMod 2) E
+D : Submodule (ZMod 2) (Module.Dual (ZMod 2) E)
+inst✝ : Fintype ↥D
+α : Module.Dual (ZMod 2) ↥D
+u : E
+h : ↥D
+a✝ : h ∈ Finset.univ
+⊢ binarySign (↑h u) * binarySign (α h) = binarySign (((Module.Dual.eval (ZMod 2) E) u ∘ₗ D.subtype + -α) h)
+BinaryAdjacencyRank/TraceCells.lean:32:20: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ x, binarySign (?L x)
+in the target expression
+  ∑ h, binarySign ((restrictedEvaluation D u - α) h) = if restrictedEvaluation D u = α then ↑(Fintype.card ↥D) else 0
+
+E : Type u_1
+inst✝² : AddCommGroup E
+inst✝¹ : Module (ZMod 2) E
+D : Submodule (ZMod 2) (Module.Dual (ZMod 2) E)
+inst✝ : Fintype ↥D
+α : Module.Dual (ZMod 2) ↥D
+u : E
+⊢ ∑ h, binarySign ((restrictedEvaluation D u - α) h) = if restrictedEvaluation D u = α then ↑(Fintype.card ↥D) else 0
+BinaryAdjacencyRank/TraceCells.lean:29:17: warning: This simp argument is unused:
+  LinearMap.sub_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [restrictedEvaluation, LinearMap.comp_apply, Module.Dual.eval_apply, Submodule.subtype_apply,
+    sub_eq_add_neg, ZMod.neg_eq_self_mod_two, binarySign_add, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BinaryAdjacencyRank/TraceCells.lean:29:60: warning: This simp argument is unused:
+  LinearMap.comp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LinearMap.sub_apply, restrictedEvaluation, Module.Dual.eval_apply, Submodule.subtype_apply,
+    sub_eq_add_neg, ZMod.neg_eq_self_mod_two, binarySign_add, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BinaryAdjacencyRank/TraceCells.lean:30:8: warning: This simp argument is unused:
+  Module.Dual.eval_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LinearMap.sub_apply, restrictedEvaluation, LinearMap.comp_apply, Submodule.subtype_apply,
+    sub_eq_add_neg, ZMod.neg_eq_self_mod_two, binarySign_add, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BinaryAdjacencyRank/TraceCells.lean:30:32: warning: This simp argument is unused:
+  Submodule.subtype_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LinearMap.sub_apply, restrictedEvaluation, LinearMap.comp_apply, Module.Dual.eval_apply,
+    sub_eq_add_neg, ZMod.neg_eq_self_mod_two, binarySign_add, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BinaryAdjacencyRank/TraceCells.lean:31:8: warning: This simp argument is unused:
+  ZMod.neg_eq_self_mod_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LinearMap.sub_apply, restrictedEvaluation, LinearMap.comp_apply, Module.Dual.eval_apply,
+    Submodule.subtype_apply, sub_eq_add_neg, binarySign_add, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BinaryAdjacencyRank/TraceCells.lean:31:34: warning: This simp argument is unused:
+  binarySign_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LinearMap.sub_apply, restrictedEvaluation, LinearMap.comp_apply, Module.Dual.eval_apply,
+    Submodule.subtype_apply, sub_eq_add_neg, ZMod.neg_eq_self_mod_two, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BinaryAdjacencyRank/TraceCells.lean:57:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ∑ i ∈ ?s, ?f i
+in the target expression
+  ∑ x ∈ X, binarySign (L (f x)) * (binarySign (α h) * binarySign (↑h (f x))) =
+    ∑ i ∈ X, binarySign (α h) * binarySign ((L + ↑h) (f i))
+
+V : Type u_1
+E : Type u_2
+inst✝² : AddCommGroup E
+inst✝¹ : Module (ZMod 2) E
+f : V → E
+X : Finset V
+D : Submodule (ZMod 2) (Module.Dual (ZMod 2) E)
+inst✝ : Fintype ↥D
+α : Module.Dual (ZMod 2) ↥D
+L : Module.Dual (ZMod 2) E
+h : ↥D
+a✝ : h ∈ Finset.univ
+⊢ ∑ x ∈ X, binarySign (L (f x)) * (binarySign (α h) * binarySign (↑h (f x))) =
+    ∑ i ∈ X, binarySign (α h) * binarySign ((L + ↑h) (f i))
+BinaryAdjacencyRank/TraceCells.lean:73:2: error: Tactic `rfl` failed: The left-hand side
+  (binarySign (α h) * ∑ v ∈ X, binarySign ((L + ↑h) (f v))) / ↑X.card
+is not definitionally equal to the right-hand side
+  binarySign (α h) * binaryFourier f X (L + ↑h)
+
+V : Type u_1
+E : Type u_2
+inst✝² : AddCommGroup E
+inst✝¹ : Module (ZMod 2) E
+f : V → E
+X : Finset V
+D : Submodule (ZMod 2) (Module.Dual (ZMod 2) E)
+inst✝ : Fintype ↥D
+α : Module.Dual (ZMod 2) ↥D
+L : Module.Dual (ZMod 2) E
+h : ↥D
+a✝ : h ∈ Finset.univ
+⊢ (binarySign (α h) * ∑ v ∈ X, binarySign ((L + ↑h) (f v))) / ↑X.card = binarySign (α h) * binaryFourier f X (L + ↑h)

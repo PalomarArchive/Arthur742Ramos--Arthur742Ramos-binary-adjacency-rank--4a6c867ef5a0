@@ -1,0 +1,69 @@
+{
+  "recorded_at_utc": "2026-11-21T21:39:54.030729+00:00",
+  "status": "active_incomplete_not_palomar_ready",
+  "source_manuscript_sha256": "af1d271b1deed45404e6d70970ac6cfb0ca8cbffd56a17528ba9c46a09113e1f",
+  "lean": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "proved_theorem_declarations": 37,
+  "proved_headline_declarations": [
+    "BinaryAdjacencyRank.sparse_error_reduction"
+  ],
+  "missing_unconditional_headline_declarations": [
+    "BinaryAdjacencyRank.uniform_binary_rank_bound",
+    "BinaryAdjacencyRank.fixed_binary_rank_bound",
+    "BinaryAdjacencyRank.critical_binary_rank_bound",
+    "BinaryAdjacencyRank.uniform_minimum_binary_rank_bound"
+  ],
+  "challenge_statement_holes": 5,
+  "solution_proof_holes": 0,
+  "build": {
+    "command": "lake build BinaryAdjacencyRank Challenge Solution",
+    "result": "passed",
+    "log": "evidence/build-continuation.log"
+  },
+  "axiom_audit": {
+    "command": "lake env lean Audit.lean",
+    "result": "passed; 37 implemented theorems; standard axioms only",
+    "log": "evidence/axioms-continuation-current.log"
+  },
+  "proposition7_verification": {
+    "command": "lake comparator --config comparator-sparse.json --paranoid",
+    "prior_successful_log": "evidence/comparator-sparse-final.log",
+    "current_snapshot_log": "evidence/comparator-sparse-current.log",
+    "result": "passed; all bundled paranoid checkers accepted",
+    "log_sha256": "ab626d1807eb8c28948ca15c9638572540872f8230b587d86d6f4703e600b4d7"
+  },
+  "full_manuscript_comparator": "blocked by four missing Solution declarations",
+  "canonical_palomar_submission_verifier": "not run",
+  "challenge_rendering": "not run",
+  "independent_mathematical_review": "not performed",
+  "registry_submission": "none",
+  "goal": "active",
+  "notes": [
+    "Proposition 7 uses Mathlib Turan for the independent-set estimate instead of the manuscript random-order proof.",
+    "Both Corollary 2 deductions explicitly assume UniformBound; they are not proofs of the unconditional corollaries.",
+    "DensityIncrement verifies the actual affine selection and equation (2.2); it does not prove the Fourier mixing lemma.",
+    "The first targeted Comparator failure came from a ring/field instance mismatch. Definitions now explicitly import the binary field. All failure logs are retained.",
+    "evidence/status.json is a historical baseline, not the current status. Metadata and responsible human maintenance remain unresolved."
+  ],
+  "proof_source_sha256": {
+    "Challenge.lean": "88b35946f0a7069e3fc0077e5d0d9f5d19bd6599aecb368cf74e2f60bf91d072",
+    "Solution.lean": "c098b1c64e95ea4bd2836c9bff26758e02ed68e59dedbc6fd8b0044bd327b99e",
+    "BinaryAdjacencyRank.lean": "1c9981460cf8679eb264c8c19b25c40a504ddd2fa0a9f756e270fde5dac4c600",
+    "Audit.lean": "1d7add75382411ab8167addc52a9f91f3bde313600b0b03df82a23fe43f22c95",
+    "BinaryAdjacencyRank/Corollaries.lean": "66030e5cf3c6a95885e5c7ce83d83228a574537e63d6cee4eaf43cc6610578b4",
+    "BinaryAdjacencyRank/Definitions.lean": "b9682b739b54d0bf353a55bb053dc89a26809cb0a491cc5ec2c0f5352d41bdde",
+    "BinaryAdjacencyRank/DensityIncrement.lean": "7dac289c6297b180fa028bf4b0fb241d44d40ebbff9bcf7389e233597a7a707d",
+    "BinaryAdjacencyRank/Foundations.lean": "69eacec7c178c1248bdd640c788ff2bccf3bd9f4b277b1edd09cb2ffbbb6c354",
+    "BinaryAdjacencyRank/MatrixLemmas.lean": "b4f5fa56537d1d4f53e18aaf3f5ad341a6b1858e98d635862742cf5ed5c731d7",
+    "BinaryAdjacencyRank/SparseErrors.lean": "fa0ac6826bb2a27baa186197c0727e9adaea1631a92cd9a38ab159f3acfdb9d8"
+  },
+  "config_sha256": {
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "lakefile.toml": "b47da0a7d7d1708efbe0302f72477e60d95113b066b398069845c9b2edbb7c5b",
+    "lake-manifest.json": "33ea1011e0feea840940cd9bfeab604c44ae50fdd6c49a36ada5e203d0797225",
+    "comparator.json": "66f704d3574a585e6a5a1435984092ac5a509ae962b0c827365a99476d46eb04",
+    "comparator-sparse.json": "e7646416c78fad13f7e245dc0a862f363cea54a7c808e2bceb463e4e067cd497",
+    "formalization.yaml": "0cf4346fdfde9b9647963f94cf7e13396300c4d26c7fd4f5ea5d9a141ff2f19f"
+  }
+}

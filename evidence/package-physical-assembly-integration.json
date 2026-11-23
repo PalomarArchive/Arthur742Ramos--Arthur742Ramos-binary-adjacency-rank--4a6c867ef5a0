@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-physical-assembly-integration.json",
+  "local_theorems": 1011,
+  "audited_declarations": 1013,
+  "compared_statements": 581,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 2157,
+  "archive_sha256": "23879646e7c856be92ad87398810715a01877220085c60d9cb78f5c535b0db56"
+}

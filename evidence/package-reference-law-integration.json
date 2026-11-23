@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-reference-law-integration.json",
+  "local_theorems": 982,
+  "audited_declarations": 984,
+  "compared_statements": 552,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 2023,
+  "archive_sha256": "3ef788587ff70fac89ca451165f01ef5841449ab9a5e45bc5d399c833330952a"
+}

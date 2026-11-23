@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-assembly-bridge.json",
+  "local_theorems": 800,
+  "audited_declarations": 802,
+  "compared_statements": 370,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1418,
+  "archive_sha256": "4e5a5a4d991d60009783a47f27e146f6c4154366644a694d0eb363a0d77d2e45"
+}

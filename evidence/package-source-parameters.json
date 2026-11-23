@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-source-parameters.json",
+  "local_theorems": 840,
+  "audited_declarations": 842,
+  "compared_statements": 410,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1477,
+  "archive_sha256": "45e9cdd92cbf8c12e59bff53e58d9d8323c3bf15dd0a621a17585ff91394b718"
+}

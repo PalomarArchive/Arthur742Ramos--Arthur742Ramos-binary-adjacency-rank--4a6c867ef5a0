@@ -1,0 +1,11 @@
+BinaryAdjacencyRank/TraceCellGap.lean:94:2: error: linarith failed to find a contradiction
+γ ε g : ℝ
+hg₀ : 0 ≤ g
+hg₁ : g ≤ 1
+hε₀ : 0 ≤ ε
+hε₁ : ε ≤ g / 4
+hγ : γ ≤ 1 - 2 * g
+hden : 0 < 1 - ε
+a✝ : (1 - g) * (1 - ε) < γ + ε
+⊢ False
+failed

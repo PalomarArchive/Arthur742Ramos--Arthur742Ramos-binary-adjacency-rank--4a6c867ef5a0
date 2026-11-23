@@ -1,0 +1,40 @@
+{
+  "challenge_module": "AssemblyBridgeChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.binary_affine_edge_mean_bias",
+    "BinaryAdjacencyRank.physical_affine_neighbor_fraction",
+    "BinaryAdjacencyRank.protected_single_spectrum_exception_bound",
+    "BinaryAdjacencyRank.finite_record_failure_mass_bound",
+    "BinaryAdjacencyRank.record_conditional_ratio_to_mass_bound",
+    "BinaryAdjacencyRank.even_controller_defect_sum",
+    "BinaryAdjacencyRank.controller_degree_error_bound",
+    "BinaryAdjacencyRank.calibrated_ordinary_degree_mean_bound",
+    "BinaryAdjacencyRank.exists_fixed_reserve_graph",
+    "BinaryAdjacencyRank.simultaneous_packet_ordinary_degrees",
+    "BinaryAdjacencyRank.requested_packet_total_change",
+    "BinaryAdjacencyRank.replacement_column_center_bound",
+    "BinaryAdjacencyRank.requested_packet_weight_binary_parity",
+    "BinaryAdjacencyRank.requested_packet_weight_central_parity",
+    "BinaryAdjacencyRank.packet_row_weight_corrects_degree",
+    "BinaryAdjacencyRank.physical_bank_reference_degree_tail",
+    "BinaryAdjacencyRank.physical_bank_reference_shared_edge_covariance",
+    "BinaryAdjacencyRank.reference_shared_edge_covariance_bound",
+    "BinaryAdjacencyRank.reference_disjoint_edge_covariance_bound",
+    "BinaryAdjacencyRank.degreeOn_image_eq_comap_degree_fintype",
+    "BinaryAdjacencyRank.regular_comap_order_le_reg",
+    "BinaryAdjacencyRank.regular_induced_order_of_even_controller_correction",
+    "BinaryAdjacencyRank.exists_reserve_base_graph_replacement",
+    "BinaryAdjacencyRank.exists_reserve_component_selection",
+    "BinaryAdjacencyRank.reserve_ordinary_incidence_total",
+    "BinaryAdjacencyRank.uniform_physical_character_expectation",
+    "BinaryAdjacencyRank.uniform_physical_affine_edge_mean_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

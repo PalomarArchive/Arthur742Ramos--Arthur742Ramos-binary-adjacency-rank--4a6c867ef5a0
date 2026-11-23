@@ -1,0 +1,5 @@
+BinaryAdjacencyRank/ApproximateDualityBase.lean:44:6: error: mod_cast has type
+  Z.card ≤ 2 * A'.card
+but is expected to have type
+  Z.card ≤ A'.card * 2
+BinaryAdjacencyRank/ApproximateDualityBase.lean:57:8: error: No goals to be solved

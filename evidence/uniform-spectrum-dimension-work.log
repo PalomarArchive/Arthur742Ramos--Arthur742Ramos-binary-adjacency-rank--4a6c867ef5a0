@@ -1,0 +1,22 @@
+BinaryAdjacencyRank/UniformSpectrumDimension.lean:35:81: error: linarith failed to find a contradiction
+n t : ℕ
+z F A : ℝ
+hz : 2 ≤ z
+hlog : 1 ≤ Real.log z
+hF : 1 ≤ F
+hcubic : F ^ 3 ≤ Real.log z
+hA : 0 ≤ A
+hdim : ↑n ≤ z * F
+ht : ↑t < 3 + A * F ^ 2
+hzpos : 0 < z
+hFpos : 0 < F
+hFcube : F ≤ F ^ 3
+hFlog : F ≤ Real.log z
+hlogz : Real.log z ≤ z
+hFz : F ≤ z
+hnsq : ↑n ≤ z ^ 2
+hzsq : 4 ≤ z ^ 2
+hcube : z ^ 2 + 2 ≤ z ^ 3
+a✝ : ?m.420 < z ^ 2
+⊢ False
+failed

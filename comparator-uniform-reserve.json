@@ -1,0 +1,21 @@
+{
+  "challenge_module": "UniformReserveChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.trace_budgets_of_finite_bounds",
+    "BinaryAdjacencyRank.eventually_uniform_trace_budgets",
+    "BinaryAdjacencyRank.eventually_uniform_traceCell_lemma",
+    "BinaryAdjacencyRank.eventually_uniform_reserve_budget",
+    "BinaryAdjacencyRank.eventually_uniform_canonical_reserve",
+    "BinaryAdjacencyRank.exists_uniform_graph_reserve",
+    "BinaryAdjacencyRank.cubic_regime_of_small_root_cutoff",
+    "BinaryAdjacencyRank.regular_order_square_of_contradiction_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

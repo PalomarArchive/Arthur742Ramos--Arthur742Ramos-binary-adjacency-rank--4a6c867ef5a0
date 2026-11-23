@@ -1,0 +1,9 @@
+{
+  "status": "/workspace/binary-adjacency-rank/evidence/status-uniform-packet-replacement.json",
+  "local_theorems": 940,
+  "audited_declarations": 942,
+  "compared_statements": 510,
+  "archive": "/workspace/binary-adjacency-rank.zip",
+  "archive_files": 1891,
+  "archive_sha256": "bb3c3b651819f39ea2be8ea3e6e3f0a53e3cbe6cd4b9662d6d88be940b7bca9e"
+}

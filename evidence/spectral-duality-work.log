@@ -1,0 +1,24 @@
+BinaryAdjacencyRank/SpectralDuality.lean:59:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+BinaryAdjacencyRank/SpectralDuality.lean:59:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+BinaryAdjacencyRank/SpectralDuality.lean:104:31: warning: Unused tactic linter: `congr 2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BinaryAdjacencyRank/SpectralDuality.lean:104:43: warning: Unused tactic linter: `ext y` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BinaryAdjacencyRank/SpectralDuality.lean:104:53: warning: Unused tactic linter: `simp only [Finset.mem_filter]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BinaryAdjacencyRank/SpectralDuality.lean:104:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BinaryAdjacencyRank/SpectralDuality.lean:104:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BinaryAdjacencyRank/SpectralDuality.lean:104:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

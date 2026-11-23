@@ -1,0 +1,122 @@
+{
+  "recorded_at_utc": "2026-11-21T22:27:02.704390+00:00",
+  "status": "active_incomplete_not_palomar_ready",
+  "goal": "active",
+  "source_manuscript_sha256": "af1d271b1deed45404e6d70970ac6cfb0ca8cbffd56a17528ba9c46a09113e1f",
+  "lean": "leanprover/lean4:v4.35.0-rc2",
+  "dependency_revisions": {
+    "PFR": "ddd44f6ce82ef48624e468662e0fbeb5e37e4026",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "AddCombi": "b57ee30f6461e49a8ef212b463b20edd1f5de31d",
+    "checkdecls": "3d425859e73fcfbef85b9638c2a91708ef4a22d4",
+    "plausible": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+    "LeanSearchClient": "95e037bfdc31d3916ac615446847fb01960e2719",
+    "importGraph": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+    "proofwidgets": "4c70ac059693669e5756e32a7a94b57ee1e99dc5",
+    "aesop": "75d936c7af167cc93fac0d31237682fc2204591d",
+    "Qq": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+    "batteries": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+    "Cli": "2842b9871b04862f944c032e34052cb9448ccb71"
+  },
+  "proved_local_theorem_declarations": 78,
+  "axiom_audit": {
+    "result": "passed; 78 local theorems plus PFR_conjecture and BSG_self prime; standard three axioms only",
+    "log": "evidence/axioms-additive-base.log"
+  },
+  "build": {
+    "result": "passed",
+    "log": "evidence/build-additive-base.log",
+    "challenge_import_fix_build": "evidence/build-additive-challenge-funlike.log"
+  },
+  "selected_additive_verification": {
+    "result": "passed; protected statement/value comparison, con-ron, NanoDa and Lean default accepted",
+    "log": "evidence/comparator-additive-funlike.log",
+    "selected": [
+      "BinaryAdjacencyRank.bsg_subset_of_pair_concentration",
+      "BinaryAdjacencyRank.small_span_subset_of_pair_concentration",
+      "BinaryAdjacencyRank.sum_binarySign_linear",
+      "BinaryAdjacencyRank.binary_pairing_parseval_collisions",
+      "BinaryAdjacencyRank.small_span_spectral_duality",
+      "BinaryAdjacencyRank.approximate_duality_base_from_pair_concentration"
+    ],
+    "kernels": [
+      "con-ron",
+      "nanoda",
+      "Lean default"
+    ],
+    "log_sha256": "8ee6115230e112584354f14b5359a277e68cc0f1ecf3876863e8124f39d77f80"
+  },
+  "prior_additive_failure": {
+    "log": "evidence/comparator-additive.log",
+    "reason": "Challenge chose Classical equality on linear maps while Solution chose FunLike.toDecidableEq. Added the approved Mathlib.Data.FunLike.Fintype import; printed orthogonality types then matched exactly."
+  },
+  "earlier_checks": {
+    "proposition7": "protected comparison and three kernels passed on earlier recorded snapshot; see status-pfr-integration.json",
+    "algebra_fourier_pfr": "fifteen companions passed on earlier recorded snapshot; see status-pfr-integration.json"
+  },
+  "proved_headline_declarations": [
+    "BinaryAdjacencyRank.sparse_error_reduction"
+  ],
+  "missing_unconditional_headline_declarations": [
+    "BinaryAdjacencyRank.uniform_binary_rank_bound",
+    "BinaryAdjacencyRank.fixed_binary_rank_bound",
+    "BinaryAdjacencyRank.critical_binary_rank_bound",
+    "BinaryAdjacencyRank.uniform_minimum_binary_rank_bound"
+  ],
+  "challenge_statement_holes": {
+    "Challenge.lean": 5,
+    "AlgebraChallenge.lean": 15,
+    "AdditiveChallenge.lean": 6
+  },
+  "proof_code_holes": 0,
+  "current_math_boundary": [
+    "finite cardinality BSG from concentrated pair sums",
+    "polynomial small-span subset from BSG/PFR",
+    "binary sign orthogonality and Parseval collision identity",
+    "small-span spectral duality with exact span denominator",
+    "quantitative stopping-stage constant rectangle; dyadic iteration and backward pullback still open"
+  ],
+  "full_manuscript_comparator": "blocked by four missing unconditional declarations",
+  "canonical_palomar_intake": "not run",
+  "independent_mathematical_review": "not performed",
+  "registry_submission": "none",
+  "proof_source_sha256": {
+    "Challenge.lean": "16c544afe5d5bc2ea9eb04990c6ff327753b0f174d5fc1d50e01b3a307224e12",
+    "AlgebraChallenge.lean": "8cd2d7600a8cc2b4abf7c0885c5a7d4c88e4731ac7484ca5e55eb70024e07f8d",
+    "AdditiveChallenge.lean": "eb0359ff83c307d381e96d3bed010e29975a33e33aa7241cdfdce44d01962641",
+    "Solution.lean": "c098b1c64e95ea4bd2836c9bff26758e02ed68e59dedbc6fd8b0044bd327b99e",
+    "BinaryAdjacencyRank.lean": "f29f8d12f370db9cae1cc4d31bc02d29032a63b8edc8414c7dc289d9227d2b2b",
+    "Audit.lean": "a38644fbae975bfc051df789497885ef94ea0ff7703ffced86d7d39d4ca2b465",
+    "BinaryAdjacencyRank/ApproximateDualityBase.lean": "6a77c41742e8528f02a5465962748986218038d848dc994cca12014d7e9ca43e",
+    "BinaryAdjacencyRank/BSGBridge.lean": "427c02b752d0b1637f1bf1e7ded09c41e4b5c5b7bcce213f722365cae0f5e664",
+    "BinaryAdjacencyRank/BinaryCharacters.lean": "708d60ce1a788042713e7e237a73dadced6667059a27823c1eca09034f5e89a4",
+    "BinaryAdjacencyRank/BinaryRepresentation.lean": "351778c310c541294ab31729026de17666c16d04adcf21d6c2c928a34424668a",
+    "BinaryAdjacencyRank/Corollaries.lean": "66030e5cf3c6a95885e5c7ce83d83228a574537e63d6cee4eaf43cc6610578b4",
+    "BinaryAdjacencyRank/Definitions.lean": "b9682b739b54d0bf353a55bb053dc89a26809cb0a491cc5ec2c0f5352d41bdde",
+    "BinaryAdjacencyRank/DensityIncrement.lean": "7dac289c6297b180fa028bf4b0fb241d44d40ebbff9bcf7389e233597a7a707d",
+    "BinaryAdjacencyRank/FiniteCover.lean": "a158531ba5ca89fddc724fb7740cb4530d6c1e29f56937323fbcff0995e4fd1e",
+    "BinaryAdjacencyRank/Foundations.lean": "69eacec7c178c1248bdd640c788ff2bccf3bd9f4b277b1edd09cb2ffbbb6c354",
+    "BinaryAdjacencyRank/FourierDefinitions.lean": "8be0428c42f36c984bde283d16d66a78117d5200c12439b9a2e72d9206158007",
+    "BinaryAdjacencyRank/FourierGap.lean": "cb83eb0573d6d8a0262ce081c5e8e8f0f00f9c02047f94d2d5dd052a6e520b20",
+    "BinaryAdjacencyRank/MatrixLemmas.lean": "b4f5fa56537d1d4f53e18aaf3f5ad341a6b1858e98d635862742cf5ed5c731d7",
+    "BinaryAdjacencyRank/PFRBridge.lean": "a34f677e3b08441cb0dc55a4d82f4ab1a40cfa287d4d49c786b9465f39c4faa7",
+    "BinaryAdjacencyRank/RepresentationDefinitions.lean": "903cadd50c63c83e1fa854052470551ab281b27abd00642d24d93e2725dbf0b2",
+    "BinaryAdjacencyRank/SparseErrors.lean": "fa0ac6826bb2a27baa186197c0727e9adaea1631a92cd9a38ab159f3acfdb9d8",
+    "BinaryAdjacencyRank/SpectralDuality.lean": "bea5a81a086f3ee3f14249c29e3527a07aa7763754a873bc8518db38debe46de",
+    "BinaryAdjacencyRank/TraceMultiplicity.lean": "1c61d29871a066ca669e0eab467908ea6d8128bc4fe544bcb1fbabf105bbeabe"
+  },
+  "configuration_sha256": {
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "lakefile.toml": "77c11a2ca08ad6f537aa07d0a2cf2893abfd243dfe1dbe9b3373f1abc4cd830b",
+    "lake-manifest.json": "9a694ede21cf23a0f0a9cf4669c5c39ff542274058dcf79bccd59f1ed84cf88a",
+    "comparator.json": "66f704d3574a585e6a5a1435984092ac5a509ae962b0c827365a99476d46eb04",
+    "comparator-algebra.json": "afa32ec46b0cf8b3d268a80a1f67416cb2306dc2d5b67e4b0c2c9d48c771f17c",
+    "comparator-additive.json": "552d30b09d2f4437bd7810089348e887498cef7b1c0bcedec25fdd34e14325b1",
+    "formalization.yaml": "47fa025c38f39ac4567e9cf9d7d7fefed5b24ad0eb4c6f0091c5058020f89819"
+  },
+  "challenge_imports": {
+    "AdditiveChallenge": "compiler header confirms Init/Mathlib only; 89 lines; six statement-only holes",
+    "canonical_transitive_policy_check": "not yet run"
+  },
+  "note": "Earlier verification reports are immutable historical evidence for their own source snapshots, not fresh full verification of this expanded project."
+}

@@ -1,0 +1,24 @@
+{
+  "challenge_module": "PanelCalibrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_balanced_row_sets",
+    "BinaryAdjacencyRank.exists_balanced_power_two_factors",
+    "BinaryAdjacencyRank.lower_binary_panel_side_sum",
+    "BinaryAdjacencyRank.binary_panel_size_bound",
+    "BinaryAdjacencyRank.exists_balanced_panel_neighborhoods",
+    "BinaryAdjacencyRank.exists_panel_graph",
+    "BinaryAdjacencyRank.exists_panel_total_correction",
+    "BinaryAdjacencyRank.panel_residual_three_mul_bound",
+    "BinaryAdjacencyRank.exists_nat_parity_rounding",
+    "BinaryAdjacencyRank.reserve_nominal_center_rounding_bound",
+    "BinaryAdjacencyRank.exists_even_reserve_calibration"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

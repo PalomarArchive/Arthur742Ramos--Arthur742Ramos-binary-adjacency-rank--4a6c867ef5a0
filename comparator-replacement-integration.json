@@ -1,0 +1,32 @@
+{
+  "challenge_module": "ReplacementIntegrationChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryAdjacencyRank.exists_conditioned_incidence_atom_chart",
+    "BinaryAdjacencyRank.conditioned_incidence_atom_bounds_of_rows",
+    "BinaryAdjacencyRank.conditioned_incidence_pair_atom_bound",
+    "BinaryAdjacencyRank.incidence_physical_exceptional_dimension",
+    "BinaryAdjacencyRank.exists_registered_physical_incidence_map",
+    "BinaryAdjacencyRank.supported_terminal_physical_candidate_zero_event",
+    "BinaryAdjacencyRank.finite_terminal_incidence_replacement",
+    "BinaryAdjacencyRank.incidence_fourier_exponential_budget",
+    "BinaryAdjacencyRank.finite_terminal_incidence_replacement_exponential",
+    "BinaryAdjacencyRank.physical_candidate_finite_family_exponential_bound",
+    "BinaryAdjacencyRank.weight_frozen_table_exponential_card",
+    "BinaryAdjacencyRank.frozen_weight_affine_event_nonempty",
+    "BinaryAdjacencyRank.exists_affine_code_row_chart",
+    "BinaryAdjacencyRank.affine_code_row_domain_card",
+    "BinaryAdjacencyRank.exists_coefficient_quotient_duality_with_evaluation",
+    "BinaryAdjacencyRank.exists_protected_incidence_row_map",
+    "BinaryAdjacencyRank.protected_incidence_coefficient_pairing",
+    "BinaryAdjacencyRank.affine_physical_incidence_chart_difference",
+    "BinaryAdjacencyRank.positive_terminal_uniform_bank_support"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
